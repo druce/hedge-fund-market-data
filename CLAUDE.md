@@ -88,7 +88,7 @@ wiki/comparisons/    # cross-cutting analyses
 scripts/             # gen_taxonomy_md.py, wikilib.py, wiki-sync.py, wiki-lint.py, build_register.py (one-time)
 tests/               # pytest
 .claude/skills/      # wiki-create, wiki-research, wiki-update, wiki-discover, wiki-lint, wiki-query
-docs/                # bootstrap-prompt.md (the original brief), slug-table.csv (Phase 2 slug decisions), specs
+docs/                # bootstrap-prompt.md (original brief), slug-table.csv (slug decisions), research-brief.md (fan-out agent brief), subcategory-proposals.csv
 ```
 
 - `raw/` is immutable: only add files, never edit them.
@@ -272,8 +272,8 @@ Brief: `docs/bootstrap-prompt.md` (2026-12-11), as amended by the curator decisi
 | 5 | Import: the 71 rows that have sibling-wiki pages (all rows with a non-empty seed `Wiki URL`): copy their cited sources, log provenance. | **done** 2026-12-11: 227 files byte-identical; listed under each page's `## Sources` |
 | 6 | **Pilot** (ask first): Fixed Income Pricing (9 rows) + `bloomberg` parent page, ~10 agents, ~$5–10. Curator reviews the output, then the template/prompt is adjusted. | **done** 2026-12-11: brief in `docs/research-brief.md`; curator review done: rating cap dropped (judgment), SolveBlock = SOLVE, brief amended |
 | 7 | Remaining clusters (ask first): ~190 agents total, roughly $130–250 (estimate, not measured), one cluster per batch → sync → lint → commit. Imported pages get a lighter "extend with data-buyer fields + verify" pass. | **done** 2026-12-11: 233 row pages + 12 parent/aggregator pages (sonnet workflows), category prose for 21 categories drafted by agents and inserted by the main session; subcategory proposals in `docs/subcategory-proposals.csv` await the curator |
-| 8 | Comparisons: `aggregator-vs-direct` (dataset × {Bloomberg, FactSet, LSEG, CapIQ, AlphaSense, Snowflake MP, direct}), `ma-map` (S&P–IHS Markit–Visible Alpha, AlphaSense–Tegus–BamSEC–Stream–Canalyst, BlueMatrix roll-up, Morningstar–CRSP, TMX–Verity/WSH, …), `ai-ready-data` (MCP / LLM-licensed data), `free-and-low-cost-stack`; `wiki/overview.md` thesis. | todo |
-| 9 | Acceptance: every register row has a page; `wiki-sync --check` clean; `wiki-lint` clean or every warning explained; tests pass. | todo |
+| 8 | Comparisons: `aggregator-vs-direct` (dataset × {Bloomberg, FactSet, LSEG, CapIQ, AlphaSense, Snowflake MP, direct}), `ma-map` (S&P–IHS Markit–Visible Alpha, AlphaSense–Tegus–BamSEC–Stream–Canalyst, BlueMatrix roll-up, Morningstar–CRSP, TMX–Verity/WSH, …), `ai-ready-data` (MCP / LLM-licensed data), `free-and-low-cost-stack`; `wiki/overview.md` thesis. || **done** 2026-12-11: drafted by agents, reviewed and written by the main session |
+| 9 | Acceptance: every register row has a page; `wiki-sync --check` clean; `wiki-lint` clean or every warning explained; tests pass. || **done** 2026-12-11: 253 rows ↔ 253 listed pages (+13 parent/aggregator), every page sourced and rated, sync --check clean, lint 0/0, 22 tests pass |
 
 ### Curator decisions (2026-12-11)
 
