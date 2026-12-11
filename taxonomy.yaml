@@ -1,0 +1,253 @@
+# taxonomy.yaml — MACHINE SOURCE OF TRUTH for clusters, categories, subcategories,
+# controlled vocabularies and aggregator pages. Scripts and lint validate against this file.
+# taxonomy.md is GENERATED from it by `python3 scripts/gen_taxonomy_md.py` — edit here, never there.
+# Spec: SCHEMA.md. Decisions: log.md.
+
+version: 1
+last_updated: 2026-12-11
+
+# Cluster split "A" (by data domain), chosen by the curator 2026-12-11.
+# A cluster value is the `Cluster` column of vendors.csv (derived, never hand-assigned).
+clusters:
+  - slug: prices-trading
+    name: Prices & Trading Data
+  - slug: credit-fixed-income
+    name: Credit & Fixed Income
+  - slug: fundamentals-filings
+    name: Fundamentals & Filings
+  - slug: reference-index-risk
+    name: Reference, Index & Risk
+  - slug: macro-commodities-weather
+    name: Macro, Commodities & Weather
+  - slug: research-content
+    name: Research Content & Expert Insight
+  - slug: news-altdata
+    name: News, Sentiment & Alternative Data
+  - slug: ai-research-tools
+    name: AI Research Tools
+
+# One category = one `Category` value in vendors.csv. `csv_label` must match that cell exactly.
+# `rows_at_seed` = rows in raw/seeds/survey-market-data.csv on 2026-12-11 (history; live counts
+# come from the pages). Guideline: < 20 vendors per category; past that, propose subcategories
+# or a split in log.md — the curator decides.
+# `subcategories` (optional): slug -> display name. A vendor page names one in `subcategory:`.
+categories:
+  # ---- prices-trading ---------------------------------------------------------------------
+  - slug: terminals-platforms
+    name: Market Data Terminals & Enterprise Data Platforms
+    csv_label: "Market Data Terminals & Enterprise Data Platforms"
+    cluster: prices-trading
+    rows_at_seed: 12
+    definition: Desktop terminals and enterprise data platforms that bundle prices, fundamentals, news and analytics across asset classes — the aggregators.
+  - slug: developer-apis
+    name: Developer Market-Data APIs
+    csv_label: "Developer Market-Data APIs"
+    cluster: prices-trading
+    rows_at_seed: 15
+    definition: Self-serve REST/websocket APIs for prices and basic fundamentals, priced for developers and small funds.
+    subcategories:
+      multi-asset-rest-apis: Multi-asset REST APIs
+      broker-fx-apis: Broker & FX APIs
+      unofficial-scraped: Unofficial / scraped sources
+  - slug: realtime-tick-derivatives
+    name: Real-Time, Tick & Derivatives Data
+    csv_label: "Real-Time, Tick & Derivatives Data"
+    cluster: prices-trading
+    rows_at_seed: 16
+    definition: Low-latency feeds, tick and order-book history, and options/derivatives datasets and analytics.
+    subcategories:
+      exchange-direct-historical: Exchange-direct historical data
+      normalized-feeds-tick-platforms: Normalized feeds & tick platforms
+      options-analytics: Options analytics
+
+  # ---- credit-fixed-income ----------------------------------------------------------------
+  - slug: fixed-income-pricing
+    name: Fixed Income Pricing & Trade Data
+    csv_label: "Fixed Income Pricing & Trade Data"
+    cluster: credit-fixed-income
+    rows_at_seed: 9
+    definition: Evaluated bond prices, dealer quotes, and post-trade reporting (TRACE, EMMA) for corporates, munis and structured products.
+  - slug: cds-loans-ratings
+    name: CDS, Loans & Ratings Data
+    csv_label: "CDS, Loans & Ratings Data"
+    cluster: credit-fixed-income
+    rows_at_seed: 8
+    definition: CDS pricing, leveraged-loan pricing and news, credit ratings feeds, distressed/credit intelligence and structured-credit cash-flow models.
+
+  # ---- fundamentals-filings ---------------------------------------------------------------
+  - slug: fundamentals-estimates
+    name: Fundamentals & Estimates
+    csv_label: "Fundamentals & Estimates"
+    cluster: fundamentals-filings
+    rows_at_seed: 12
+    definition: Standardized and as-reported financials, KPIs, consensus and granular estimates, and academic/backtest-grade history.
+  - slug: sec-filings-ownership
+    name: SEC Filings, Ownership & Regulatory Data
+    csv_label: "SEC Filings, Ownership & Regulatory Data"
+    cluster: fundamentals-filings
+    rows_at_seed: 13
+    definition: Filings search and APIs, XBRL, 13F/insider ownership, and filing-derived analytics.
+
+  # ---- reference-index-risk ---------------------------------------------------------------
+  - slug: reference-data
+    name: Reference Data, Corporate Actions & Entities
+    csv_label: "Reference Data, Corporate Actions & Entities"
+    cluster: reference-index-risk
+    rows_at_seed: 5
+    definition: Security master, identifiers (FIGI, LEI), corporate actions and legal-entity hierarchies.
+  - slug: index-constituents
+    name: Index Constituent Licensing
+    csv_label: "Index Constituent Licensing"
+    cluster: reference-index-risk
+    rows_at_seed: 6
+    definition: Index levels, constituents and weights licensed from index providers for benchmarking and product creation.
+  - slug: risk-factor-models
+    name: Risk & Factor Models
+    csv_label: "Risk & Factor Models"
+    cluster: reference-index-risk
+    rows_at_seed: 6
+    definition: Equity and multi-asset factor risk models and the portfolio-risk systems that ship them.
+  - slug: securities-lending-flows
+    name: Securities Lending, Short Interest & Fund Flows
+    csv_label: "Securities Lending, Short Interest & Fund Flows"
+    cluster: reference-index-risk
+    rows_at_seed: 8
+    definition: Borrow cost and utilization, short interest, positioning (COT) and fund-flow data.
+
+  # ---- macro-commodities-weather ----------------------------------------------------------
+  - slug: macro-economic
+    name: Macro & Economic Data
+    csv_label: "Macro & Economic Data"
+    cluster: macro-commodities-weather
+    rows_at_seed: 8
+    definition: Economic time series, surveys (PMI/ISM), nowcasts and high-frequency price indices.
+  - slug: commodities-physical-flows
+    name: Commodity Price Reporting & Physical Flows
+    csv_label: "Commodity Price Reporting & Physical Flows"
+    cluster: macro-commodities-weather
+    rows_at_seed: 11
+    definition: Price-reporting agencies (benchmark assessments), energy/metals research, and cargo/ship-tracking flow data.
+  - slug: weather
+    name: Weather Data
+    csv_label: "Weather Data"
+    cluster: macro-commodities-weather
+    rows_at_seed: 5
+    definition: Forecasts, observations and weather-risk analytics used for energy, ag and weather-sensitive trading.
+
+  # ---- research-content -------------------------------------------------------------------
+  - slug: transcripts-research-search
+    name: Transcripts & Research Search
+    csv_label: "Transcripts & Research Search"
+    cluster: research-content
+    rows_at_seed: 7
+    definition: Earnings-call and event transcripts, live audio, and search platforms across filings, transcripts and broker research.
+  - slug: sell-side-research
+    name: Sell-Side Research Aggregation & Research Management
+    csv_label: "Sell-Side Research Aggregation & Research Management"
+    cluster: research-content
+    rows_at_seed: 10
+    definition: Distribution and aggregation of broker research, independent research marketplaces, and research-management (RMS) tools.
+  - slug: expert-networks
+    name: Expert Networks & Expert-Call Transcripts
+    csv_label: "Expert Networks & Expert-Call Transcripts"
+    cluster: research-content
+    rows_at_seed: 18
+    definition: Brokered calls with industry experts and libraries of expert-call transcripts.
+    subcategories:
+      call-brokering-networks: Call-brokering networks
+      expert-transcript-libraries: Expert-transcript libraries
+
+  # ---- news-altdata -----------------------------------------------------------------------
+  - slug: news-sentiment
+    name: News & Sentiment Feeds
+    csv_label: "News & Sentiment Feeds"
+    cluster: news-altdata
+    rows_at_seed: 17
+    definition: Machine-readable newswires, event detection, and NLP-derived sentiment signals.
+    subcategories:
+      institutional-newswires: Institutional newswires
+      nlp-sentiment-analytics: NLP / sentiment analytics
+      low-cost-news-apis: Low-cost news APIs
+  - slug: alternative-data
+    name: Alternative Data
+    csv_label: "Alternative Data"
+    cluster: news-altdata
+    rows_at_seed: 6
+    definition: Transaction, web, geolocation and other non-traditional datasets, plus alt-data discovery and analytics platforms.
+
+  # ---- ai-research-tools ------------------------------------------------------------------
+  - slug: research-qa
+    name: Research / Q&A / Chat-Over-Docs
+    csv_label: "Research / Q&A / Chat-Over-Docs"
+    cluster: ai-research-tools
+    rows_at_seed: 29
+    definition: AI research copilots that answer questions over filings, transcripts, broker research and a fund's own documents, with citations.
+    # PROVISIONAL (proposed 2026-12-11, curator has not yet confirmed subcategories vs. a split
+    # into two categories). Assign after each vendor is researched.
+    subcategories:
+      enterprise-doc-analysis: Enterprise document-analysis platforms
+      public-equity-ai-analysts: Public-equity AI analysts
+      model-integrated-research: Model- & Excel-integrated research
+  - slug: agent-platforms
+    name: Investment-Management Agent Platforms
+    csv_label: "Investment-Management Agent Platforms"
+    cluster: ai-research-tools
+    rows_at_seed: 13
+    definition: Platforms for building and running multi-step AI agents over investment workflows (monitoring, screening, memo drafting).
+  - slug: due-diligence-data-room
+    name: Due Diligence & Data-Room Agents
+    csv_label: "Due Diligence & Data-Room Agents"
+    cluster: ai-research-tools
+    rows_at_seed: 8
+    definition: AI over deal data rooms and diligence documents, plus the data-room and private-markets platforms they sit on.
+
+# Pages that are not vendors.csv rows: conglomerate parents and aggregator/marketplace pages.
+# A row page may double as a parent (`kind: parent`, `listed: true`) when the row IS the company.
+parents:
+  new_pages: [bloomberg, sp-global, lseg, ice, msci, moodys, news-corp, deutsche-borse, relx, tmx-group, morningstar]
+  row_pages_doubling_as_parent: [factset, alphasense, bluematrix, onetick, datasite, rogo]
+aggregator_pages: [snowflake-marketplace, databricks-marketplace]
+
+# Controlled vocabularies (SCHEMA.md §3). Lint rejects values outside these lists for the
+# fields marked [enforced]; the others are recommended values (free text allowed).
+vocab:
+  kind: [vendor, product, parent, aggregator]                                    # [enforced]
+  status:                                                                         # [enforced]
+    - independent        # private, not PE-controlled
+    - public             # listed company (put ticker in ownership_note)
+    - pe-owned           # PE-controlled or majority PE-backed
+    - acquired           # deal CLOSED; acquirer + close date in ownership_note
+    - acquired-pending   # deal ANNOUNCED, not confirmed closed; needs verify_after date
+    - subsidiary         # long-held unit/product of a larger group
+    - public-good        # government / SRO / non-profit source (FRED, EDGAR, TRACE, GLEIF)
+    - pivoted
+    - stealth
+    - defunct
+  asset_classes:                                                                  # [enforced]
+    [equities, options, futures, fx, rates, govt-bonds, corporate-bonds, munis, structured-credit,
+     loans, cds, commodities, crypto, funds-etfs, private-markets, multi-asset, unverified]
+  data_types:                                                                     # [enforced]
+    [prices-realtime, prices-delayed, prices-historical, tick-order-book, options-analytics,
+     evaluated-pricing, trade-reporting, fundamentals, estimates, kpis, reference-data,
+     corporate-actions, entity-data, index-data, risk-factors, securities-lending, short-interest,
+     fund-flows, positioning, ownership-holdings, insider-transactions, filings, transcripts,
+     audio-events, broker-research, independent-research, expert-calls, news, sentiment,
+     event-calendar, macro-economic, commodity-prices, physical-flows, weather, ratings,
+     credit-intelligence, alternative-data, private-markets-data, research-search, ai-research,
+     unverified]
+  delivery:                                                                       # [enforced]
+    [api, streaming-feed, flat-files-sftp, cloud-share, terminal-desktop, excel-add-in,
+     mcp-server, web-app, python-sdk, unverified]
+  latency: [real-time, delayed, intraday, eod, periodic, unverified]              # [enforced] list
+  point_in_time: ["yes", "no", partial, unverified]                                # [enforced]
+  pricing_model: [free, freemium, per-seat, subscription, enterprise, usage, unverified]  # [enforced] list
+  direct: ["true", "false", unverified]                                           # [enforced]
+  redistribution:  # recommended: display-only | non-display | derived-data-permitted | redistribution-licensed | unverified
+    [display-only, non-display, derived-data-permitted, redistribution-licensed, unverified]
+  ai_use_terms:    # recommended head word, then a short note: "permitted: ...", "restricted: ...", "unverified"
+    [permitted, restricted, prohibited, negotiated, unverified]
+  # available_via values are page slugs that must resolve to a kind: parent|aggregator page
+  # (or a row page that plays that role). [enforced]
+  available_via:
+    [bloomberg, factset, lseg, sp-global, alphasense, snowflake-marketplace,
+     databricks-marketplace, crsp-wrds, nasdaq-data-link]

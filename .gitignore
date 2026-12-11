@@ -1,0 +1,11 @@
+# editor autosave / OS junk
+#*#
+.#*
+*~
+.DS_Store
+# python
+__pycache__/
+.pytest_cache/
+*.pyc
+# local backups
+*.bak
