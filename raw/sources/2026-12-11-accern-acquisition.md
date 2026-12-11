@@ -1,0 +1,7 @@
+URL: https://linkedin.com/company/accern (title "Accern (Acquired by Wand AI)"); Wand AI blog https://wand.ai/blog/wand-ai-acquires-accern-expanding-real-time-data-capabilities (seen only as a search result; page body did not load for the fetcher)
+Retrieved: 2026-12-11
+Good for: ownership claim (acquirer, date), company profile (HQ, founded, headcount). NOT a verified primary source for deal terms or close.
+
+LinkedIn company page (fetched 2026-12-11): "Accern (Acquired by Wand AI)". Privately held software company, founded 2014, headquartered 55 Broadway, New York. Describes itself as "the leading NLP company empowering enterprises to develop industry-specific solutions." Size listed 51-200 employees (17 on platform). No deal details on the page.
+
+Web search results (2026-12-11), Wand AI blog "Wand AI acquires Accern, expanding real-time data capabilities": describes Accern as a provider of real-time data infrastructure used across finance, compliance, asset management and risk; Wand says the deal gives its agents access to large volumes of structured and unstructured data; Wand CEO Rotem Alaluf quoted calling it a strategic move that deepens the technical foundation. The blog page itself could not be opened by the fetcher (the URL returned Wand's insights index with no Accern article), so the blog text is known only from the search snippet. No date in the blog snippet. Dealroom (search snippet, secondary) says the deal closed February 2025 at a reported eight-figure price; not independently confirmed. Seed sheet says "Acq. by Wand AI (2025-02)".

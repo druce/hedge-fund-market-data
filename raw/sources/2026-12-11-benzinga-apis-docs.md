@@ -1,0 +1,8 @@
+URL: https://docs.benzinga.com/llms.txt ; https://docs.benzinga.com/introduction
+Retrieved: 2026-12-11
+Good for: product list, delivery methods, authentication, licensing contact
+
+Docs index (llms.txt): REST API Reference (83 pages) covering Analyst Insights, Bars, Bulls Say Bears Say, Calendars, Company Fundamentals, Corporate Logos, Conference Call Transcripts, Delayed Quotes, Government Trades, Insider Transactions, Market Data, Newsfeed, NewsQuantified, Press Releases, Ticker Trends, Why Is It Moving (WIIMs). Also Squawk audio broadcast, embeddable Widgets, SDKs for Java, Node.js and Python.
+Delivery: REST (OpenAPI specs); WebSocket streams for analyst insights, earnings, ratings, consensus ratings, bulls/bears say, news, transcripts; Webhooks ("Push Benzinga market data to your systems with resilient, filterable webhooks"); TCP ("real-time financial news and market data through a persistent TCP connection"; Go and Python client libraries; option alerts and market events).
+Latency: described only qualitatively ("low-latency solution"; transcripts stream "sentence-by-sentence as they're spoken"). "99.9% API availability" claimed. No history depth or point-in-time statement in the index. MCP not mentioned.
+Introduction page: "documentation for our news, market, and company data APIs"; "Authentication is via API Key set as a URL query parameter 'token'"; for real-time ingestion of Calendar, Signals and News APIs use delta parameters (updatedSince). Licensing contacts: licensing@benzinga.com and Benzinga Cloud site. "Our docs are AI enabled" (docs search). No terms-of-use text on the page.

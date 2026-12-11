@@ -1,0 +1,7 @@
+URL: https://newsapi.ai/ (and https://eventregistry.org/about)
+Retrieved: 2026-12-11
+Good for: product description, coverage, delivery, customer logos, company relationship
+
+NewsAPI.ai is "developed and operated by Event Registry". Describes itself as "Real-time and archive news from 150,000+ publishers in 50+ languages." Each article carries entities (people, organizations, locations, concepts), a taxonomy of "5,000+ topics", sentiment scored -1 to +1, and event grouping by content similarity. Publisher ranking by monthly viewers. "1M+" articles daily; archive searchable back to 2014. Content "available just minutes after it has been published online." REST API with official Python and Node.js SDKs; hosted MCP server at mcp.newsapi.ai/mcp. Claims "99.99% uptime", SOC 2 compliant, GDPR-ready. "1000+ companies and institutions rely on NewsAPI.ai"; logos shown include Spotify, IBM, Accenture, Bloomberg, BBVA, World Bank Group, BASF, Huawei, OECD.AI Policy Observatory (no hedge funds named). Other products: ER Monitor, ER Intelligence, ER Compare; eventregistry.org mentions an "Investment Intelligence" solution and an ESG Intelligence offering ("Monitors ESG indicators for your portfolio in real time"); no financial clients named.
+
+Company (search results, secondary): spin-off from Jozef Stefan Institute, started 2017 with Google funding (company slide deck, gzs.si); CB Insights gives founded 2017, Ljubljana (Trzaska cesta 68a); legal entity Event Registry d.o.o., Ljubljana.

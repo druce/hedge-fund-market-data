@@ -1,0 +1,11 @@
+URL: https://www.finanznachrichten.de/nachrichten-2024-10/63469931-accern-announces-strategic-shift-to-microsoft-azure-to-enhance-client-experience-optimize-operations-and-accelerate-government-sector-expansion-200.htm ; https://datarade.ai/data-providers/accern ; https://www.marketsmedia.com/quant-funds-sentimental-big-data-by-ivy-schmerken-flextrade/
+Retrieved: 2026-12-11
+Good for: product positioning, delivery, data marketplace claims, historical buy-side use
+
+1. Accern press release via ACCESS Newswire, 2024-10-08 (New York): Accern, "a leading provider of NLP solutions", moves its infrastructure to Microsoft Azure; onboarding as a vendor in Azure Marketplace; aims to expand into government sector. Offers a no-code AI platform for NLP workflows in financial services (models built "75% faster" without code, company claim) and a Retrieval Augmented Generation (RAG) system. Names no customers; says "the world's leading financial organizations" use it.
+
+2. Datarade profile (unclaimed, auto-generated, not managed by Accern; fetched 2026-12-11): categories include news, social media, alternative, ESG, filings, NLP data; named customers Allianz, IBM, Jefferies; integrated with AWS Data Exchange, Snowflake Data Marketplace, Google Cloud Analytics Hub, Azure Synapse (as listed by Datarade); pricing not published; use cases listed include hedge funds, asset managers, quant managers, sovereign wealth funds. Search snippets of other listings (2026-12-11): sentiment/impact/reliability scores from public news and blogs; REST API with article URLs; five years of history for backtesting (older, undated listings).
+
+3. Markets Media (Ivy Schmerken, undated, c. 2016-17 per context): Accern founded 2013 to help hedge funds find alpha from the web; web surveillance platform monitoring 20 million sites, ~5 million articles a day; CEO Kumesh Aroomoogan; "some of the largest hedge funds use Accern's data feed for algorithmic trading" (no funds named). Impact analysis estimates price effect and exposure of an article.
+
+Funding (search snippets, conflicting): $37.76M raised per one profile, $42.31M per CB Insights. Investors named: Fusion Fund, Mighty Capital, Shasta Ventures, Tribe Capital. Founded year conflicts: 2013 (Markets Media) vs 2014 (LinkedIn).

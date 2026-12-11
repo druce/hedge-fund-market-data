@@ -1,0 +1,7 @@
+URL: https://www.thinknum.com/ and https://docs.thinknum.com/
+Retrieved: 2026-12-11
+Good for: product list, delivery (API, Python, BI connectors), named users, absence of public pricing/ownership
+
+Homepage (fetch summary): datasets include Store Locations, Job Listings, Product Pricing, Property Pricing, Car Inventory, Facebook App Active Users, and a Reddit Mentions dataset (r/WallStreetBets, r/Stocks). Software tools for queries, visualizations, alerts, dashboard widgets. Solutions for investors ("quantamental"), corporates, HR analytics. Data collected from retailer websites, job postings, car dealer inventories, Reddit. Named on site: Fifth Wall, Consumer Edge Research, First Generation Capital, Wall Street Journal (partner), Citigroup (added datasets to its client portal, per a linked Business Insider item); Balyasny Asset Management appears as a webinar speaker affiliation, not explicitly a customer. Pricing: not listed, "Request Demo" only. Terms linked at /tos (not summarized). Ownership and HQ not stated; footer "(c) Thinknum Alternative Data 2026". Contact support@thinknum.com. /pricing returned 404.
+
+Docs (fetch summary): Query API (filtering, grouping/aggregation, sorting, functions, file export), Historical API, Company API, Upload API; Python package guide; authentication guide; query results can be saved as files and loaded into Google Sheets, Power BI Desktop, Tableau Desktop. Update frequency not stated in the outline; a status page exists.
