@@ -85,10 +85,10 @@ wiki/overview.md     # landscape thesis: aggregator vs direct, buy-vs-build, AI 
 wiki/categories/     # one page per taxonomy category (22)
 wiki/vendors/        # one page per vendors.csv row + parent + aggregator pages
 wiki/comparisons/    # cross-cutting analyses
-scripts/             # gen_taxonomy_md.py, wikilib.py, wiki-sync.py, wiki-lint.py
+scripts/             # gen_taxonomy_md.py, wikilib.py, wiki-sync.py, wiki-lint.py, build_register.py (one-time)
 tests/               # pytest
 .claude/skills/      # wiki-create, wiki-research, wiki-update, wiki-discover, wiki-lint, wiki-query
-docs/                # bootstrap-prompt.md (the original brief), specs
+docs/                # bootstrap-prompt.md (the original brief), slug-table.csv (Phase 2 slug decisions), specs
 ```
 
 - `raw/` is immutable: only add files, never edit them.
@@ -266,7 +266,7 @@ Brief: `docs/bootstrap-prompt.md` (2026-12-11), as amended by the curator decisi
 |---|---|---|
 | 0 | Read peers, plan, curator decisions | **done** 2026-12-11 |
 | 1 | `git init`, seeds to `raw/seeds/`, `.gitignore`, CLAUDE.md, SCHEMA.md, taxonomy.yaml → taxonomy.md, index/log/out-of-scope skeletons | **done** 2026-12-11: awaiting curator review of CLAUDE.md/SCHEMA.md |
-| 2 | Scripts + tests: `wikilib.py`, `wiki-sync.py` (port of aisurvey's: label/`aka` rule, by-name columns, no Other rows, subcategory column, Landscape grouping by subcategory), `wiki-lint.py` (SCHEMA.md §7); pytest for sync round-trip (`--check` clean twice), LF endings, label/aka rule, vocab, no external links. **Then** create `vendors.csv` from the seed: rename `Major category`→`Cluster` (recomputed from taxonomy), `Category (survey question)`→`Category`, `Product (answer option)`→`Product`; add empty `Subcategory`; drop the response-scale column; set every `Wiki URL` to `wiki/vendors/<slug>.md` (fixes the malformed `vendors/transcripts-platform-aeronaut.md`). Log it. | todo |
+| 2 | Scripts + tests: `wikilib.py`, `wiki-sync.py` (port of aisurvey's: label/`aka` rule, by-name columns, no Other rows, subcategory column, Landscape grouping by subcategory), `wiki-lint.py` (SCHEMA.md §7); pytest for sync round-trip (`--check` clean twice), LF endings, label/aka rule, vocab, no external links. **Then** create `vendors.csv` from the seed: rename `Major category`→`Cluster` (recomputed from taxonomy), `Category (survey question)`→`Category`, `Product (answer option)`→`Product`; add empty `Subcategory`; drop the response-scale column; set every `Wiki URL` to `wiki/vendors/<slug>.md`. Log it. | **done** 2026-12-11: slug table in `docs/slug-table.csv`; 21 tests pass |
 | 3 | Skills: the six in §Operations, modeled on the sibling wikis' skill structure (frontmatter `name`/`description`, numbered loop, hard rules). | todo |
 | 4 | Scaffold: all 242 row pages + 11 parent + 2 aggregator pages, frontmatter complete with `unverified`, body headings with `Unverified.`; 22 category pages; `wiki/overview.md` stub. Slug table decided once (log it). One commit per category. | todo |
 | 5 | Import: the 71 rows that have sibling-wiki pages (all rows with a non-empty seed `Wiki URL`): copy their cited sources, log provenance. | todo |

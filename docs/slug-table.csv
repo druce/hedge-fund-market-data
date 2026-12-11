@@ -1,0 +1,243 @@
+label,name,slug,category,aka,sibling_slug
+Bloomberg Terminal / Data License / B-PIPE,Bloomberg Terminal,bloomberg-terminal,terminals-platforms,Bloomberg Terminal / Data License / B-PIPE,
+LSEG Workspace / Data Platform (Refinitiv),LSEG Workspace,lseg-workspace,terminals-platforms,LSEG Workspace / Data Platform (Refinitiv),
+FactSet,FactSet,factset,terminals-platforms,,
+S&P Capital IQ Pro (incl. Compustat / Xpressfeed),S&P Capital IQ Pro,sp-capital-iq-pro,terminals-platforms,S&P Capital IQ Pro (incl. Compustat / Xpressfeed),
+ICE Data Services,ICE Data Services,ice-data-services,terminals-platforms,,
+Preqin,Preqin,preqin,terminals-platforms,,preqin
+Morningstar Direct,Morningstar Direct,morningstar-direct,terminals-platforms,,
+Nasdaq Data Link (formerly Quandl),Nasdaq Data Link,nasdaq-data-link,terminals-platforms,Nasdaq Data Link (formerly Quandl),
+OpenBB,OpenBB,openbb,terminals-platforms,,openbb
+Koyfin,Koyfin,koyfin,terminals-platforms,,
+YCharts,YCharts,ycharts,terminals-platforms,,
+TIKR,TIKR,tikr,terminals-platforms,,
+Financial Modeling Prep (FMP),Financial Modeling Prep,financial-modeling-prep,developer-apis,Financial Modeling Prep (FMP),
+Alpha Vantage,Alpha Vantage,alpha-vantage,developer-apis,,
+Massive.com (former Polygon),Massive,massive,developer-apis,Massive.com (former Polygon),massive
+Alpaca Market Data API,Alpaca Market Data API,alpaca-market-data-api,developer-apis,,
+Intrinio,Intrinio,intrinio,developer-apis,,
+Xignite,Xignite,xignite,developer-apis,,
+OANDA Exchange Rates API,OANDA Exchange Rates API,oanda-exchange-rates-api,developer-apis,,
+EODHD,EODHD,eodhd,developer-apis,,
+Finnhub,Finnhub,finnhub,developer-apis,,
+Twelve Data,Twelve Data,twelve-data,developer-apis,,
+Tiingo,Tiingo,tiingo,developer-apis,,
+marketstack,marketstack,marketstack,developer-apis,,
+"Yahoo Finance (yfinance, unofficial)",Yahoo Finance,yahoo-finance,developer-apis,"Yahoo Finance (yfinance, unofficial)",
+Stocksera,Stocksera,stocksera,developer-apis,,
+Valyu,Valyu,valyu,developer-apis,,valyu
+Databento,Databento,databento,realtime-tick-derivatives,,databento
+Exegy,Exegy,exegy,realtime-tick-derivatives,,
+OneTick (OneMarketData / KX),OneTick,onetick,realtime-tick-derivatives,OneTick (OneMarketData / KX),
+Cboe DataShop / LiveVol,Cboe DataShop,cboe-datashop,realtime-tick-derivatives,Cboe DataShop / LiveVol,
+CME DataMine,CME DataMine,cme-datamine,realtime-tick-derivatives,,
+NYSE TAQ,NYSE TAQ,nyse-taq,realtime-tick-derivatives,,
+BMLL (full order-book history),BMLL,bmll,realtime-tick-derivatives,BMLL (full order-book history),
+Tick Data,Tick Data,tick-data,realtime-tick-derivatives,,
+dxFeed,dxFeed,dxfeed,realtime-tick-derivatives,,
+OptionMetrics,OptionMetrics,optionmetrics,realtime-tick-derivatives,,
+Barchart (incl. cmdty),Barchart,barchart,realtime-tick-derivatives,Barchart (incl. cmdty),
+Unusual Whales API,Unusual Whales API,unusual-whales-api,realtime-tick-derivatives,,
+AlgoSeek,AlgoSeek,algoseek,realtime-tick-derivatives,,
+ORATS,ORATS,orats,realtime-tick-derivatives,,
+FirstRate Data,FirstRate Data,firstrate-data,realtime-tick-derivatives,,
+Kibot,Kibot,kibot,realtime-tick-derivatives,,
+Bloomberg BVAL,Bloomberg BVAL,bloomberg-bval,fixed-income-pricing,,
+ICE Pricing & Reference Data (evaluated pricing),ICE Pricing & Reference Data,ice-pricing-reference-data,fixed-income-pricing,ICE Pricing & Reference Data (evaluated pricing),
+FINRA TRACE,FINRA TRACE,finra-trace,fixed-income-pricing,,
+MarketAxess CP+,MarketAxess CP+,marketaxess-cp,fixed-income-pricing,,
+Tradeweb Ai-Price,Tradeweb Ai-Price,tradeweb-ai-price,fixed-income-pricing,,
+LSEG Pricing Service (evaluated pricing),LSEG Pricing Service,lseg-pricing-service,fixed-income-pricing,LSEG Pricing Service (evaluated pricing),
+S&P Global evaluated bond pricing,S&P Global evaluated bond pricing,sp-global-evaluated-bond-pricing,fixed-income-pricing,,
+MSRB EMMA (munis),MSRB EMMA,msrb-emma,fixed-income-pricing,MSRB EMMA (munis),
+SOLVE (Solve Quotes),SOLVE,solve,fixed-income-pricing,SOLVE (Solve Quotes),
+S&P Global CDS pricing (ex-Markit),S&P Global CDS pricing,sp-global-cds-pricing,cds-loans-ratings,S&P Global CDS pricing (ex-Markit),
+S&P Global loan pricing (LPC / LCD),S&P Global loan pricing,sp-global-loan-pricing,cds-loans-ratings,S&P Global loan pricing (LPC / LCD),
+Moody's ratings data,Moody's ratings data,moodys-ratings-data,cds-loans-ratings,,
+S&P Global Ratings data (RatingsDirect / Xpressfeed),S&P Global Ratings data,sp-global-ratings-data,cds-loans-ratings,S&P Global Ratings data (RatingsDirect / Xpressfeed),
+Fitch Solutions ratings data,Fitch Solutions ratings data,fitch-solutions-ratings-data,cds-loans-ratings,,
+LSTA loan market data,LSTA loan market data,lsta-loan-market-data,cds-loans-ratings,,
+Octus (formerly Reorg),Octus,octus,cds-loans-ratings,Octus (formerly Reorg),
+Intex (structured credit / CLO),Intex,intex,cds-loans-ratings,Intex (structured credit / CLO),
+Visible Alpha,Visible Alpha,visible-alpha,fundamentals-estimates,,
+Canalyst,Canalyst,canalyst,fundamentals-estimates,,
+CRSP / WRDS,CRSP / WRDS,crsp-wrds,fundamentals-estimates,,
+Daloopa,Daloopa,daloopa,fundamentals-estimates,,daloopa
+Zacks Data,Zacks Data,zacks-data,fundamentals-estimates,,
+Wall Street Horizon,Wall Street Horizon,wall-street-horizon,fundamentals-estimates,,
+Fiscal.ai,Fiscal.ai,fiscal-ai,fundamentals-estimates,,fiscal-ai
+Financial Datasets,Financial Datasets,financial-datasets,fundamentals-estimates,,
+Quiver Quantitative,Quiver Quantitative,quiver-quantitative,fundamentals-estimates,,
+Estimize,Estimize,estimize,fundamentals-estimates,,
+Sharadar,Sharadar,sharadar,fundamentals-estimates,,
+roic.ai,roic.ai,roic-ai,fundamentals-estimates,,
+SEC EDGAR APIs (data.sec.gov),SEC EDGAR APIs,sec-edgar-apis,sec-filings-ownership,SEC EDGAR APIs (data.sec.gov),
+Verity (VerityData / InsiderScore / VerityRMS),Verity,verity,sec-filings-ownership,Verity (VerityData / InsiderScore / VerityRMS),
+sec-api.io,sec-api.io,sec-api-io,sec-filings-ownership,,
+Calcbench,Calcbench,calcbench,sec-filings-ownership,,
+BamSEC (AlphaSense),BamSEC,bamsec,sec-filings-ownership,BamSEC (AlphaSense),
+Intelligize,Intelligize,intelligize,sec-filings-ownership,,
+Audit Analytics,Audit Analytics,audit-analytics,sec-filings-ownership,,
+WhaleWisdom,WhaleWisdom,whalewisdom,sec-filings-ownership,,
+Fintel,Fintel,fintel,sec-filings-ownership,,
+Captide (ModelML),Captide,captide,sec-filings-ownership,Captide (ModelML),captide
+XBRL US API,XBRL US API,xbrl-us-api,sec-filings-ownership,,
+2iQ Research,2iQ Research,2iq-research,sec-filings-ownership,,
+Last10K,Last10K,last10k,sec-filings-ownership,,
+SIX Financial Information,SIX Financial Information,six-financial-information,reference-data,,
+Moody's Orbis (Bureau van Dijk),Moody's Orbis,moodys-orbis,reference-data,Moody's Orbis (Bureau van Dijk),
+GLEIF (LEI),GLEIF,gleif,reference-data,GLEIF (LEI),
+OpenFIGI,OpenFIGI,openfigi,reference-data,,
+Exchange Data International (EDI),Exchange Data International,exchange-data-international,reference-data,Exchange Data International (EDI),
+MSCI indexes,MSCI indexes,msci-indexes,index-constituents,,
+S&P Dow Jones Indices,S&P Dow Jones Indices,sp-dow-jones-indices,index-constituents,,
+FTSE Russell,FTSE Russell,ftse-russell,index-constituents,,
+Bloomberg Indices,Bloomberg Indices,bloomberg-indices,index-constituents,,
+STOXX (ISS STOXX),STOXX,stoxx,index-constituents,STOXX (ISS STOXX),
+Solactive,Solactive,solactive,index-constituents,,
+MSCI Barra,MSCI Barra,msci-barra,risk-factor-models,,
+Bloomberg PORT,Bloomberg PORT,bloomberg-port,risk-factor-models,,
+BlackRock Aladdin Risk,BlackRock Aladdin Risk,blackrock-aladdin-risk,risk-factor-models,,
+FactSet Portfolio Analytics & Risk,FactSet Portfolio Analytics & Risk,factset-portfolio-analytics-risk,risk-factor-models,,
+Axioma (SimCorp),Axioma,axioma,risk-factor-models,Axioma (SimCorp),
+Northfield Information Services,Northfield Information Services,northfield-information-services,risk-factor-models,,
+S&P Global Securities Finance (ex-IHS Markit),S&P Global Securities Finance,sp-global-securities-finance,securities-lending-flows,S&P Global Securities Finance (ex-IHS Markit),
+EquiLend DataLend,EquiLend DataLend,equilend-datalend,securities-lending-flows,,
+S3 Partners,S3 Partners,s3-partners,securities-lending-flows,,
+Hazeltree,Hazeltree,hazeltree,securities-lending-flows,,
+EPFR,EPFR,epfr,securities-lending-flows,,
+CFTC Commitments of Traders,CFTC Commitments of Traders,cftc-commitments-of-traders,securities-lending-flows,,
+FINRA short interest,FINRA short interest,finra-short-interest,securities-lending-flows,,
+ORTEX,ORTEX,ortex,securities-lending-flows,,
+FRED (St. Louis Fed),FRED,fred,macro-economic,FRED (St. Louis Fed),
+S&P Global PMI,S&P Global PMI,sp-global-pmi,macro-economic,,
+ISM Report On Business,ISM Report On Business,ism-report-on-business,macro-economic,,
+Macrobond,Macrobond,macrobond,macro-economic,,
+Haver Analytics,Haver Analytics,haver-analytics,macro-economic,,
+CEIC Data (ISI Markets),CEIC Data,ceic-data,macro-economic,CEIC Data (ISI Markets),
+PriceStats,PriceStats,pricestats,macro-economic,,
+Trading Economics,Trading Economics,trading-economics,macro-economic,,
+S&P Global Platts (Commodity Insights),S&P Global Platts,sp-global-platts,commodities-physical-flows,S&P Global Platts (Commodity Insights),
+Argus Media,Argus Media,argus-media,commodities-physical-flows,,
+OPIS,OPIS,opis,commodities-physical-flows,,
+Kpler,Kpler,kpler,commodities-physical-flows,,
+Wood Mackenzie,Wood Mackenzie,wood-mackenzie,commodities-physical-flows,,
+Enverus,Enverus,enverus,commodities-physical-flows,,
+Energy Aspects,Energy Aspects,energy-aspects,commodities-physical-flows,,
+Vortexa,Vortexa,vortexa,commodities-physical-flows,,
+Fastmarkets,Fastmarkets,fastmarkets,commodities-physical-flows,,
+ICIS,ICIS,icis,commodities-physical-flows,,
+Rystad Energy,Rystad Energy,rystad-energy,commodities-physical-flows,,
+Atmospheric G2,Atmospheric G2,atmospheric-g2,weather,,
+Commodity Weather Group,Commodity Weather Group,commodity-weather-group,weather,,
+DTN,DTN,dtn,weather,,
+The Weather Company,The Weather Company,the-weather-company,weather,,
+Speedwell Climate (Xweather),Speedwell Climate,speedwell-climate,weather,Speedwell Climate (Xweather),
+AlphaSense,AlphaSense,alphasense,transcripts-research-search,,alphasense
+FactSet CallStreet (transcripts),FactSet CallStreet,factset-callstreet,transcripts-research-search,FactSet CallStreet (transcripts),
+LSEG StreetEvents (transcripts),LSEG StreetEvents,lseg-streetevents,transcripts-research-search,LSEG StreetEvents (transcripts),
+Quartr,Quartr,quartr,transcripts-research-search,,quartr
+Aiera,Aiera,aiera,transcripts-research-search,,aiera
+Transcripts Platform Aeronaut,Transcripts Platform Aeronaut,transcripts-platform-aeronaut,transcripts-research-search,,transcripts-platform-aeronaut
+Serafis,Serafis,serafis,transcripts-research-search,,serafis
+BlueMatrix (direct broker research feeds),BlueMatrix,bluematrix,sell-side-research,BlueMatrix (direct broker research feeds),
+Smartkarma,Smartkarma,smartkarma,sell-side-research,,
+ResearchPool,ResearchPool,researchpool,sell-side-research,,
+Substantive Research,Substantive Research,substantive-research,sell-side-research,,
+Bipsync,Bipsync,bipsync,sell-side-research,,
+RSRCHXchange (Liquidnet / TP ICAP),RSRCHXchange,rsrchxchange,sell-side-research,RSRCHXchange (Liquidnet / TP ICAP),
+ONEaccess (Visible Alpha / S&P),ONEaccess,oneaccess,sell-side-research,ONEaccess (Visible Alpha / S&P),
+Street Contxt,Street Contxt,street-contxt,sell-side-research,,
+Dotadda,Dotadda,dotadda,sell-side-research,,dotadda
+Integrity Research Associates,Integrity Research Associates,integrity-research-associates,sell-side-research,,
+GLG (Gerson Lehrman Group),GLG,glg,expert-networks,GLG (Gerson Lehrman Group),
+AlphaSights,AlphaSights,alphasights,expert-networks,,
+Guidepoint,Guidepoint,guidepoint,expert-networks,,
+Third Bridge (Forum),Third Bridge,third-bridge,expert-networks,Third Bridge (Forum),
+Tegus (AlphaSense),Tegus,tegus,expert-networks,Tegus (AlphaSense),
+Coleman Research,Coleman Research,coleman-research,expert-networks,,
+Dialectica,Dialectica,dialectica,expert-networks,,
+Atheneum,Atheneum,atheneum,expert-networks,,
+proSapient,proSapient,prosapient,expert-networks,,
+NewtonX,NewtonX,newtonx,expert-networks,,
+Arbolus,Arbolus,arbolus,expert-networks,,
+Stream by AlphaSense,Stream by AlphaSense,stream-by-alphasense,expert-networks,,
+Qualitate,Qualitate,qualitate,expert-networks,,qualitate
+Capvision,Capvision,capvision,expert-networks,,
+Synquery,Synquery,synquery,expert-networks,,synquery
+Inex One,Inex One,inex-one,expert-networks,,
+Office Hours,Office Hours,office-hours,expert-networks,,
+Techspert,Techspert,techspert,expert-networks,,
+Bloomberg Event-Driven Feeds,Bloomberg Event-Driven Feeds,bloomberg-event-driven-feeds,news-sentiment,,
+Dow Jones Newswires / Factiva,Dow Jones Newswires,dow-jones-newswires,news-sentiment,Dow Jones Newswires / Factiva,
+Reuters News via LSEG (Machine Readable News),Reuters News via LSEG,reuters-news-via-lseg,news-sentiment,Reuters News via LSEG (Machine Readable News),
+FactSet StreetAccount,FactSet StreetAccount,factset-streetaccount,news-sentiment,,
+Benzinga APIs,Benzinga APIs,benzinga-apis,news-sentiment,,
+Dataminr,Dataminr,dataminr,news-sentiment,,
+MT Newswires,MT Newswires,mt-newswires,news-sentiment,,
+The Fly,The Fly,the-fly,news-sentiment,,
+Alexandria Technology,Alexandria Technology,alexandria-technology,news-sentiment,,
+Brain (Brain Sentiment Indicator),Brain,brain,news-sentiment,Brain (Brain Sentiment Indicator),
+RavenPack (BigData.com),RavenPack,ravenpack,news-sentiment,RavenPack (BigData.com),ravenpack
+Amenity Analytics (Symphony),Amenity Analytics,amenity-analytics,news-sentiment,Amenity Analytics (Symphony),amenity-analytics
+NewsAPI.org,NewsAPI.org,newsapi-org,news-sentiment,,
+Marketaux,Marketaux,marketaux,news-sentiment,,
+Event Registry / NewsAPI.ai,Event Registry,event-registry,news-sentiment,Event Registry / NewsAPI.ai,
+Webz.io,Webz.io,webz-io,news-sentiment,,
+Accern,Accern,accern,news-sentiment,,
+YipitData,YipitData,yipitdata,alternative-data,,yipitdata
+M Science,M Science,m-science,alternative-data,,m-science
+Thinknum,Thinknum,thinknum,alternative-data,,thinknum
+SafeGraph,SafeGraph,safegraph,alternative-data,,safegraph
+Neudata,Neudata,neudata,alternative-data,,neudata
+Exabel,Exabel,exabel,alternative-data,,exabel
+Hebbia,Hebbia,hebbia,research-qa,,hebbia
+Rogo,Rogo,rogo,research-qa,,rogo
+LinqAlpha,LinqAlpha,linqalpha,research-qa,,linqalpha
+Kepler,Kepler,kepler,research-qa,,kepler
+Pinegap,Pinegap,pinegap,research-qa,,pinegap
+Sibli,Sibli,sibli,research-qa,,sibli
+Hudson Labs,Hudson Labs,hudson-labs,research-qa,,hudson-labs
+Pascal AI Labs,Pascal AI Labs,pascal-ai-labs,research-qa,,pascal-ai-labs
+Multiplier,Multiplier,multiplier,research-qa,,withai
+Kensho,Kensho,kensho,research-qa,,kensho
+Vantager (MSCI),Vantager,vantager,research-qa,Vantager (MSCI),
+Fira,Fira,fira,research-qa,,fira
+Machine Analyst,Machine Analyst,machine-analyst,research-qa,,fyva
+Invesst,Invesst,invesst,research-qa,,invesst
+Kshana,Kshana,kshana,research-qa,,kshana
+Matterfact,Matterfact,matterfact,research-qa,,matterfact
+Primer,Primer,primer,research-qa,,primer
+StockInsights AI,StockInsights AI,stockinsights-ai,research-qa,,stockinsights-ai
+CapRelay,CapRelay,caprelay,research-qa,,caprelay
+Compound,Compound,compound,research-qa,,compound
+Finbar,Finbar,finbar,research-qa,,finbar
+Implied,Implied,implied,research-qa,,implied
+Tornado AI,Tornado AI,tornado-ai,research-qa,,tornado-ai
+Tenzing Memo,Tenzing Memo,tenzing-memo,research-qa,,tenzing-memo
+Marvin Labs,Marvin Labs,marvin-labs,research-qa,,marvin-labs
+Onwish,Onwish,onwish,research-qa,,onwish
+Trata,Trata,trata,research-qa,,trata
+ValuWiki,ValuWiki,valuwiki,research-qa,,valuwiki
+Plux,Plux,plux,research-qa,,plux
+Canary Data,Canary Data,canary-data,agent-platforms,,canary-data
+BlueFlame AI,BlueFlame AI,blueflame-ai,agent-platforms,,blueflame-ai
+Auquan,Auquan,auquan,agent-platforms,,auquan
+Farsight AI,Farsight AI,farsight-ai,agent-platforms,,farsight-ai
+Finster AI,Finster AI,finster-ai,agent-platforms,,finster-ai
+Portrait Analytics,Portrait Analytics,portrait-analytics,agent-platforms,,portrait-analytics
+Samaya AI,Samaya AI,samaya-ai,agent-platforms,,samaya-ai
+Wokelo,Wokelo,wokelo,agent-platforms,,wokelo
+Menos AI,Menos AI,menos-ai,agent-platforms,,menos-ai
+Clifton AI,Clifton AI,clifton-ai,agent-platforms,,clifton-ai
+Deep Insight Labs,Deep Insight Labs,deep-insight-labs,agent-platforms,,deep-insight-labs
+DeepVest,DeepVest,deepvest,agent-platforms,,deepvest
+Bynd,Bynd,bynd,agent-platforms,,bynd
+Carta,Carta,carta,due-diligence-data-room,,
+Keye,Keye,keye,due-diligence-data-room,,keye
+Toltiq,Toltiq,toltiq,due-diligence-data-room,,toltiq
+Anduin,Anduin,anduin,due-diligence-data-room,,
+Finpilot,Finpilot,finpilot,due-diligence-data-room,,finpilot
+Ansarada,Ansarada,ansarada,due-diligence-data-room,,ansarada
+Datasite,Datasite,datasite,due-diligence-data-room,,datasite
+Rivanna,Rivanna,rivanna,due-diligence-data-room,,rivanna

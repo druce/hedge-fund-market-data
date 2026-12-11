@@ -71,14 +71,19 @@ def build():
     return "\n".join(L).rstrip() + "\n"
 
 
-new = build()
-path = os.path.join(ROOT, "taxonomy.md")
-old = open(path).read() if os.path.exists(path) else None
-if CHECK:
-    print("taxonomy.md up to date" if old == new else "taxonomy.md is STALE — run scripts/gen_taxonomy_md.py")
-    sys.exit(0 if old == new else 1)
-if old != new:
-    open(path, "w").write(new)
-    print("WROTE taxonomy.md")
-else:
-    print("taxonomy.md unchanged")
+def main():
+    new = build()
+    path = os.path.join(ROOT, "taxonomy.md")
+    old = open(path).read() if os.path.exists(path) else None
+    if CHECK:
+        print("taxonomy.md up to date" if old == new else "taxonomy.md is STALE — run scripts/gen_taxonomy_md.py")
+        sys.exit(0 if old == new else 1)
+    if old != new:
+        open(path, "w").write(new)
+        print("WROTE taxonomy.md")
+    else:
+        print("taxonomy.md unchanged")
+
+
+if __name__ == "__main__":
+    main()
