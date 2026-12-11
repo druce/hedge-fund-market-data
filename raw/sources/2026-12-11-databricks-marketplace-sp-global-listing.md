@@ -1,0 +1,5 @@
+URL: https://press.spglobal.com/2025-05-28-S-P-Global-Expands-Collaboration-with-Databricks-with-the-addition-of-S-P-Capital-IQ-Pro-datasets-via-Delta-Sharing
+Retrieved: 2026-12-11
+Good for: S&P Capital IQ Pro datasets on Databricks via Delta Sharing and Marketplace.
+
+S&P Global press release dated 2025-05-28: several S&P Capital IQ Pro datasets added to Databricks (financials, estimates, filings, transcripts, transactions, sustainability, among others). Access through Databricks Delta Sharing, letting licensed users query live data "without the need for data ingestion". S&P says it will keep adding datasets, and that the Delta Sharing datasets can be viewed on the S&P Global Marketplace and the Databricks Marketplace. Earlier S&P Global Commodity Insights energy/commodities datasets were already on Databricks (see the Platts source cached separately). A search-result snippet (not opened in full) says S&P's own docs describe a Databricks-to-Databricks sharing model requiring a Databricks account.

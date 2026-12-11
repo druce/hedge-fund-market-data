@@ -2,24 +2,24 @@
 name: OPIS
 slug: opis
 kind: vendor
-aka: ["Oil Price Information Service"]
+aka: [Oil Price Information Service]
 website: https://www.opisnet.com/
-company: "Dow Jones (News Corp)"
-parent_page: null
+company: Dow Jones (News Corp)
+parent_page: news-corp
 categories: [commodities-physical-flows]
 subcategory: null
 listed: true
 status: subsidiary
-ownership_note: "Part of Dow Jones, owned by News Corp (Nasdaq: NWSA); News Corp completed its $1.15B purchase from S&P Global/IHS Markit on 2022-02-28"
+ownership_note: 'Part of Dow Jones, owned by News Corp (Nasdaq: NWSA); News Corp completed its $1.15B purchase from S&P Global/IHS Markit on 2022-02-28'
 verify_after: null
 founded: 1977
-hq: "Rockville, Maryland (per 2022-02-28 release)"
+hq: Rockville, Maryland (per 2022-02-28 release)
 funding: n/a
 hf_traction: unverified
 asset_classes: [commodities]
 data_types: [commodity-prices, physical-flows, news]
 delivery: [api, terminal-desktop, excel-add-in, web-app]
-history_depth: "Price assessments back to 1984 (per ICE catalog); Rack API benchmarks from 2016-01-01"
+history_depth: Price assessments back to 1984 (per ICE catalog); Rack API benchmarks from 2016-01-01
 latency: [real-time, intraday, eod]
 point_in_time: unverified
 pricing_model: [subscription]
@@ -27,9 +27,9 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 4
-rating_note: "Benchmark fuel price reporting agency (1977; benchmarks for NYMEX/CME/ICE contracts, Dow Jones-owned); hedge-fund use unverified"
+rating_note: Benchmark fuel price reporting agency (1977; benchmarks for NYMEX/CME/ICE contracts, Dow Jones-owned); hedge-fund use unverified
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11
