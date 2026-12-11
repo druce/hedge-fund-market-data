@@ -58,6 +58,10 @@ def repo(tmp_path):
     (tmp_path / "wiki" / "vendors").mkdir(parents=True)
     (tmp_path / "wiki" / "categories").mkdir(parents=True)
     (tmp_path / "raw" / "sources").mkdir(parents=True)
+    (tmp_path / "wiki" / "comparisons").mkdir(parents=True)
+    for f in ["overview.md"] + ["comparisons/" + os.path.basename(c)
+                                for c in os.listdir(os.path.join(REPO, "wiki", "comparisons"))]:
+        (tmp_path / "wiki" / f).write_text("stub\n")      # index.md links these
     tax = yaml.safe_load(open(tmp_path / "taxonomy.yaml"))
     for c in tax["categories"]:
         (tmp_path / "wiki" / "categories" / f"{c['slug']}.md").write_text(category_page(c))
@@ -112,9 +116,9 @@ def test_slug_table_is_unique_and_covers_the_seed():
         table = list(csv.DictReader(f))
     with open(os.path.join(REPO, "raw", "seeds", "survey-market-data.csv"), newline="") as f:
         seed = list(csv.DictReader(f))
-    assert len(table) == len(seed) == 242
-    assert len({t["slug"] for t in table}) == 242
-    assert {t["label"] for t in table} == {r["Product (answer option)"].strip() for r in seed}
+    assert len(seed) == 242 and len(table) >= 242          # + curator additions after the seed
+    assert len({t["slug"] for t in table}) == len(table)
+    assert {r["Product (answer option)"].strip() for r in seed} <= {t["label"] for t in table}
 
 
 def test_real_register_header_and_endings():

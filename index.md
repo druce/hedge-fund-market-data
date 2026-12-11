@@ -2,7 +2,9 @@
 
 **253 listed vendor pages** (242 seed rows) across **22 categories** in 8 clusters. Phase status: see CLAUDE.md §Bootstrap plan.
 
-Start here: [CLAUDE.md](CLAUDE.md) (method & plan) · [SCHEMA.md](SCHEMA.md) · [taxonomy](taxonomy.md) · [log](log.md) · [out of scope](out-of-scope.md)
+Start here: [Overview](wiki/overview.md) (landscape thesis) · Comparisons: [Aggregator vs direct](wiki/comparisons/aggregator-vs-direct.md) · [M&A map](wiki/comparisons/ma-map.md) · [AI-ready data](wiki/comparisons/ai-ready-data.md) · [Free & low-cost stack](wiki/comparisons/free-and-low-cost-stack.md)
+
+Method: [CLAUDE.md](CLAUDE.md) (method & plan) · [SCHEMA.md](SCHEMA.md) · [taxonomy](taxonomy.md) · [log](log.md) · [out of scope](out-of-scope.md)
 
 ## Status by category
 
