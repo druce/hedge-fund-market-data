@@ -4,17 +4,17 @@ slug: arbolus
 kind: vendor
 aka: []
 website: https://www.arbolus.com/
-company: "Collective IQ Group Ltd"
+company: Collective IQ Group Ltd
 parent_page: null
 categories: [expert-networks]
-subcategory: null
+subcategory: call-brokering-networks
 listed: true
 status: independent
-ownership_note: "Homepage states it is owned by Collective IQ Group Ltd (holding company, 2024 Series B led by Kayne Anderson, 2024-11)"
+ownership_note: Homepage states it is owned by Collective IQ Group Ltd (holding company, 2024 Series B led by Kayne Anderson, 2024-11)
 verify_after: null
 founded: 2017
-hq: "London, UK"
-funding: "$20M Series B 2024-11 (Kayne Anderson Partners Fund V, sub-advised by Composition Capital); $6M 2021-03 (Fuel Ventures, Plug and Play)"
+hq: London, UK
+funding: $20M Series B 2024-11 (Kayne Anderson Partners Fund V, sub-advised by Composition Capital); $6M 2021-03 (Fuel Ventures, Plug and Play)
 hf_traction: unverified
 asset_classes: [equities, private-markets]
 data_types: [expert-calls, transcripts, alternative-data, ai-research]
@@ -27,7 +27,7 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: [sp-global]
-direct: "true"
+direct: 'true'
 rating: 3
 rating_note: Funded London expert network with API/MCP and Capital IQ Pro listing; no named hedge-fund clients found.
 rating_date: 2026-12-11

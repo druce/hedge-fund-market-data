@@ -7,15 +7,15 @@ website: https://www.pascalailabs.com
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: model-integrated-research
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
-founded: "2024 (per search-engine summary of aggregator profiles; unverified)"
-hq: "Bangalore, India (offices in New York and London per 2025-09-15 release)"
-funding: "$3.1M seed, announced 2025-09-15, led by Kalaari Capital"
-hf_traction: "Named: Kotak Mahindra AMC (deployment announced 2026-02-09) and ICICI Prudential AMC (logo only); no named hedge fund. 25+ firms is a company claim, 2025-09"
+founded: 2024 (per search-engine summary of aggregator profiles; unverified)
+hq: Bangalore, India (offices in New York and London per 2025-09-15 release)
+funding: $3.1M seed, announced 2025-09-15, led by Kalaari Capital
+hf_traction: 'Named: Kotak Mahindra AMC (deployment announced 2026-02-09) and ICICI Prudential AMC (logo only); no named hedge fund. 25+ firms is a company claim, 2025-09'
 asset_classes: [equities]
 data_types: [ai-research, filings, broker-research]
 delivery: [web-app, excel-add-in, mcp-server, api]
@@ -23,11 +23,11 @@ history_depth: unverified
 latency: [unverified]
 point_in_time: unverified
 pricing_model: [enterprise]
-free_tier: "no free tier stated; demo only"
+free_tier: no free tier stated; demo only
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: Real product, 2 named Indian asset-manager customers, $3.1M seed; no named hedge fund; claims self-reported.
 rating_date: 2026-12-11

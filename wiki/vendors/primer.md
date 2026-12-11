@@ -7,15 +7,15 @@ website: https://www.primerapp.com/
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: public-equity-ai-analysts
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
-founded: "2023 (per Finovate listing)"
-hq: "London, UK (per Finovate listing)"
-funding: "Raising a seed round per Finovate listing (FinovateEurope 2025); amount unverified"
-hf_traction: "Anonymous testimonials from single- and multi-manager hedge fund analysts/PMs on vendor site, 2026-07-28; no named firms"
+founded: 2023 (per Finovate listing)
+hq: London, UK (per Finovate listing)
+funding: Raising a seed round per Finovate listing (FinovateEurope 2025); amount unverified
+hf_traction: Anonymous testimonials from single- and multi-manager hedge fund analysts/PMs on vendor site, 2026-07-28; no named firms
 asset_classes: [equities]
 data_types: [ai-research, filings, transcripts]
 delivery: [web-app]
@@ -23,11 +23,11 @@ history_depth: unverified
 latency: [unverified]
 point_in_time: unverified
 pricing_model: [subscription, enterprise]
-free_tier: "Self-serve trial available (2026-07-28)"
+free_tier: Self-serve trial available (2026-07-28)
 redistribution: unverified
-ai_use_terms: "permitted: vendor states customer data is ring-fenced and never used to train models (2026-07-28); contract terms unverified"
+ai_use_terms: 'permitted: vendor states customer data is ring-fenced and never used to train models (2026-07-28); contract terms unverified'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: Real equity-research agent with sold tiers; customers anonymous, no named funds, no independent press; rated 2.
 rating_date: 2026-12-11

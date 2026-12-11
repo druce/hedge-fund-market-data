@@ -7,15 +7,15 @@ website: https://www.dowjones.com/
 company: News Corp
 parent_page: news-corp
 categories: [news-sentiment]
-subcategory: null
+subcategory: institutional-newswires
 listed: true
 status: subsidiary
-ownership_note: "Dow Jones segment of News Corp (Nasdaq: NWSA/NWS), per FY2025 10-K, 2025-06-30"
+ownership_note: 'Dow Jones segment of News Corp (Nasdaq: NWSA/NWS), per FY2025 10-K, 2025-06-30'
 verify_after: null
 founded: unverified
 hq: unverified
 funding: unverified
-hf_traction: "Hedge fund managers named as target audience for the algo feed (WatersTechnology, 2007-03); 10-K says Newswires is an input to automated trading (FY2025); no named funds found"
+hf_traction: Hedge fund managers named as target audience for the algo feed (WatersTechnology, 2007-03); 10-K says Newswires is an input to automated trading (FY2025); no named funds found
 asset_classes: [unverified]
 data_types: [news]
 delivery: [unverified]
@@ -29,7 +29,7 @@ ai_use_terms: unverified
 available_via: []
 direct: unverified
 rating: 4
-rating_note: "Source-of-record newswire, algo-trading input, News Corp segment; no named hedge-fund customers found, so not 5"
+rating_note: Source-of-record newswire, algo-trading input, News Corp segment; no named hedge-fund customers found, so not 5
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

@@ -7,27 +7,27 @@ website: https://optionmetrics.com/
 company: null
 parent_page: null
 categories: [realtime-tick-derivatives]
-subcategory: null
+subcategory: options-analytics
 listed: true
 status: acquired-pending
-ownership_note: "Reported sold by Leeds Equity Partners to Equality Asset Management; completion announced 2026-08-05 (Leeds release via mirror; wire page not opened); founder/CEO David Hait reinvested"
+ownership_note: Reported sold by Leeds Equity Partners to Equality Asset Management; completion announced 2026-08-05 (Leeds release via mirror; wire page not opened); founder/CEO David Hait reinvested
 verify_after: 2027-01-31
-founded: "1999 (per vendor landing page and Leeds release)"
-hq: "New York City"
-funding: "PE-backed: Leeds Equity Partners invested 2021, sold to Equality Asset Management 2026-08-05; terms undisclosed"
+founded: 1999 (per vendor landing page and Leeds release)
+hq: New York City
+funding: 'PE-backed: Leeds Equity Partners invested 2021, sold to Equality Asset Management 2026-08-05; terms undisclosed'
 hf_traction: unverified
 asset_classes: [equities, options, futures]
 data_types: [options-analytics, prices-historical, corporate-actions]
 delivery: [flat-files-sftp, cloud-share]
-history_depth: "US options from January 1996 (2026-12-11); Europe from 2002 per WRDS"
+history_depth: US options from January 1996 (2026-12-11); Europe from 2002 per WRDS
 latency: [eod, intraday]
 point_in_time: unverified
 pricing_model: [unverified]
-free_tier: "unverified: sample data available for internal evaluation only"
-redistribution: "unverified: sample terms bar redistribution, external sharing and commercial use; full licence not seen"
+free_tier: 'unverified: sample data available for internal evaluation only'
+redistribution: 'unverified: sample terms bar redistribution, external sharing and commercial use; full licence not seen'
 ai_use_terms: unverified
 available_via: [snowflake-marketplace, crsp-wrds]
-direct: "true"
+direct: 'true'
 rating: 4
 rating_note: Academic and industry standard for historical options data since 1996; 300-350+ institutions claimed; no named hedge funds found.
 rating_date: 2026-12-11

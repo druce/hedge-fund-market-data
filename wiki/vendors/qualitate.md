@@ -7,15 +7,15 @@ website: https://qualitate.io/
 company: null
 parent_page: null
 categories: [expert-networks]
-subcategory: null
+subcategory: call-brokering-networks
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: unverified
-hq: "New York, NY (inferred from job postings, not stated by vendor)"
-funding: "$7M seed, led by IA Ventures and Crew Capital (reported 2026-04-21)"
-hf_traction: "Named customers on vendor homepage 2026-12-11 include Alger, Squarepoint Capital, Blue Ladder Capital, Harvey Capital Partners; company claims 100+ customers (homepage) / 200+ (2026-04 article)"
+hq: New York, NY (inferred from job postings, not stated by vendor)
+funding: $7M seed, led by IA Ventures and Crew Capital (reported 2026-04-21)
+hf_traction: Named customers on vendor homepage 2026-12-11 include Alger, Squarepoint Capital, Blue Ladder Capital, Harvey Capital Partners; company claims 100+ customers (homepage) / 200+ (2026-04 article)
 asset_classes: [multi-asset]
 data_types: [expert-calls, transcripts, sentiment, ai-research]
 delivery: [web-app, api, mcp-server]
@@ -25,9 +25,9 @@ point_in_time: unverified
 pricing_model: [unverified]
 free_tier: unverified
 redistribution: unverified
-ai_use_terms: "unverified: homepage says customers' proprietary discussions are excluded from the shared library; LLM-use licence terms not found"
+ai_use_terms: 'unverified: homepage says customers'' proprietary discussions are excluded from the shared library; LLM-use licence terms not found'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
 rating_note: Real AI-native expert platform with named funds (Squarepoint, Alger) but young, seed-stage, mostly company-claimed traction.
 rating_date: 2026-12-11

@@ -7,15 +7,15 @@ website: https://www.dataminr.com/
 company: null
 parent_page: null
 categories: [news-sentiment]
-subcategory: null
+subcategory: institutional-newswires
 listed: true
 status: independent
-ownership_note: "Private. Agreed to acquire ThreatConnect (announced 2025-10-21, $290M); close not confirmed from a primary source"
+ownership_note: Private. Agreed to acquire ThreatConnect (announced 2025-10-21, $290M); close not confirmed from a primary source
 verify_after: null
-founded: "2009 (Wikipedia)"
-hq: "New York, NY"
-funding: "2025: $85M (Mar), $100M convertible debt (Apr), $300M financing led by Fortress and NightDragon (Sep); valuation undisclosed"
-hf_traction: "IBTimes 2016-08: unnamed finance clients receive alerts (Chipotle example); no named funds found"
+founded: 2009 (Wikipedia)
+hq: New York, NY
+funding: '2025: $85M (Mar), $100M convertible debt (Apr), $300M financing led by Fortress and NightDragon (Sep); valuation undisclosed'
+hf_traction: 'IBTimes 2016-08: unnamed finance clients receive alerts (Chipotle example); no named funds found'
 asset_classes: [multi-asset]
 data_types: [news, event-calendar]
 delivery: [api, web-app]
@@ -27,9 +27,9 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
-rating_note: "Established real-time event-alert vendor with large enterprise/government base; named hedge-fund use not found."
+rating_note: Established real-time event-alert vendor with large enterprise/government base; named hedge-fund use not found.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

@@ -7,15 +7,15 @@ website: https://pinegap.ai
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: public-equity-ai-analysts
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: 2024
-hq: "New York, US (tech team in Bangalore)"
-funding: "$2.5M seed (2024-04, SVQuad, Inventus); $8M Series A (2026-08-05, led by Stellaris)"
-hf_traction: "Company claim, 2026-08: 100+ institutional clients (hedge funds, long-only, RIAs), none named"
+hq: New York, US (tech team in Bangalore)
+funding: $2.5M seed (2024-04, SVQuad, Inventus); $8M Series A (2026-08-05, led by Stellaris)
+hf_traction: 'Company claim, 2026-08: 100+ institutional clients (hedge funds, long-only, RIAs), none named'
 asset_classes: [equities]
 data_types: [ai-research, transcripts, filings]
 delivery: [web-app]
@@ -27,7 +27,7 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: Real product, $8M Series A, claims 100+ institutional clients but none named; no buy-side evidence.
 rating_date: 2026-12-11

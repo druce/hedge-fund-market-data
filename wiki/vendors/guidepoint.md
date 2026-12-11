@@ -7,15 +7,15 @@ website: https://www.guidepoint.com/
 company: null
 parent_page: null
 categories: [expert-networks]
-subcategory: null
+subcategory: call-brokering-networks
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: 2003
-hq: "New York, NY, US"
+hq: New York, NY, US
 funding: unverified
-hf_traction: "Company claim only (hedge-fund page, 2026-12-11): serves hedge-fund teams; no named funds or counts found"
+hf_traction: 'Company claim only (hedge-fund page, 2026-12-11): serves hedge-fund teams; no named funds or counts found'
 asset_classes: [multi-asset]
 data_types: [expert-calls, transcripts, alternative-data]
 delivery: [web-app, api, mcp-server]
@@ -25,9 +25,9 @@ point_in_time: unverified
 pricing_model: [unverified]
 free_tier: unverified
 redistribution: unverified
-ai_use_terms: "restricted: MCP requires an active Insights subscription; queries/outputs not used to train Guidepoint or third-party models (company page, 2026-12-11); transcript reuse terms unverified"
+ai_use_terms: 'restricted: MCP requires an active Insights subscription; queries/outputs not used to train Guidepoint or third-party models (company page, 2026-12-11); transcript reuse terms unverified'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 4
 rating_note: Top-tier expert network (2003, 2,000+ staff, 5,000+ clients claimed); no named funds or pricing sourced; adoption inferred from scale.
 rating_date: 2026-12-11

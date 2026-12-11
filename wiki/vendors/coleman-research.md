@@ -4,18 +4,18 @@ slug: coleman-research
 kind: vendor
 aka: []
 website: https://www.colemanrg.com/
-company: "VisasQ"
+company: VisasQ
 parent_page: null
 categories: [expert-networks]
-subcategory: null
+subcategory: call-brokering-networks
 listed: true
 status: subsidiary
-ownership_note: "Subsidiary of VisasQ Inc. (TSE: 4490); acquisition completed 2021-11-01 per PR Newswire."
+ownership_note: 'Subsidiary of VisasQ Inc. (TSE: 4490); acquisition completed 2021-11-01 per PR Newswire.'
 verify_after: null
 founded: 2003
 hq: unverified
-funding: "Acquired by VisasQ for about $103M (announced 2021-08-18)"
-hf_traction: "Hedge-fund case study on vendor site, fund unnamed, 2026-12; no named funds found"
+funding: Acquired by VisasQ for about $103M (announced 2021-08-18)
+hf_traction: Hedge-fund case study on vendor site, fund unnamed, 2026-12; no named funds found
 asset_classes: [multi-asset]
 data_types: [expert-calls]
 delivery: [unverified]
@@ -27,7 +27,7 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 4
 rating_note: Established expert network since 2003; 260k+ experts, 1,000+ clients combined with VisasQ (company claims); no named funds found.
 rating_date: 2026-12-11

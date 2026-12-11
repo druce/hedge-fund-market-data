@@ -7,15 +7,15 @@ website: https://finbar.com/
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: model-integrated-research
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: 2023
-hq: "London, United Kingdom"
-funding: "Pre-seed, amount undisclosed (announced 2025-06-18); investors Nama Ventures, Y Combinator, Oxford Seed Fund, Founders Capital, Unpopular Ventures"
-hf_traction: "Vendor-claimed customers with >$250bn total AUM; anonymous testimonials from PMs/analysts at self-described top-5/10/20 AUM hedge funds (company site, 2026-12-11); no named funds"
+hq: London, United Kingdom
+funding: Pre-seed, amount undisclosed (announced 2025-06-18); investors Nama Ventures, Y Combinator, Oxford Seed Fund, Founders Capital, Unpopular Ventures
+hf_traction: Vendor-claimed customers with >$250bn total AUM; anonymous testimonials from PMs/analysts at self-described top-5/10/20 AUM hedge funds (company site, 2026-12-11); no named funds
 asset_classes: [equities]
 data_types: [fundamentals, ai-research]
 delivery: [web-app, excel-add-in, api, mcp-server]
@@ -27,7 +27,7 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: YC W25 start-up, 4-person team, anonymous top-fund testimonials only; no named funds or press beyond pre-seed round.
 rating_date: 2026-12-11

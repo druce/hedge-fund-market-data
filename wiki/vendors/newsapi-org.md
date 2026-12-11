@@ -7,7 +7,7 @@ website: https://newsapi.org/
 company: null
 parent_page: null
 categories: [news-sentiment]
-subcategory: null
+subcategory: low-cost-news-apis
 listed: true
 status: independent
 ownership_note: null
@@ -19,15 +19,15 @@ hf_traction: unverified
 asset_classes: [unverified]
 data_types: [news]
 delivery: [api]
-history_depth: "Up to 5 years of search on paid plans, 1 month on free plan (pricing page, 2026-12-11)"
+history_depth: Up to 5 years of search on paid plans, 1 month on free plan (pricing page, 2026-12-11)
 latency: [delayed, real-time]
 point_in_time: unverified
 pricing_model: [freemium, subscription]
-free_tier: "Developer plan: 100 requests/day, 24-hour delay, dev/testing only"
-redistribution: "display-only: no public release of data or republishing copyrighted material (terms, 2026-12-11)"
-ai_use_terms: "unverified: terms do not mention AI or ML"
+free_tier: 'Developer plan: 100 requests/day, 24-hour delay, dev/testing only'
+redistribution: 'display-only: no public release of data or republishing copyrighted material (terms, 2026-12-11)'
+ai_use_terms: 'unverified: terms do not mention AI or ML'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: Real, widely used developer news API with public pricing; no named buy-side customers found.
 rating_date: 2026-12-11

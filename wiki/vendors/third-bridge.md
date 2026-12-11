@@ -2,20 +2,20 @@
 name: Third Bridge
 slug: third-bridge
 kind: vendor
-aka: ["Third Bridge (Forum)", Cognolink]
+aka: [Third Bridge (Forum), Cognolink]
 website: https://www.thirdbridge.com/
 company: null
 parent_page: null
 categories: [expert-networks]
-subcategory: null
+subcategory: call-brokering-networks
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: 2007
-hq: "London, UK (third-party directory)"
+hq: London, UK (third-party directory)
 funding: unverified
-hf_traction: "Company claims (2021-01 IK release; 2026-03 MCP release): clients include hedge funds; no named funds or counts found"
+hf_traction: 'Company claims (2021-01 IK release; 2026-03 MCP release): clients include hedge funds; no named funds or counts found'
 asset_classes: [multi-asset]
 data_types: [expert-calls, transcripts]
 delivery: [web-app, mcp-server]
@@ -25,9 +25,9 @@ point_in_time: unverified
 pricing_model: [per-seat]
 free_tier: unverified
 redistribution: unverified
-ai_use_terms: "MCP exposes 100,000+ transcripts to client LLMs (company, 2026-03); training/reuse terms not stated"
+ai_use_terms: MCP exposes 100,000+ transcripts to client LLMs (company, 2026-03); training/reuse terms not stated
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 4
 rating_note: Top-tier expert network (2007, ~GBP 215M FY2023 revenue per directory, Bloomberg distribution); no named funds sourced.
 rating_date: 2026-12-11

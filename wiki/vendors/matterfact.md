@@ -7,15 +7,15 @@ website: https://www.matterfact.com/
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: public-equity-ai-analysts
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
-founded: "2025 (LinkedIn listing, 2026-07-20)"
+founded: 2025 (LinkedIn listing, 2026-07-20)
 hq: New York, NY
 funding: unverified
-hf_traction: "Vendor states a top-four hedge fund (unnamed) uses it firm-wide; testimonials from Newbrook Capital, Value Line, Mizuho; company claims, 2026-12-11"
+hf_traction: Vendor states a top-four hedge fund (unnamed) uses it firm-wide; testimonials from Newbrook Capital, Value Line, Mizuho; company claims, 2026-12-11
 asset_classes: [equities]
 data_types: [filings, transcripts, expert-calls, alternative-data, ai-research, research-search]
 delivery: [web-app, api, mcp-server]
@@ -23,11 +23,11 @@ history_depth: unverified
 latency: [unverified]
 point_in_time: unverified
 pricing_model: [enterprise]
-free_tier: "no"
+free_tier: 'no'
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: Real product, vendor-claimed top-4 fund customer unnamed; 2025 start-up with 2-10 staff; no independent press found.
 rating_date: 2026-12-11

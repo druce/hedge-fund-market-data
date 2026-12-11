@@ -4,16 +4,16 @@ slug: plux
 kind: vendor
 aka: []
 website: https://plux.ai/
-company: "Rogo"
+company: Rogo
 parent_page: rogo
 categories: [research-qa]
-subcategory: null
+subcategory: other
 listed: true
 status: acquired
-ownership_note: "Acquired by Rogo; Rogo announced it 2026-03-23 (team joined 'earlier this year'); terms undisclosed"
+ownership_note: Acquired by Rogo; Rogo announced it 2026-03-23 (team joined 'earlier this year'); terms undisclosed
 verify_after: null
 founded: 2024
-hq: "London, UK (per Rogo); LinkedIn lists Dover, Delaware"
+hq: London, UK (per Rogo); LinkedIn lists Dover, Delaware
 funding: unverified
 hf_traction: unverified
 asset_classes: [unverified]
@@ -27,7 +27,7 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "false"
+direct: 'false'
 rating: 1
 rating_note: Two-founder startup absorbed into Rogo in 2026; no standalone product, customers or buy-side use evidenced.
 rating_date: 2026-12-11

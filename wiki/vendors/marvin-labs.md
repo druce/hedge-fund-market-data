@@ -7,13 +7,13 @@ website: https://www.marvin-labs.com
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: public-equity-ai-analysts
 listed: true
 status: independent
-ownership_note: "Founder-led, bootstrapped, no outside investors per company about page, 2026-07-20"
+ownership_note: Founder-led, bootstrapped, no outside investors per company about page, 2026-07-20
 verify_after: null
 founded: 2024
-hq: "London, UK"
+hq: London, UK
 funding: bootstrapped
 hf_traction: unverified
 asset_classes: [equities]
@@ -23,11 +23,11 @@ history_depth: unverified
 latency: [unverified]
 point_in_time: unverified
 pricing_model: [usage, subscription]
-free_tier: "$10 of usage at signup on pay-as-you-go plan (2026-12-11)"
+free_tier: $10 of usage at signup on pay-as-you-go plan (2026-12-11)
 redistribution: display-only
-ai_use_terms: "unverified: terms treat Research Content as confidential; silent on model training"
+ai_use_terms: 'unverified: terms treat Research Content as confidential; silent on model training'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: Real product, bootstrapped 2024 start-up with usage pricing; no named funds or institutional customers found.
 rating_date: 2026-12-11

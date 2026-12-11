@@ -7,10 +7,10 @@ website: https://www.lseg.com/
 company: London Stock Exchange Group (LSEG)
 parent_page: lseg
 categories: [news-sentiment]
-subcategory: null
+subcategory: institutional-newswires
 listed: true
 status: subsidiary
-ownership_note: "Product of LSEG; Reuters content supplied under a 30-year agreement with Thomson Reuters that began in 2018 (Thomson Reuters/LSEG release, 2023-01-17)."
+ownership_note: Product of LSEG; Reuters content supplied under a 30-year agreement with Thomson Reuters that began in 2018 (Thomson Reuters/LSEG release, 2023-01-17).
 verify_after: null
 founded: unverified
 hq: unverified
@@ -19,15 +19,15 @@ hf_traction: unverified
 asset_classes: [multi-asset]
 data_types: [news, sentiment]
 delivery: [streaming-feed, api, flat-files-sftp, terminal-desktop, mcp-server]
-history_depth: "Reuters news archive from 1996; news analytics from 2003 (LSEG, 2026-12-11)"
+history_depth: Reuters news archive from 1996; news analytics from 2003 (LSEG, 2026-12-11)
 latency: [real-time]
-point_in_time: "yes"
+point_in_time: 'yes'
 pricing_model: [enterprise]
 free_tier: unverified
 redistribution: non-display
-ai_use_terms: "unverified: licences cover programmatic internal use incl. algorithmic trading; no LLM/RAG clause found"
+ai_use_terms: 'unverified: licences cover programmatic internal use incl. algorithmic trading; no LLM/RAG clause found'
 available_via: [lseg]
-direct: "true"
+direct: 'true'
 rating: 4
 rating_note: Exclusive Reuters distributor for finance; MRN sold for algo/event trading; no named fund customers found, so 4 not 5.
 rating_date: 2026-12-11

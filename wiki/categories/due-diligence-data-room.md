@@ -3,7 +3,7 @@ name: Due Diligence & Data-Room Agents
 slug: due-diligence-data-room
 cluster: ai-research-tools
 csv_label: Due Diligence & Data-Room Agents
-vendor_count: 8
+vendor_count: 9
 last_verified: 2026-12-11
 ---
 
@@ -15,6 +15,7 @@ AI over deal data rooms and diligence documents, plus the data-room and private-
 
 | Vendor | One-liner | Status | Direct? | Via | Rating |
 |---|---|---|---|---|---|
+| [Preqin](../vendors/preqin.md) | Private-markets data and research platform covering private equity, venture capital, private credit, real… | acquired | true | — | 4 |
 | [Anduin](../vendors/anduin.md) | Investor-onboarding and fund-subscription platform for private-markets fund managers, with a marketing data… | independent | true | — | 3 |
 | [Ansarada](../vendors/ansarada.md) | Virtual data room and deal-management platform for M&A, capital raising and procurement, sold as software… | acquired | unverified | — | 3 |
 | [Datasite](../vendors/datasite.md) | Virtual data room and deal-workflow platform for M&A, owned by CapVest Partners, that since 2025 also owns… | pe-owned | true | — | 3 |
@@ -57,3 +58,4 @@ As of 2026-12-11, no vendor page in this category lists an aggregator or marketp
 - **Source gaps:** the carta.com, Anduin and Business Wire (ToltIQ Series A) pages returned 403, so some claims rest on search summaries.
 - **Possible mis-categorisation:** [Carta](../vendors/carta.md) (fund admin, cap tables) and [Anduin](../vendors/anduin.md) (investor onboarding) are private-markets workflow software, not diligence tools. Both pages say they sit at or outside the edge of scope and were kept under the no-filtering decision. [Finpilot](../vendors/finpilot.md) is an allocator-facing AI layer and could fit [Investment-Management Agent Platforms](agent-platforms.md) or [Research / Q&A / Chat-Over-Docs](research-qa.md) better. No better category is stated on the other pages.
 - **Size:** 8 vendors, under the 20-per-category guideline, and no subcategories are defined.
+- **Moved (curator, 2026-12-11):** [Preqin](../vendors/preqin.md) moved here from [Market Data Terminals & Enterprise Data Platforms](terminals-platforms.md); the prose sections above predate the move and do not yet discuss it.

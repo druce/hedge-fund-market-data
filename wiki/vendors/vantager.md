@@ -7,10 +7,10 @@ website: https://www.msci.com/data-and-analytics/private-asset-solutions/ai-for-
 company: MSCI
 parent_page: msci
 categories: [research-qa]
-subcategory: null
+subcategory: enterprise-doc-analysis
 listed: true
 status: acquired
-ownership_note: "Acquired by MSCI Inc., announced 2026-03-02 (press release says MSCI 'has acquired'; terms undisclosed)"
+ownership_note: Acquired by MSCI Inc., announced 2026-03-02 (press release says MSCI 'has acquired'; terms undisclosed)
 verify_after: null
 founded: 2024
 hq: New York
@@ -27,7 +27,7 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: Founded 2024, now an MSCI unit; no customers named, buyers are LPs not hedge funds, so low buy-side salience.
 rating_date: 2026-12-11

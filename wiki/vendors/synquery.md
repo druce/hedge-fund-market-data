@@ -7,14 +7,14 @@ website: https://www.synquery.ai/
 company: null
 parent_page: null
 categories: [expert-networks]
-subcategory: null
+subcategory: call-brokering-networks
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: 2024
-hq: "Nashville, TN (LinkedIn); Boston listed by some aggregators"
-funding: "Backed by Afore Capital, Audacious Ventures, Caesar Ventures; amount undisclosed (unverified)"
+hq: Nashville, TN (LinkedIn); Boston listed by some aggregators
+funding: Backed by Afore Capital, Audacious Ventures, Caesar Ventures; amount undisclosed (unverified)
 hf_traction: unverified
 asset_classes: [unverified]
 data_types: [expert-calls, transcripts]

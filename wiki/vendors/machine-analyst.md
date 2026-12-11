@@ -7,10 +7,10 @@ website: https://www.machineanalyst.com/
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: public-equity-ai-analysts
 listed: true
 status: independent
-ownership_note: "Machine Analyst is the market-facing brand of FYVA LTD (UK company 15083875, incorporated 2023-08-20); shareholders are the two founder-directors plus three individuals, no institutional investor on the register at the 2026-08-09 confirmation statement."
+ownership_note: Machine Analyst is the market-facing brand of FYVA LTD (UK company 15083875, incorporated 2023-08-20); shareholders are the two founder-directors plus three individuals, no institutional investor on the register at the 2026-08-09 confirmation statement.
 verify_after: null
 founded: 2023
 hq: London, UK
@@ -27,7 +27,7 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: Two-founder UK startup, 7 staff per LinkedIn, no named customers or press; access gated; traction self-claimed only.
 rating_date: 2026-12-11

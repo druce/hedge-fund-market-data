@@ -7,29 +7,29 @@ website: https://intrinio.com/
 company: null
 parent_page: null
 categories: [developer-apis]
-subcategory: null
+subcategory: multi-asset-rest-apis
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: unverified
 hq: unverified
-funding: "$5M Series A (2019-04), per FA Magazine; total unverified"
-hf_traction: "unverified; company-claimed customers Vanguard, Robinhood, RBC, ARK Invest, Broadridge (blog, 2026-06-25)"
+funding: $5M Series A (2019-04), per FA Magazine; total unverified
+hf_traction: unverified; company-claimed customers Vanguard, Robinhood, RBC, ARK Invest, Broadridge (blog, 2026-06-25)
 asset_classes: [equities, options, funds-etfs]
 data_types: [prices-realtime, prices-delayed, prices-historical, options-analytics, fundamentals, estimates, index-data, news, corporate-actions]
 delivery: [api, streaming-feed, flat-files-sftp, cloud-share, mcp-server, python-sdk]
-history_depth: "US fundamentals back to 2006; EOD prices 50+ years (pricing page, 2026-12-11)"
+history_depth: US fundamentals back to 2006; EOD prices 50+ years (pricing page, 2026-12-11)
 latency: [real-time, delayed, eod]
 point_in_time: unverified
 pricing_model: [subscription, enterprise]
-free_tier: "No free tier; free trials on Individual and Startup plans (2026-12-11)"
-redistribution: "display-only: Individual plan no redistribution or display; Startup includes commercial use and display rights; Enterprise unverified"
+free_tier: No free tier; free trials on Individual and Startup plans (2026-12-11)
+redistribution: 'display-only: Individual plan no redistribution or display; Startup includes commercial use and display rights; Enterprise unverified'
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
-rating_note: "Decade-plus developer data API, self-serve pricing, claimed institutional customers; no sourced hedge-fund use."
+rating_note: Decade-plus developer data API, self-serve pricing, claimed institutional customers; no sourced hedge-fund use.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

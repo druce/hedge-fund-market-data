@@ -7,13 +7,13 @@ website: https://www.capvision.com/
 company: null
 parent_page: null
 categories: [expert-networks]
-subcategory: null
+subcategory: call-brokering-networks
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
-founded: "2006 (third-party profile; a PitchBook snippet says 2008)"
-hq: "Shanghai (third-party profile); other listings cite New York"
+founded: 2006 (third-party profile; a PitchBook snippet says 2008)
+hq: Shanghai (third-party profile); other listings cite New York
 funding: unverified
 hf_traction: unverified
 asset_classes: [unverified]

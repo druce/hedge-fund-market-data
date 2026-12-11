@@ -7,13 +7,13 @@ website: https://twelvedata.com/
 company: null
 parent_page: null
 categories: [developer-apis]
-subcategory: null
+subcategory: multi-asset-rest-apis
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
-founded: "2020 (company About page schema; third-party Datarade says 2018)"
-hq: "Singapore (Twelve Data Pte. Ltd., per llms.txt)"
+founded: 2020 (company About page schema; third-party Datarade says 2018)
+hq: Singapore (Twelve Data Pte. Ltd., per llms.txt)
 funding: unverified
 hf_traction: unverified
 asset_classes: [equities, fx, crypto, funds-etfs, commodities, govt-bonds]
@@ -23,11 +23,11 @@ history_depth: unverified
 latency: [real-time, eod, intraday]
 point_in_time: unverified
 pricing_model: [freemium, subscription]
-free_tier: "Basic plan: 8 credits/min, 800 requests/day, 3 markets, internal non-display use only (2026-12-11)"
+free_tier: 'Basic plan: 8 credits/min, 800 requests/day, 3 markets, internal non-display use only (2026-12-11)'
 redistribution: display-only
-ai_use_terms: "unverified: terms do not mention AI/ML/LLM; internal-use-only default"
+ai_use_terms: 'unverified: terms do not mention AI/ML/LLM; internal-use-only default'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
 rating_note: Real multi-asset API with public pricing and MCP server; no named institutional customers found, so no higher.
 rating_date: 2026-12-11

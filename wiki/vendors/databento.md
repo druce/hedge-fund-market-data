@@ -7,27 +7,27 @@ website: https://databento.com/
 company: null
 parent_page: null
 categories: [realtime-tick-derivatives]
-subcategory: null
+subcategory: normalized-feeds-tick-platforms
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
-founded: "2019-02"
-hq: "unverified (team across New York, Chicago, San Francisco, Sydney; no single HQ stated)"
-funding: "Series A 2021-11 over $27M; Series B $97M 2026-07-09 led by NEA (company blog)"
-hf_traction: "Temple Capital (crypto-vol hedge fund) case study, 2026-07; unnamed major quant hedge fund chose Databento as primary options data provider and invested, 2025; logos incl. DRW, Belvedere, Morgan Stanley; company claims 3,000+ firms, 'many of the world's largest hedge funds' (2026-07)"
+founded: 2019-02
+hq: unverified (team across New York, Chicago, San Francisco, Sydney; no single HQ stated)
+funding: Series A 2021-11 over $27M; Series B $97M 2026-07-09 led by NEA (company blog)
+hf_traction: Temple Capital (crypto-vol hedge fund) case study, 2026-07; unnamed major quant hedge fund chose Databento as primary options data provider and invested, 2025; logos incl. DRW, Belvedere, Morgan Stanley; company claims 3,000+ firms, 'many of the world's largest hedge funds' (2026-07)
 asset_classes: [equities, options, futures, fx]
 data_types: [prices-realtime, prices-historical, tick-order-book, reference-data, corporate-actions]
 delivery: [api, streaming-feed, flat-files-sftp, python-sdk]
-history_depth: "up to 15 years of normalized data per company homepage (2026-07-20)"
+history_depth: up to 15 years of normalized data per company homepage (2026-07-20)
 latency: [real-time]
 point_in_time: unverified
 pricing_model: [usage, subscription]
-free_tier: "$125 free credits on signup, shared per team, expire after 6 months (2026-12-11)"
-redistribution: "unverified: internal business use only; redistribution restricted, needs approval/enterprise contract and attribution"
-ai_use_terms: "unverified: user agreement does not mention AI/ML or model training"
+free_tier: $125 free credits on signup, shared per team, expire after 6 months (2026-12-11)
+redistribution: 'unverified: internal business use only; redistribution restricted, needs approval/enterprise contract and attribution'
+ai_use_terms: 'unverified: user agreement does not mention AI/ML or model training'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 4
 rating_note: Multi-year, profitable, 3,000+ users claimed, named quant/prop customers; hedge-fund names few and company-claimed.
 rating_date: 2026-12-11

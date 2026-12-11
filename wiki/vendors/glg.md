@@ -7,15 +7,15 @@ website: https://glg.com/
 company: null
 parent_page: null
 categories: [expert-networks]
-subcategory: null
+subcategory: call-brokering-networks
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: 1998
-hq: "New York, NY, USA"
-funding: "SFW Capital Partners acquired a 43% interest 2015-12-17 (S-1, 2021); Silver Lake, Bessemer also listed as backers (Wikipedia); IPO filed 2021-10, withdrawn 2022-03"
-hf_traction: "Client mix per S-1 (2021-06-30): 2,700+ subscription clients incl. 500 public equity investment firms and 800 PE funds; no named funds; filing gives no hedge-fund revenue share"
+hq: New York, NY, USA
+funding: SFW Capital Partners acquired a 43% interest 2015-12-17 (S-1, 2021); Silver Lake, Bessemer also listed as backers (Wikipedia); IPO filed 2021-10, withdrawn 2022-03
+hf_traction: 'Client mix per S-1 (2021-06-30): 2,700+ subscription clients incl. 500 public equity investment firms and 800 PE funds; no named funds; filing gives no hedge-fund revenue share'
 asset_classes: [multi-asset]
 data_types: [expert-calls, transcripts]
 delivery: [web-app, flat-files-sftp, mcp-server]
@@ -25,11 +25,11 @@ point_in_time: unverified
 pricing_model: [subscription]
 free_tier: unverified
 redistribution: unverified
-ai_use_terms: "permitted: via GLG MCP connector (OAuth, per-user entitlement); GLG states it does not use client data to train AI models; external-LLM licence for feed transcripts unverified"
+ai_use_terms: 'permitted: via GLG MCP connector (OAuth, per-user entitlement); GLG states it does not use client data to train AI models; external-LLM licence for feed transcripts unverified'
 available_via: [bloomberg, factset]
-direct: "true"
+direct: 'true'
 rating: 5
-rating_note: "One of the largest expert networks: $589M 2020 revenue, 2,700+ clients per S-1; transcripts on Bloomberg and FactSet; no named funds."
+rating_note: 'One of the largest expert networks: $589M 2020 revenue, 2,700+ clients per S-1; transcripts on Bloomberg and FactSet; no named funds.'
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

@@ -7,15 +7,15 @@ website: https://getcompound.ai/
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: model-integrated-research
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
-founded: "2025 (beta launched 2025-10-15, secondary source)"
-hq: "San Mateo, California"
-funding: "unverified (secondary source says bootstrapped)"
-hf_traction: "Logos shown on company site, 2026-12-11: Coatue, 783 Capital Partners, Octahedron Capital, Arix Research, Avra, Centri Consulting"
+founded: 2025 (beta launched 2025-10-15, secondary source)
+hq: San Mateo, California
+funding: unverified (secondary source says bootstrapped)
+hf_traction: 'Logos shown on company site, 2026-12-11: Coatue, 783 Capital Partners, Octahedron Capital, Arix Research, Avra, Centri Consulting'
 asset_classes: [equities, private-markets]
 data_types: [ai-research, filings]
 delivery: [web-app, excel-add-in, api]
@@ -25,9 +25,9 @@ point_in_time: unverified
 pricing_model: [unverified]
 free_tier: unverified
 redistribution: unverified
-ai_use_terms: "permitted: no training on customer data by default; customers own inputs and outputs (company claim)"
+ai_use_terms: 'permitted: no training on customer data by default; customers own inputs and outputs (company claim)'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: Real product with named fund logos and SOC 2 Type II, but launched Oct 2025; adoption evidence is logos only, no press.
 rating_date: 2026-12-11

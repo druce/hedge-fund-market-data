@@ -7,27 +7,27 @@ website: https://developer.oanda.com/exchange-rates-api/
 company: OANDA
 parent_page: null
 categories: [developer-apis]
-subcategory: null
+subcategory: broker-fx-apis
 listed: true
 status: subsidiary
-ownership_note: "OANDA group owned by CVC Asia Fund IV from 2018; acquired by FTMO, closed 2025-12-01 (OANDA press release 2025-12-02)"
+ownership_note: OANDA group owned by CVC Asia Fund IV from 2018; acquired by FTMO, closed 2025-12-01 (OANDA press release 2025-12-02)
 verify_after: null
 founded: unverified
 hq: unverified
-funding: "Not applicable (unit of OANDA group; owner FTMO, price undisclosed)"
+funding: Not applicable (unit of OANDA group; owner FTMO, price undisclosed)
 hf_traction: unverified
 asset_classes: [fx, commodities]
 data_types: [prices-realtime, prices-historical]
 delivery: [api, streaming-feed]
-history_depth: "Over 32 years (company claim, 2026-12-11)"
+history_depth: Over 32 years (company claim, 2026-12-11)
 latency: [real-time]
 point_in_time: unverified
 pricing_model: [subscription]
-free_tier: "7-day trial key with unlimited quotes; no permanent free plan found"
+free_tier: 7-day trial key with unlimited quotes; no permanent free plan found
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
 rating_note: Long-running FX rates source from a major FX group with published pricing; buy-side use only generic (hedge fund managers listed)
 rating_date: 2026-12-11

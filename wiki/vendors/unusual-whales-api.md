@@ -7,7 +7,7 @@ website: https://unusualwhales.com/
 company: null
 parent_page: null
 categories: [realtime-tick-derivatives]
-subcategory: null
+subcategory: options-analytics
 listed: true
 status: independent
 ownership_note: null
@@ -15,19 +15,19 @@ verify_after: null
 founded: unverified
 hq: unverified
 funding: unverified
-hf_traction: "unverified: only named testimonials are Perplexity, Yahoo Finance, Public (company site, 2026-12-11); no funds named"
+hf_traction: 'unverified: only named testimonials are Perplexity, Yahoo Finance, Public (company site, 2026-12-11); no funds named'
 asset_classes: [options, equities, futures]
 data_types: [options-analytics, prices-realtime, tick-order-book, insider-transactions, alternative-data]
 delivery: [api, streaming-feed, mcp-server, flat-files-sftp]
-history_depth: "1 year (Starter), 2 years (Basic, Startup) of history; some datasets from 2000 (OHLC), many options sets 2022-2026 (2026-12-11)"
+history_depth: 1 year (Starter), 2 years (Basic, Startup) of history; some datasets from 2000 (OHLC), many options sets 2022-2026 (2026-12-11)
 latency: [real-time, delayed]
 point_in_time: unverified
 pricing_model: [subscription, enterprise]
 free_tier: unverified
-redistribution: "unverified: Startup/API plans individual or startup use; redistribution licensing only on Professional & Enterprise upon approval"
-ai_use_terms: "unverified: MCP server and agent skills sold, but API terms of service not retrievable"
+redistribution: 'unverified: Startup/API plans individual or startup use; redistribution licensing only on Professional & Enterprise upon approval'
+ai_use_terms: 'unverified: MCP server and agent skills sold, but API terms of service not retrievable'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
 rating_note: Real API with public tiered pricing and Perplexity/Yahoo Finance testimonials; no named hedge fund users found.
 rating_date: 2026-12-11

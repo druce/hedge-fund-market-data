@@ -4,17 +4,17 @@ slug: kepler
 kind: vendor
 aka: []
 website: https://kepler.ai
-company: "Keru AI Inc."
+company: Keru AI Inc.
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: public-equity-ai-analysts
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: 2025
 hq: New York
-funding: "Undisclosed; investors named: Mantis VC, Company Ventures (kepler.ai, 2026-07-20); newsletter says $7M+ raised, unannounced (2026-06-07)"
+funding: 'Undisclosed; investors named: Mantis VC, Company Ventures (kepler.ai, 2026-07-20); newsletter says $7M+ raised, unannounced (2026-06-07)'
 hf_traction: unverified
 asset_classes: [equities]
 data_types: [filings, transcripts, ai-research]
@@ -25,9 +25,9 @@ point_in_time: unverified
 pricing_model: [unverified]
 free_tier: unverified
 redistribution: unverified
-ai_use_terms: "permitted: site states no training on customer data (2026-12-11); licence terms unverified"
+ai_use_terms: 'permitted: site states no training on customer data (2026-12-11); licence terms unverified'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
 rating_note: Real product, Anthropic case study and SOC 2 Type II; no named customers, founded 2025.
 rating_date: 2026-12-11

@@ -7,14 +7,14 @@ website: https://www.officehours.com/
 company: null
 parent_page: null
 categories: [expert-networks]
-subcategory: null
+subcategory: call-brokering-networks
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: unverified
-hq: "San Francisco, US (per Sacra, third party)"
-funding: "$5M seed, 2021-02-15, led by CRV (Susa Ventures, BoxGroup, Manresa, Greenoaks) per company blog; no later round found"
+hq: San Francisco, US (per Sacra, third party)
+funding: $5M seed, 2021-02-15, led by CRV (Susa Ventures, BoxGroup, Manresa, Greenoaks) per company blog; no later round found
 hf_traction: unverified
 asset_classes: [multi-asset]
 data_types: [expert-calls]
@@ -29,7 +29,7 @@ ai_use_terms: unverified
 available_via: []
 direct: unverified
 rating: 2
-rating_note: "Small VC-focused marketplace network ($5M seed, 2021); hedge-fund use claimed on its page but no named funds or scale evidence."
+rating_note: Small VC-focused marketplace network ($5M seed, 2021); hedge-fund use claimed on its page but no named funds or scale evidence.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

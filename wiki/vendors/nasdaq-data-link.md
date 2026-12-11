@@ -4,18 +4,18 @@ slug: nasdaq-data-link
 kind: vendor
 aka: [Nasdaq Data Link (formerly Quandl)]
 website: https://data.nasdaq.com/
-company: "Nasdaq"
+company: Nasdaq
 parent_page: null
-categories: [terminals-platforms]
-subcategory: null
+categories: [developer-apis, terminals-platforms]
+subcategory: multi-asset-rest-apis
 listed: true
 status: subsidiary
-ownership_note: "Unit of Nasdaq (Nasdaq: NDAQ); Nasdaq announced the Quandl acquisition 2018-12-04 (per trade press; Nasdaq IR page not fetchable); renamed Nasdaq Data Link 2021-09-08 (search summary)."
+ownership_note: 'Unit of Nasdaq (Nasdaq: NDAQ); Nasdaq announced the Quandl acquisition 2018-12-04 (per trade press; Nasdaq IR page not fetchable); renamed Nasdaq Data Link 2021-09-08 (search summary).'
 verify_after: null
-founded: "unverified (Quandl, Toronto-based)"
-hq: "unverified (Quandl was Toronto-based at acquisition)"
+founded: unverified (Quandl, Toronto-based)
+hq: unverified (Quandl was Toronto-based at acquisition)
 funding: unverified
-hf_traction: "Quandl: 8 of the world's 10 largest hedge funds and 14 of the 15 largest banks as users, per Nasdaq/trade-press claim at 2018-12 acquisition (Waterstechnology); no current figure"
+hf_traction: 'Quandl: 8 of the world''s 10 largest hedge funds and 14 of the 15 largest banks as users, per Nasdaq/trade-press claim at 2018-12 acquisition (Waterstechnology); no current figure'
 asset_classes: [multi-asset]
 data_types: [alternative-data, macro-economic, prices-historical]
 delivery: [api]
@@ -23,11 +23,11 @@ history_depth: unverified
 latency: [unverified]
 point_in_time: unverified
 pricing_model: [freemium]
-free_tier: "Free datasets plus an API-key free tier (50,000 calls/day per Nasdaq docs summary, 2026-12-11)"
+free_tier: Free datasets plus an API-key free tier (50,000 calls/day per Nasdaq docs summary, 2026-12-11)
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 4
 rating_note: Nasdaq-owned Quandl platform; 8 of top 10 hedge funds claimed at 2018 deal; current buy-side use and pricing not sourced.
 rating_date: 2026-12-11
@@ -68,7 +68,7 @@ Low-friction entry point for quants: free and a la carte premium datasets under 
 - Per the seed sheet (2026-12-11): "Product of Nasdaq (Nasdaq: NDAQ); ex-Quandl, acq. 2018". Acquisition now sourced to trade press; Nasdaq's own release was not fetchable (403/timeout).
 - Acquisition price was undisclosed; a figure above $100 million was attributed to an unnamed source: unverified.
 - Pricing, rate limits and free-tier details come from a search summary of Nasdaq docs, because docs URLs redirect to a 404 page for the fetcher. Re-check.
-- Primary category `terminals-platforms` is a loose fit (it is a dataset marketplace); curator to confirm.
+- Category: moved from terminals-platforms to developer-apis by the curator, 2026-12-11 (dataset marketplace / API); terminals-platforms kept as secondary.
 
 ## Sources
 

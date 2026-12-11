@@ -7,29 +7,29 @@ website: https://www.tiingo.com/
 company: null
 parent_page: null
 categories: [developer-apis]
-subcategory: null
+subcategory: multi-asset-rest-apis
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
-founded: "2014 (per QuantConnect dataset page; Tiingo says only 'ten years ago')"
-hq: "Alexandria, VA (company about page, 2026-12-11)"
+founded: 2014 (per QuantConnect dataset page; Tiingo says only 'ten years ago')
+hq: Alexandria, VA (company about page, 2026-12-11)
 funding: unverified
-hf_traction: "Company claim relayed by QuantConnect: News API used by quant funds, hedge funds, pension funds; no named funds found (2026-12-11)"
+hf_traction: 'Company claim relayed by QuantConnect: News API used by quant funds, hedge funds, pension funds; no named funds found (2026-12-11)'
 asset_classes: [equities, funds-etfs, fx, crypto]
 data_types: [prices-realtime, prices-historical, tick-order-book, fundamentals, news, corporate-actions]
 delivery: [api, streaming-feed]
-history_depth: "EOD 30+ years; IEX intraday from 2017-08; fundamentals 5 years (Starter) or 15+ years (Power); news 3 months standard, up to 15 years on request (pricing and IEX pages, 2026-12-11)"
+history_depth: EOD 30+ years; IEX intraday from 2017-08; fundamentals 5 years (Starter) or 15+ years (Power); news 3 months standard, up to 15 years on request (pricing and IEX pages, 2026-12-11)
 latency: [real-time, eod]
 point_in_time: unverified
 pricing_model: [freemium, subscription, usage]
-free_tier: "Starter $0: 500 unique symbols/month, 50 requests/hour, 1,000/day, 1 GB/month; internal use only (pricing page, 2026-12-11)"
-redistribution: "display-only: listed plans are internal use only; separate redistribution packages (IEX page: $250/mo start-up, $500/mo enterprise) via sales"
-ai_use_terms: "unverified: terms page returned 403 and could not be read"
+free_tier: 'Starter $0: 500 unique symbols/month, 50 requests/hour, 1,000/day, 1 GB/month; internal use only (pricing page, 2026-12-11)'
+redistribution: 'display-only: listed plans are internal use only; separate redistribution packages (IEX page: $250/mo start-up, $500/mo enterprise) via sales'
+ai_use_terms: 'unverified: terms page returned 403 and could not be read'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
-rating_note: "Multi-year developer API with IEX feed and low-cost commercial plan; no named hedge-fund clients, claims only."
+rating_note: Multi-year developer API with IEX feed and low-cost commercial plan; no named hedge-fund clients, claims only.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

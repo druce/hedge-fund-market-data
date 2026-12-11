@@ -4,18 +4,18 @@ slug: dxfeed
 kind: vendor
 aka: []
 website: https://dxfeed.com/
-company: "Devexperts"
+company: Devexperts
 parent_page: null
 categories: [realtime-tick-derivatives]
-subcategory: null
+subcategory: normalized-feeds-tick-platforms
 listed: true
 status: subsidiary
-ownership_note: "Subsidiary of Devexperts per dxFeed About page and Finance Magnates (2020-02-19), retrieved 2026-12-11"
+ownership_note: Subsidiary of Devexperts per dxFeed About page and Finance Magnates (2020-02-19), retrieved 2026-12-11
 verify_after: null
 founded: unverified
 hq: Munich, Germany
 funding: unverified
-hf_traction: "Stated target segment; joined oneZero network of 200+ participants incl. hedge funds (Finance Magnates, 2020-02); no named funds found"
+hf_traction: Stated target segment; joined oneZero network of 200+ participants incl. hedge funds (Finance Magnates, 2020-02); no named funds found
 asset_classes: [equities, options, futures, fx, corporate-bonds, crypto, multi-asset]
 data_types: [prices-realtime, prices-delayed, prices-historical, tick-order-book, options-analytics, reference-data, corporate-actions, news]
 delivery: [api, streaming-feed, python-sdk]
@@ -27,7 +27,7 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
 rating_note: Real multi-asset vendor with exchange and platform clients and awards; no named hedge fund customers found.
 rating_date: 2026-12-11

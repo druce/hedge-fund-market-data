@@ -7,15 +7,15 @@ website: https://www.benzinga.com/apis
 company: null
 parent_page: null
 categories: [news-sentiment]
-subcategory: null
+subcategory: low-cost-news-apis
 listed: true
 status: pe-owned
-ownership_note: "Majority owned by Beringer Capital since 2021-10-25 (Talking Biz News); CEO Jason Raznick kept a significant stake. Current ownership not re-confirmed."
+ownership_note: Majority owned by Beringer Capital since 2021-10-25 (Talking Biz News); CEO Jason Raznick kept a significant stake. Current ownership not re-confirmed.
 verify_after: null
 founded: 2010
-hq: "Detroit, MI (per 2026-01-14 press release)"
+hq: Detroit, MI (per 2026-01-14 press release)
 funding: unverified
-hf_traction: "Site pitches institutional use; named customers are retail brokers and fintechs (Connect Trade, 2026-01); no named hedge funds found"
+hf_traction: Site pitches institutional use; named customers are retail brokers and fintechs (Connect Trade, 2026-01); no named hedge funds found
 asset_classes: [equities, options]
 data_types: [news, transcripts, estimates, insider-transactions, fundamentals, prices-delayed, event-calendar, sentiment, alternative-data]
 delivery: [api, streaming-feed, python-sdk]
@@ -23,13 +23,13 @@ history_depth: unverified
 latency: [real-time, delayed]
 point_in_time: unverified
 pricing_model: [freemium, enterprise]
-free_tier: "Basic News API (headline, teaser, link) free on AWS Data Exchange, no end date (AWS listing, 2026-12-11)"
+free_tier: Basic News API (headline, teaser, link) free on AWS Data Exchange, no end date (AWS listing, 2026-12-11)
 redistribution: unverified
-ai_use_terms: "unverified: terms not found; docs say only that the docs search is AI enabled"
+ai_use_terms: 'unverified: terms not found; docs say only that the docs search is AI enabled'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
-rating_note: "Established newswire and API vendor, PE-owned; named customers are retail brokers/fintechs, no hedge funds named."
+rating_note: Established newswire and API vendor, PE-owned; named customers are retail brokers/fintechs, no hedge funds named.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

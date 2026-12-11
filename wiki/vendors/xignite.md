@@ -4,13 +4,13 @@ slug: xignite
 kind: vendor
 aka: []
 website: https://www.xignite.com/
-company: "QUODD Financial Information Services"
+company: QUODD Financial Information Services
 parent_page: null
 categories: [developer-apis]
-subcategory: null
+subcategory: multi-asset-rest-apis
 listed: true
 status: acquired
-ownership_note: "Acquired by QUODD, announced 2023-02-16 (QUODD site); terms undisclosed"
+ownership_note: Acquired by QUODD, announced 2023-02-16 (QUODD site); terms undisclosed
 verify_after: null
 founded: 2000
 hq: unverified
@@ -27,9 +27,9 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
-rating_note: "Large API catalog (500+ endpoints) but now a QUODD unit; customers are brokers/wealth/fintech, no fund names found."
+rating_note: Large API catalog (500+ endpoints) but now a QUODD unit; customers are brokers/wealth/fintech, no fund names found.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

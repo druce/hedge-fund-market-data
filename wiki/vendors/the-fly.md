@@ -4,18 +4,18 @@ slug: the-fly
 kind: vendor
 aka: []
 website: https://thefly.com/
-company: "TipRanks"
+company: TipRanks
 parent_page: null
 categories: [news-sentiment]
-subcategory: null
+subcategory: institutional-newswires
 listed: true
 status: acquired
-ownership_note: "Acquired by TipRanks Ltd.; announced 2023-01-04 with close expected Q1 2023 (PR Newswire); TipRanks itself said it acquired The Fly in January 2023 (2023-08-15). Exact close date not sourced."
+ownership_note: Acquired by TipRanks Ltd.; announced 2023-01-04 with close expected Q1 2023 (PR Newswire); TipRanks itself said it acquired The Fly in January 2023 (2023-08-15). Exact close date not sourced.
 verify_after: null
 founded: 1998
-hq: "Summit, NJ (per search summary of directory listings; PR says New Jersey)"
+hq: Summit, NJ (per search summary of directory listings; PR says New Jersey)
 funding: unverified
-hf_traction: "Company-claim only: TipRanks CEO says it serves thousands of portfolio managers and data companies incl. Bloomberg (2023-08-15); RavenPack redistributes its content (2016-10); no named funds"
+hf_traction: 'Company-claim only: TipRanks CEO says it serves thousands of portfolio managers and data companies incl. Bloomberg (2023-08-15); RavenPack redistributes its content (2016-10); no named funds'
 asset_classes: [equities]
 data_types: [news, kpis, event-calendar, broker-research]
 delivery: [web-app, api]
@@ -23,13 +23,13 @@ history_depth: unverified
 latency: [real-time]
 point_in_time: unverified
 pricing_model: [subscription]
-free_tier: "7-day free trial of Premium (homepage, 2026-12-11)"
+free_tier: 7-day free trial of Premium (homepage, 2026-12-11)
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
-rating_note: "Newswire since 1998 redistributed by data vendors, but fund customers are company-claimed only; retail-leaning owner."
+rating_note: Newswire since 1998 redistributed by data vendors, but fund customers are company-claimed only; retail-leaning owner.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

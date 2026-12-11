@@ -7,7 +7,7 @@ website: https://www.kibot.com/
 company: null
 parent_page: null
 categories: [realtime-tick-derivatives]
-subcategory: null
+subcategory: normalized-feeds-tick-platforms
 listed: true
 status: independent
 ownership_note: null
@@ -19,17 +19,17 @@ hf_traction: unverified
 asset_classes: [equities, funds-etfs, futures, fx]
 data_types: [prices-historical, tick-order-book]
 delivery: [flat-files-sftp, api]
-history_depth: "Daily since 1962; 1-minute since 1998; tick with NBBO since 2009 (homepage, 2026-12-11)"
+history_depth: Daily since 1962; 1-minute since 1998; tick with NBBO since 2009 (homepage, 2026-12-11)
 latency: [eod, periodic]
 point_in_time: unverified
 pricing_model: [freemium, subscription]
-free_tier: "Free daily EOD for covered US stocks and ETFs; sample intraday files for IBM, OIH, IVE, WDC (buy page, 2026-12-11)"
-redistribution: "display-only: internal use only; resale and redistribution barred, two computers (terms, 2026-12-11)"
-ai_use_terms: "permitted: own copy may be processed with AI tools; trained models and signals saleable if raw data cannot be reconstructed (terms, 2026-12-11)"
+free_tier: Free daily EOD for covered US stocks and ETFs; sample intraday files for IBM, OIH, IVE, WDC (buy page, 2026-12-11)
+redistribution: 'display-only: internal use only; resale and redistribution barred, two computers (terms, 2026-12-11)'
+ai_use_terms: 'permitted: own copy may be processed with AI tools; trained models and signals saleable if raw data cannot be reconstructed (terms, 2026-12-11)'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
-rating_note: "Long-running budget historical-file vendor; institutional invoicing claimed but no named buy-side customers found."
+rating_note: Long-running budget historical-file vendor; institutional invoicing claimed but no named buy-side customers found.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

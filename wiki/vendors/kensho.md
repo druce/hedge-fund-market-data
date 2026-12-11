@@ -7,15 +7,15 @@ website: https://kensho.com
 company: S&P Global Inc.
 parent_page: sp-global
 categories: [research-qa]
-subcategory: null
+subcategory: other
 listed: true
 status: subsidiary
-ownership_note: "Acquired by S&P Global; deal announced 2018-03-06, completed 2018-04-09 per S&P Global press release; operates as S&P Global's AI unit"
+ownership_note: Acquired by S&P Global; deal announced 2018-03-06, completed 2018-04-09 per S&P Global press release; operates as S&P Global's AI unit
 verify_after: null
 founded: 2013
-hq: "Cambridge, MA and New York City"
-funding: "~$67.5M raised pre-acquisition per TechCrunch (secondary sources say up to ~$100M); acquired for ~$550M, 2018"
-hf_traction: "No named funds. S&P Global names hedge fund managers as intended users of the Claude integration (2025-07-15); no customers named"
+hq: Cambridge, MA and New York City
+funding: ~$67.5M raised pre-acquisition per TechCrunch (secondary sources say up to ~$100M); acquired for ~$550M, 2018
+hf_traction: No named funds. S&P Global names hedge fund managers as intended users of the Claude integration (2025-07-15); no customers named
 asset_classes: [equities, private-markets]
 data_types: [fundamentals, estimates, transcripts, entity-data, ai-research]
 delivery: [mcp-server, python-sdk, api]
@@ -23,13 +23,13 @@ history_depth: unverified
 latency: [unverified]
 point_in_time: unverified
 pricing_model: [enterprise]
-free_tier: "Scribe: 10 free hours per cached 2026-07-20 snippet; LLM-ready API: none stated"
+free_tier: 'Scribe: 10 free hours per cached 2026-07-20 snippet; LLM-ready API: none stated'
 redistribution: unverified
-ai_use_terms: "permitted: product built to feed S&P Global data to LLMs/agents via MCP; licence terms unverified"
+ai_use_terms: 'permitted: product built to feed S&P Global data to LLMs/agents via MCP; licence terms unverified'
 available_via: [sp-global]
-direct: "true"
+direct: 'true'
 rating: 3
-rating_note: "S&P Global AI unit, 2018 deal, live MCP/LLM-ready API; sold via S&P Marketplace; no named buy-side customers found."
+rating_note: S&P Global AI unit, 2018 deal, live MCP/LLM-ready API; sold via S&P Marketplace; no named buy-side customers found.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv, aisurvey-import]
 last_verified: 2026-12-11

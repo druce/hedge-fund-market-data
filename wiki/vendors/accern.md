@@ -7,15 +7,15 @@ website: https://www.accern.com/
 company: null
 parent_page: null
 categories: [news-sentiment]
-subcategory: null
+subcategory: nlp-sentiment-analytics
 listed: true
 status: acquired-pending
-ownership_note: "Wand AI acquired Accern per LinkedIn page title and Wand blog (snippet); close date unsourced (seed: 2025-02)"
+ownership_note: 'Wand AI acquired Accern per LinkedIn page title and Wand blog (snippet); close date unsourced (seed: 2025-02)'
 verify_after: 2027-03-11
-founded: "2013-2014 (sources conflict)"
-hq: "New York, NY"
-funding: "$37.8M-$42.3M total per profile snippets (conflicting, unverified)"
-hf_traction: "Markets Media (c. 2016-17): some of the largest hedge funds use its feed, none named; Datarade (2026-12-11) names Allianz, IBM, Jefferies as customers"
+founded: 2013-2014 (sources conflict)
+hq: New York, NY
+funding: $37.8M-$42.3M total per profile snippets (conflicting, unverified)
+hf_traction: 'Markets Media (c. 2016-17): some of the largest hedge funds use its feed, none named; Datarade (2026-12-11) names Allianz, IBM, Jefferies as customers'
 asset_classes: [equities]
 data_types: [news, sentiment]
 delivery: [api]
@@ -29,7 +29,7 @@ ai_use_terms: unverified
 available_via: []
 direct: unverified
 rating: 2
-rating_note: "Early NLP-sentiment vendor with older hedge-fund use claims; acquired by small agent company 2025, current data product unclear."
+rating_note: Early NLP-sentiment vendor with older hedge-fund use claims; acquired by small agent company 2025, current data product unclear.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

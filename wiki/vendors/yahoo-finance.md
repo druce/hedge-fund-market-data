@@ -4,13 +4,13 @@ slug: yahoo-finance
 kind: vendor
 aka: [Yahoo Finance (yfinance, unofficial)]
 website: https://finance.yahoo.com/
-company: "Yahoo"
+company: Yahoo
 parent_page: null
 categories: [developer-apis]
-subcategory: null
+subcategory: unofficial-scraped
 listed: true
 status: pe-owned
-ownership_note: "Yahoo is Apollo-controlled per a 2021 deal report (Verizon kept 10%); not re-verified as of 2026-12-11"
+ownership_note: Yahoo is Apollo-controlled per a 2021 deal report (Verizon kept 10%); not re-verified as of 2026-12-11
 verify_after: null
 founded: unverified
 hq: unverified
@@ -27,7 +27,7 @@ free_tier: unverified
 redistribution: display-only
 ai_use_terms: unverified
 available_via: []
-direct: "false"
+direct: 'false'
 rating: 3
 rating_note: Ubiquitous free quote source behind the unofficial yfinance library (26k GitHub stars); no licensed API and no fund adoption evidence.
 rating_date: 2026-12-11

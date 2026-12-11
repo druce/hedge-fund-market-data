@@ -7,15 +7,15 @@ website: https://www.trata.com
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: other
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
-founded: "2025 (per Seedtable aggregator; YC W25 batch)"
+founded: 2025 (per Seedtable aggregator; YC W25 batch)
 hq: New York, NY
-funding: "$500K seed (Y Combinator), per Tracxn, 2025-03; aggregator-sourced"
-hf_traction: "Company claim 2026-12-11: 250+ contributing funds, >$500B AUM, no named customers; YC says it works with compliance at multi-billion-dollar funds (2026-07)"
+funding: $500K seed (Y Combinator), per Tracxn, 2025-03; aggregator-sourced
+hf_traction: 'Company claim 2026-12-11: 250+ contributing funds, >$500B AUM, no named customers; YC says it works with compliance at multi-billion-dollar funds (2026-07)'
 asset_classes: [equities]
 data_types: [transcripts, independent-research]
 delivery: [unverified]
@@ -27,7 +27,7 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: YC W25 seed-stage; self-claimed 250+ funds and no named customers or independent press
 rating_date: 2026-12-11

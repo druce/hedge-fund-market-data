@@ -7,15 +7,15 @@ website: https://www.kshana.ai/
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: public-equity-ai-analysts
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: 2023
-hq: "Katy, Texas, USA per CB Insights (2026-07-20); location disputed, see Flags"
-funding: "$370K total, angel stage, per CB Insights 2026-07-20"
-hf_traction: "MVP trialled by five unnamed global hedge funds, self-reported, per YourStory via mirror, 2024-01"
+hq: Katy, Texas, USA per CB Insights (2026-07-20); location disputed, see Flags
+funding: $370K total, angel stage, per CB Insights 2026-07-20
+hf_traction: MVP trialled by five unnamed global hedge funds, self-reported, per YourStory via mirror, 2024-01
 asset_classes: [equities]
 data_types: [unverified]
 delivery: [unverified]

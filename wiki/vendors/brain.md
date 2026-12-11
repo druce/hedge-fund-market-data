@@ -7,10 +7,10 @@ website: https://braincompany.co/
 company: null
 parent_page: null
 categories: [news-sentiment]
-subcategory: null
+subcategory: nlp-sentiment-analytics
 listed: true
 status: independent
-ownership_note: "Ownership not stated on the company site (2026-12-11); seed sheet says independent"
+ownership_note: Ownership not stated on the company site (2026-12-11); seed sheet says independent
 verify_after: null
 founded: unverified
 hq: Milan, Italy
@@ -19,17 +19,17 @@ hf_traction: unverified
 asset_classes: [equities, fx, commodities, crypto]
 data_types: [sentiment, news, alternative-data]
 delivery: [api]
-history_depth: "BSI from August 2016 on the QuantConnect US-equity dataset; ~5 years in trial"
+history_depth: BSI from August 2016 on the QuantConnect US-equity dataset; ~5 years in trial
 latency: [eod]
 point_in_time: unverified
 pricing_model: [unverified]
-free_tier: "trial: ~5 years history for a subset of BSI assets, or 30 days of daily reports on request (2026-12-11)"
+free_tier: 'trial: ~5 years history for a subset of BSI assets, or 30 days of daily reports on request (2026-12-11)'
 redistribution: unverified
 ai_use_terms: unverified
 available_via: [bloomberg, snowflake-marketplace]
-direct: "true"
+direct: 'true'
 rating: 2
-rating_note: "Real NLP sentiment/signal dataset on many marketplaces; no named buy-side clients or scale evidence found."
+rating_note: Real NLP sentiment/signal dataset on many marketplaces; no named buy-side clients or scale evidence found.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

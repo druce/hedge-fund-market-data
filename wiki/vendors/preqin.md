@@ -4,18 +4,18 @@ slug: preqin
 kind: vendor
 aka: []
 website: https://www.preqin.com/
-company: "BlackRock"
+company: BlackRock
 parent_page: null
-categories: [terminals-platforms]
+categories: [due-diligence-data-room, terminals-platforms]
 subcategory: null
 listed: true
 status: acquired
-ownership_note: "Acquired by BlackRock; close announced 2025-03-03 (cash, about US$3.2bn / GBP 2.5bn per BlackRock filings as reported); continues as standalone product and is being integrated into Aladdin/eFront"
+ownership_note: Acquired by BlackRock; close announced 2025-03-03 (cash, about US$3.2bn / GBP 2.5bn per BlackRock filings as reported); continues as standalone product and is being integrated into Aladdin/eFront
 verify_after: null
 founded: 2003
 hq: London
 funding: unverified
-hf_traction: "No named hedge-fund clients found (2026-07-28, 2026-12-11); company claims 200,000+ users across fund managers, investors, consultants, banks, per preqin.com 2026-07-20"
+hf_traction: No named hedge-fund clients found (2026-07-28, 2026-12-11); company claims 200,000+ users across fund managers, investors, consultants, banks, per preqin.com 2026-07-20
 asset_classes: [private-markets]
 data_types: [private-markets-data, entity-data]
 delivery: [web-app, mcp-server]
@@ -23,11 +23,11 @@ history_depth: unverified
 latency: [unverified]
 point_in_time: unverified
 pricing_model: [subscription]
-free_tier: "Free account, Free Benchmarks and Preqin Profiles per preqin.com, 2026-12-11"
+free_tier: Free account, Free Benchmarks and Preqin Profiles per preqin.com, 2026-12-11
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 4
 rating_note: Category-standard private-markets dataset, BlackRock-owned; 200k+ claimed users, but hedge-fund use not named
 rating_date: 2026-12-11
@@ -75,6 +75,7 @@ A category-standard source for private-markets fund, investor and performance da
 - The imported AI-integration source relies on search snippets and is directional only; the MCP page is the primary source for AI access.
 - hf_traction unverified: no named hedge-fund clients found.
 - Transaction Intelligence repository size differs between sources: $5.4tn (cached 2026-07-20) vs $14.2tn (2026-12-11). Latest figure is the current page.
+- Category: moved from terminals-platforms to due-diligence-data-room by the curator, 2026-12-11 (private-markets data platform; that category's definition covers private-markets platforms); terminals-platforms kept as secondary.
 
 ## Sources
 

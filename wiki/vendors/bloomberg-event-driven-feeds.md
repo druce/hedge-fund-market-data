@@ -7,7 +7,7 @@ website: https://professional.bloomberg.com/products/data/enterprise-catalog/eve
 company: Bloomberg L.P.
 parent_page: bloomberg
 categories: [news-sentiment]
-subcategory: null
+subcategory: institutional-newswires
 listed: true
 status: subsidiary
 ownership_note: null

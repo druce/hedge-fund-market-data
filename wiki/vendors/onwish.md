@@ -7,15 +7,15 @@ website: https://onwish.ai
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: public-equity-ai-analysts
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
-founded: "2023 (per Tracxn snippet, unconfirmed)"
+founded: 2023 (per Tracxn snippet, unconfirmed)
 hq: unverified
-funding: "Unfunded startup (per Tracxn snippet, 2026-07-20; unconfirmed)"
-hf_traction: "Anonymized testimonial from a director at a $50B AUM long/short hedge fund and a senior analyst at a $4B AUM long-only fund, company homepage, 2026-12-11; no named firms"
+funding: Unfunded startup (per Tracxn snippet, 2026-07-20; unconfirmed)
+hf_traction: Anonymized testimonial from a director at a $50B AUM long/short hedge fund and a senior analyst at a $4B AUM long-only fund, company homepage, 2026-12-11; no named firms
 asset_classes: [equities]
 data_types: [transcripts, news, sentiment, research-search, ai-research]
 delivery: [web-app]

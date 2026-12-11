@@ -4,22 +4,22 @@ slug: tick-data
 kind: vendor
 aka: []
 website: https://www.tickdata.com/
-company: "OneMarketData (OneTick)"
+company: OneMarketData (OneTick)
 parent_page: onetick
 categories: [realtime-tick-derivatives]
-subcategory: null
+subcategory: normalized-feeds-tick-platforms
 listed: true
 status: subsidiary
-ownership_note: "Wholly owned subsidiary of OneMarketData since 2015 (acquisition announced 2015-11-03; OneMarketData merged with KX, announced 2025-09-15)"
+ownership_note: Wholly owned subsidiary of OneMarketData since 2015 (acquisition announced 2015-11-03; OneMarketData merged with KX, announced 2025-09-15)
 verify_after: null
-founded: "1984 (per company site, via search summary)"
-hq: "Hoboken, NJ, US"
+founded: 1984 (per company site, via search summary)
+hq: Hoboken, NJ, US
 funding: unverified
-hf_traction: "Client types only (asset managers, investment banks, prop traders, universities), company description 2015-11-03; no named funds"
+hf_traction: Client types only (asset managers, investment banks, prop traders, universities), company description 2015-11-03; no named funds
 asset_classes: [equities, futures, options, fx]
 data_types: [tick-order-book, prices-historical, corporate-actions]
 delivery: [flat-files-sftp, api, python-sdk]
-history_depth: "US equities Level I tick from 1993-01-01; NBBO from 2004-01-01 (other products unverified)"
+history_depth: US equities Level I tick from 1993-01-01; NBBO from 2004-01-01 (other products unverified)
 latency: [eod]
 point_in_time: unverified
 pricing_model: [subscription]
@@ -27,7 +27,7 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
 rating_note: Long-running historical tick vendor (since 1984, per company) with OneTick parent; no named buy-side customers found
 rating_date: 2026-12-11

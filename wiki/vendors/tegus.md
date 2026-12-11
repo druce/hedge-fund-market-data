@@ -7,15 +7,15 @@ website: https://www.tegus.com/
 company: AlphaSense
 parent_page: alphasense
 categories: [expert-networks]
-subcategory: null
+subcategory: expert-transcript-libraries
 listed: true
 status: acquired
-ownership_note: "Acquired by AlphaSense; deal closed 2024-07-08 per acquirer press release (about $930M)"
+ownership_note: Acquired by AlphaSense; deal closed 2024-07-08 per acquirer press release (about $930M)
 verify_after: null
 founded: unverified
 hq: unverified
 funding: unverified
-hf_traction: "Company claim (2026-12-11): used by 80% of top asset managers; no named funds. Hedge-fund use cases listed on vendor page."
+hf_traction: 'Company claim (2026-12-11): used by 80% of top asset managers; no named funds. Hedge-fund use cases listed on vendor page.'
 asset_classes: [equities]
 data_types: [expert-calls, transcripts]
 delivery: [web-app]
@@ -27,7 +27,7 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 4
 rating_note: Large expert-transcript library inside AlphaSense; scale by company claim, no named fund customers found.
 rating_date: 2026-12-11

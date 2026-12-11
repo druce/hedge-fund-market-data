@@ -7,7 +7,7 @@ website: https://site.financialmodelingprep.com/
 company: null
 parent_page: null
 categories: [developer-apis]
-subcategory: null
+subcategory: multi-asset-rest-apis
 listed: true
 status: independent
 ownership_note: null
@@ -19,15 +19,15 @@ hf_traction: unverified
 asset_classes: [equities, unverified]
 data_types: [prices-historical, fundamentals, transcripts, ownership-holdings, unverified]
 delivery: [api, mcp-server]
-history_depth: "up to 30 years on Premium per third-party transcription of the pricing page, 2026-10-28; unverified at source"
+history_depth: up to 30 years on Premium per third-party transcription of the pricing page, 2026-10-28; unverified at source
 latency: [eod, unverified]
 point_in_time: unverified
 pricing_model: [freemium, subscription, enterprise]
-free_tier: "Basic plan, $0, 250 calls/day, end-of-day data (third-party transcription, 2026-10-28)"
+free_tier: Basic plan, $0, 250 calls/day, end-of-day data (third-party transcription, 2026-10-28)
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
 rating_note: Widely wrapped self-serve fundamentals API with an MCP ecosystem; no named fund customers or primary pricing source found.
 rating_date: 2026-12-11

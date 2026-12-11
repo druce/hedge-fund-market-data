@@ -43,7 +43,7 @@ Listed exchange, clearing and data group whose data arm sells evaluated pricing,
 
 | Product | Category | What the bundle gives you | Also sold direct? |
 |---|---|---|---|
-| [ICE Data Services](ice-data-services.md) | [Market Data Terminals & Enterprise Data Platforms](../categories/terminals-platforms.md) | Umbrella enterprise offer: evaluated pricing, streaming and historical pricing, reference data on 35M+ instruments, 6,050+ fixed income indices, signals and sentiment; ICE Consolidated Feed, APIs, files, Snowflake, MCP connector (ICE's own figures, 2026-12-11). | Yes, sold by ICE; no reseller channel confirmed |
+| [ICE Data Services](ice-data-services.md) | [Real-Time, Tick & Derivatives Data](../categories/realtime-tick-derivatives.md) | Umbrella enterprise offer: evaluated pricing, streaming and historical pricing, reference data on 35M+ instruments, 6,050+ fixed income indices, signals and sentiment; ICE Consolidated Feed, APIs, files, Snowflake, MCP connector (ICE's own figures, 2026-12-11). | Yes, sold by ICE; no reseller channel confirmed |
 | [ICE Pricing & Reference Data](ice-pricing-reference-data.md) | [Fixed Income Pricing & Trade Data](../categories/fixed-income-pricing.md) | End-of-day and intraday (CEP) fixed income evaluations for about 2.5-2.9M instruments; history from 1996. | Yes (`direct: true`); no resale via Bloomberg, FactSet or LSEG found |
 | [NYSE TAQ](nyse-taq.md) | [Real-Time, Tick & Derivatives Data](../categories/realtime-tick-derivatives.md) | Daily consolidated-tape trade and quote files, history from 1993, next-day SFTP/cloud delivery. | Yes (`direct: true`); also listed via [CRSP / WRDS](crsp-wrds.md) |
 

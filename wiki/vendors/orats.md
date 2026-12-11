@@ -2,32 +2,32 @@
 name: ORATS
 slug: orats
 kind: vendor
-aka: ["Option Research & Technology Services"]
+aka: [Option Research & Technology Services]
 website: https://orats.com/
 company: null
 parent_page: null
 categories: [realtime-tick-derivatives]
-subcategory: null
+subcategory: options-analytics
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
-founded: "2001"
+founded: '2001'
 hq: unverified
 funding: unverified
-hf_traction: "Company claims hedge funds and institutions among 'thousands' of clients (2026-12-11); no named funds found"
+hf_traction: Company claims hedge funds and institutions among 'thousands' of clients (2026-12-11); no named funds found
 asset_classes: [options]
 data_types: [options-analytics, prices-historical, prices-delayed, prices-realtime]
 delivery: [api, flat-files-sftp, web-app, python-sdk]
-history_depth: "EOD options back to 2007; 1-minute intraday since 2020-08; Time & Sales since 2022-09-09 (2026-12-11)"
+history_depth: EOD options back to 2007; 1-minute intraday since 2020-08; Time & Sales since 2022-09-09 (2026-12-11)
 latency: [delayed, real-time, eod, intraday]
 point_in_time: unverified
 pricing_model: [subscription, usage]
-free_tier: "None; company states no free trials (2026-12-11); historical samples at ORATS University"
-redistribution: "unverified: terms bar redistribution to third parties; licence is internal business use only"
-ai_use_terms: "unverified: terms do not mention AI/ML or model training"
+free_tier: None; company states no free trials (2026-12-11); historical samples at ORATS University
+redistribution: 'unverified: terms bar redistribution to third parties; licence is internal business use only'
+ai_use_terms: 'unverified: terms do not mention AI/ML or model training'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
 rating_note: Real options-data vendor operating since 2001 with broker integrations; hedge-fund use only company-claimed, none named.
 rating_date: 2026-12-11

@@ -7,15 +7,15 @@ website: https://www.alphasights.com/
 company: null
 parent_page: null
 categories: [expert-networks]
-subcategory: null
+subcategory: call-brokering-networks
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: 2008
 hq: London, UK
-funding: "Reported (third-party tracker only): $400M growth round at $4.2B valuation, 2024-09-18, led by Carlyle with TA Associates; unconfirmed"
-hf_traction: "Company claim (via JobTeaser profile, undated): 450+ hedge funds and 100+ asset managers; no named funds found"
+funding: 'Reported (third-party tracker only): $400M growth round at $4.2B valuation, 2024-09-18, led by Carlyle with TA Associates; unconfirmed'
+hf_traction: 'Company claim (via JobTeaser profile, undated): 450+ hedge funds and 100+ asset managers; no named funds found'
 asset_classes: [multi-asset]
 data_types: [expert-calls, transcripts]
 delivery: [web-app]

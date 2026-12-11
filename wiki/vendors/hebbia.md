@@ -7,15 +7,15 @@ website: https://www.hebbia.com/
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: enterprise-doc-analysis
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
-founded: "2020 (per the imported source, 2026-07-20)"
+founded: 2020 (per the imported source, 2026-07-20)
 hq: New York, NY
-funding: "$130M Series B led by Andreessen Horowitz, 2024-07 (TechCrunch); earlier Series A $30M; later 2026 round unconfirmed"
-hf_traction: "Named logos Oak Hill Advisors, Rice Management Company, New Mountain Capital on company site, 2026-12-11; no hedge fund named by trade press"
+funding: $130M Series B led by Andreessen Horowitz, 2024-07 (TechCrunch); earlier Series A $30M; later 2026 round unconfirmed
+hf_traction: Named logos Oak Hill Advisors, Rice Management Company, New Mountain Capital on company site, 2026-12-11; no hedge fund named by trade press
 asset_classes: [multi-asset]
 data_types: [ai-research, filings, transcripts]
 delivery: [web-app]

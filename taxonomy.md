@@ -7,9 +7,9 @@ Vendors = listed vendor pages whose primary category this is (0 until pages exis
 
 | Cluster | Category | Vendors | Seed |
 |---|---|---|---|
-| prices-trading | [Market Data Terminals & Enterprise Data Platforms](wiki/categories/terminals-platforms.md) (`terminals-platforms`) | 12 | 12 |
-| prices-trading | [Developer Market-Data APIs](wiki/categories/developer-apis.md) (`developer-apis`) | 15 | 15 |
-| prices-trading | [Real-Time, Tick & Derivatives Data](wiki/categories/realtime-tick-derivatives.md) (`realtime-tick-derivatives`) | 16 | 16 |
+| prices-trading | [Market Data Terminals & Enterprise Data Platforms](wiki/categories/terminals-platforms.md) (`terminals-platforms`) | 9 | 12 |
+| prices-trading | [Developer Market-Data APIs](wiki/categories/developer-apis.md) (`developer-apis`) | 16 | 15 |
+| prices-trading | [Real-Time, Tick & Derivatives Data](wiki/categories/realtime-tick-derivatives.md) (`realtime-tick-derivatives`) | 17 | 16 |
 | credit-fixed-income | [Fixed Income Pricing & Trade Data](wiki/categories/fixed-income-pricing.md) (`fixed-income-pricing`) | 9 | 9 |
 | credit-fixed-income | [CDS, Loans & Ratings Data](wiki/categories/cds-loans-ratings.md) (`cds-loans-ratings`) | 8 | 8 |
 | fundamentals-filings | [Fundamentals & Estimates](wiki/categories/fundamentals-estimates.md) (`fundamentals-estimates`) | 12 | 12 |
@@ -28,7 +28,7 @@ Vendors = listed vendor pages whose primary category this is (0 until pages exis
 | news-altdata | [Alternative Data](wiki/categories/alternative-data.md) (`alternative-data`) | 6 | 6 |
 | ai-research-tools | [Research / Q&A / Chat-Over-Docs](wiki/categories/research-qa.md) (`research-qa`) | 29 | 29 |
 | ai-research-tools | [Investment-Management Agent Platforms](wiki/categories/agent-platforms.md) (`agent-platforms`) | 13 | 13 |
-| ai-research-tools | [Due Diligence & Data-Room Agents](wiki/categories/due-diligence-data-room.md) (`due-diligence-data-room`) | 8 | 8 |
+| ai-research-tools | [Due Diligence & Data-Room Agents](wiki/categories/due-diligence-data-room.md) (`due-diligence-data-room`) | 9 | 8 |
 | **Total** | | **242** | **242** |
 
 ## Prices & Trading Data (`prices-trading`)

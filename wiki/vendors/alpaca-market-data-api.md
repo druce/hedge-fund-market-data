@@ -7,27 +7,27 @@ website: https://alpaca.markets/data
 company: null
 parent_page: null
 categories: [developer-apis]
-subcategory: null
+subcategory: broker-fx-apis
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: unverified
-hq: "US (city unverified)"
-funding: "Venture-backed; Series D $150M at $1.15B valuation 2026-01-14; further $135M round announced 2026-07-16; >$320M total, company claim"
+hq: US (city unverified)
+funding: Venture-backed; Series D $150M at $1.15B valuation 2026-01-14; further $135M round announced 2026-07-16; >$320M total, company claim
 hf_traction: unverified
 asset_classes: [equities, options, crypto, fx, rates]
 data_types: [prices-realtime, prices-delayed, prices-historical, news, corporate-actions, options-analytics]
 delivery: [api, streaming-feed, python-sdk, mcp-server]
-history_depth: "US equities from 2016 (Trading API plans, 2026-12-11)"
+history_depth: US equities from 2016 (Trading API plans, 2026-12-11)
 latency: [real-time, delayed]
 point_in_time: unverified
 pricing_model: [freemium, subscription]
-free_tier: "Basic plan: IEX-only equities, indicative options, 15-minute historical limit"
+free_tier: 'Basic plan: IEX-only equities, indicative options, 15-minute historical limit'
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: Real, well-funded API with published pricing, but no named hedge-fund users; retail/fintech/broker-API focus
 rating_date: 2026-12-11

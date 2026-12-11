@@ -7,15 +7,15 @@ website: https://www.mtnewswires.com/
 company: null
 parent_page: null
 categories: [news-sentiment]
-subcategory: null
+subcategory: institutional-newswires
 listed: true
 status: independent
-ownership_note: "Division of MidnightTrader, Inc., privately held; owner-run by Brooks McFeely per Inquirer profile (2024-02-14)"
+ownership_note: Division of MidnightTrader, Inc., privately held; owner-run by Brooks McFeely per Inquirer profile (2024-02-14)
 verify_after: null
 founded: 1999
-hq: "Bethesda, MD, US"
-funding: "$650K raised at launch (Inquirer 2024-02-14); recorded only"
-hf_traction: "Carried on Bloomberg Terminal, FactSet, ICE Connect, S&P per distributors page and Inquirer (2024-02, 2026-12); no named funds"
+hq: Bethesda, MD, US
+funding: $650K raised at launch (Inquirer 2024-02-14); recorded only
+hf_traction: Carried on Bloomberg Terminal, FactSet, ICE Connect, S&P per distributors page and Inquirer (2024-02, 2026-12); no named funds
 asset_classes: [multi-asset, equities, fx, crypto, commodities]
 data_types: [news, event-calendar]
 delivery: [mcp-server, streaming-feed]
@@ -27,9 +27,9 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: [bloomberg, factset]
-direct: "true"
+direct: 'true'
 rating: 3
-rating_note: "Long-running (1999) wire carried on Bloomberg, FactSet, ICE Connect; sales low tens of $M; no named hedge-fund users."
+rating_note: Long-running (1999) wire carried on Bloomberg, FactSet, ICE Connect; sales low tens of $M; no named hedge-fund users.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

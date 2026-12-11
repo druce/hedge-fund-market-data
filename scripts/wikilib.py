@@ -8,6 +8,7 @@ import glob
 import io
 import os
 import re
+import unicodedata
 
 import yaml
 
@@ -62,7 +63,8 @@ def slugify(name):
     """Kebab-case slug: parentheticals stripped, apostrophes and '&' inside words dropped,
     runs of non-alphanumerics -> one hyphen. 'S&P Global' -> 'sp-global',
     "Moody's" -> 'moodys', 'Fiscal.ai' -> 'fiscal-ai'."""
-    s = re.sub(r"\([^)]*\)", " ", name)
+    s = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()  # Börse -> Borse
+    s = re.sub(r"\([^)]*\)", " ", s)
     s = re.sub(r"(?<=\w)[&'’](?=\w)", "", s)
     s = re.sub(r"[^a-z0-9]+", "-", s.lower())
     return s.strip("-")

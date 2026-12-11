@@ -7,10 +7,10 @@ website: https://www.barchart.com/
 company: null
 parent_page: null
 categories: [realtime-tick-derivatives]
-subcategory: null
+subcategory: normalized-feeds-tick-platforms
 listed: true
 status: independent
-ownership_note: "Private; no owner or parent named on company pages (2026-12-11)"
+ownership_note: Private; no owner or parent named on company pages (2026-12-11)
 verify_after: null
 founded: 1995
 hq: Chicago, IL
@@ -23,11 +23,11 @@ history_depth: unverified
 latency: [real-time, delayed, eod]
 point_in_time: unverified
 pricing_model: [usage, enterprise]
-free_tier: "Limited evaluation API key reported by a third-party profile (not confirmed by Barchart)"
+free_tier: Limited evaluation API key reported by a third-party profile (not confirmed by Barchart)
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
 rating_note: 1995-founded Chicago vendor with exchange-direct feeds and named brokerage clients (StoneX); no named hedge-fund clients found.
 rating_date: 2026-12-11

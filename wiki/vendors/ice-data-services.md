@@ -6,16 +6,16 @@ aka: []
 website: https://www.ice.com/market-data
 company: Intercontinental Exchange (ICE)
 parent_page: ice
-categories: [terminals-platforms]
-subcategory: null
+categories: [realtime-tick-derivatives, terminals-platforms]
+subcategory: normalized-feeds-tick-platforms
 listed: true
 status: subsidiary
-ownership_note: "Business of Intercontinental Exchange (NYSE: ICE); Fixed Income and Data Services segment, FY2025 revenue $2.4B per ICE release, 2026-02-05"
+ownership_note: 'Business of Intercontinental Exchange (NYSE: ICE); Fixed Income and Data Services segment, FY2025 revenue $2.4B per ICE release, 2026-02-05'
 verify_after: null
 founded: unverified
 hq: unverified
 funding: unverified
-hf_traction: "ICE-wide company claim: 37 of the top global hedge funds subscribe to ICE Data Services solutions (Dec 2022 statistic, per ICE brochure); no named funds found"
+hf_traction: 'ICE-wide company claim: 37 of the top global hedge funds subscribe to ICE Data Services solutions (Dec 2022 statistic, per ICE brochure); no named funds found'
 asset_classes: [multi-asset, corporate-bonds, munis, govt-bonds, cds, equities, futures, fx, commodities]
 data_types: [evaluated-pricing, prices-realtime, prices-historical, tick-order-book, reference-data, corporate-actions, index-data, sentiment, alternative-data]
 delivery: [streaming-feed, api, flat-files-sftp, cloud-share, terminal-desktop, excel-add-in, mcp-server]
@@ -74,7 +74,7 @@ Large listed incumbent whose data business spans pricing, indices, reference dat
 
 - Ownership confirmed: ICE release is by Intercontinental Exchange (NYSE: ICE); the fetched release text did not itself use the "ICE Data Services" brand, so the brand-to-parent link rests on the ice.com market-data pages.
 - Per the seed sheet (2026-12-11): "Product of ICE (NYSE: ICE)". Consistent with the above.
-- Category fit: the row sits in terminals-platforms although ICE sells enterprise feeds and pricing rather than a terminal; the hedge-fund brochure lists "desktop and web platforms" only.
+- Category: moved from terminals-platforms to realtime-tick-derivatives by the curator, 2026-12-11 (enterprise feeds and pricing rather than a terminal); terminals-platforms kept as secondary.
 - The 37-of-top-hedge-funds figure is a 2022 company claim; the ranking source is not given.
 
 ## Sources

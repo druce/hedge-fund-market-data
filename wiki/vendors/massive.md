@@ -7,27 +7,27 @@ website: https://massive.com
 company: null
 parent_page: null
 categories: [developer-apis]
-subcategory: null
+subcategory: multi-asset-rest-apis
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: 2017
-hq: "Atlanta, GA (address per company contact page; treated as HQ)"
-funding: "$6M Series A, 2020-10-08 (e.ventures lead); seed 2019-06 (Green Visor Capital)"
+hq: Atlanta, GA (address per company contact page; treated as HQ)
+funding: $6M Series A, 2020-10-08 (e.ventures lead); seed 2019-06 (Green Visor Capital)
 hf_traction: unverified
 asset_classes: [equities, options, futures, fx, crypto]
 data_types: [prices-realtime, prices-delayed, prices-historical, tick-order-book, fundamentals, news, filings, alternative-data]
 delivery: [api, streaming-feed, flat-files-sftp, mcp-server, python-sdk]
-history_depth: "Stocks since 2003, options since 2014, futures since 2017, FX/crypto since 2009 (company homepage, 2026-07-20)"
+history_depth: Stocks since 2003, options since 2014, futures since 2017, FX/crypto since 2009 (company homepage, 2026-07-20)
 latency: [real-time, delayed]
 point_in_time: unverified
 pricing_model: [subscription, enterprise]
 free_tier: unverified
 redistribution: display-only
-ai_use_terms: "restricted: training, fine-tuning or distilling models on the data barred unless an Order Form permits it"
+ai_use_terms: 'restricted: training, fine-tuning or distilling models on the data barred unless an Order Form permits it'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
 rating_note: Multi-year (2017) Polygon.io successor with real-time US feeds and a $2,499/mo business tier; no named hedge-fund clients found.
 rating_date: 2026-12-11

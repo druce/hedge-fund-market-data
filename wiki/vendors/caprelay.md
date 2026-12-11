@@ -4,10 +4,10 @@ slug: caprelay
 kind: vendor
 aka: []
 website: https://www.caprelay.com/
-company: "CapRelay, Inc."
+company: CapRelay, Inc.
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: public-equity-ai-analysts
 listed: true
 status: independent
 ownership_note: null
@@ -15,7 +15,7 @@ verify_after: null
 founded: unverified
 hq: unverified
 funding: unverified
-hf_traction: "Company claim: trusted by over 50 institutions managing hundreds of billions, none named (homepage, 2026-12-11)"
+hf_traction: 'Company claim: trusted by over 50 institutions managing hundreds of billions, none named (homepage, 2026-12-11)'
 asset_classes: [equities]
 data_types: [filings, independent-research, ai-research, research-search]
 delivery: [web-app, mcp-server]
@@ -23,11 +23,11 @@ history_depth: unverified
 latency: [periodic]
 point_in_time: unverified
 pricing_model: [subscription, freemium]
-free_tier: "Free trial, then $59/month (homepage, 2026-12-11)"
-redistribution: "display-only: limited excerpts may be shared; bulk/recurring sharing and resale barred (terms)"
-ai_use_terms: "permitted: agent access via MCP is included in the plan; restricted: using Content to build or train a competing product is barred"
+free_tier: Free trial, then $59/month (homepage, 2026-12-11)
+redistribution: 'display-only: limited excerpts may be shared; bulk/recurring sharing and resale barred (terms)'
+ai_use_terms: 'permitted: agent access via MCP is included in the plan; restricted: using Content to build or train a competing product is barred'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: Real MCP-enabled product with ex-BamSEC/Tegus founders; no named customers, little press, launched about 2026-03.
 rating_date: 2026-12-11

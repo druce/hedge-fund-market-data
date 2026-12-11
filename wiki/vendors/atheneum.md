@@ -7,15 +7,15 @@ website: https://www.atheneum.ai/
 company: null
 parent_page: null
 categories: [expert-networks]
-subcategory: null
+subcategory: call-brokering-networks
 listed: true
 status: pe-owned
-ownership_note: "Growth round of $150m led by Guidepost Growth Equity, announced 2021-08-27 (Research Live); current control unverified"
+ownership_note: Growth round of $150m led by Guidepost Growth Equity, announced 2021-08-27 (Research Live); current control unverified
 verify_after: null
 founded: 2010
-hq: "unverified (New York per 2021 press; registered in Berlin; London and New York offices listed on site)"
-funding: "$150m growth round led by Guidepost Growth Equity (2021-08), per Research Live; figures conflict across sources"
-hf_traction: "unverified (site logos 2026-12-11 are mostly PE/consulting: Permira, Ares, EQT, LEK; no hedge funds named)"
+hq: unverified (New York per 2021 press; registered in Berlin; London and New York offices listed on site)
+funding: $150m growth round led by Guidepost Growth Equity (2021-08), per Research Live; figures conflict across sources
+hf_traction: 'unverified (site logos 2026-12-11 are mostly PE/consulting: Permira, Ares, EQT, LEK; no hedge funds named)'
 asset_classes: [unverified]
 data_types: [expert-calls]
 delivery: [web-app]
@@ -27,9 +27,9 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
-rating_note: "Established multi-year expert network with PE-growth backing; buy-side use evidenced mostly by PE and consulting logos, not hedge funds."
+rating_note: Established multi-year expert network with PE-growth backing; buy-side use evidenced mostly by PE and consulting logos, not hedge funds.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

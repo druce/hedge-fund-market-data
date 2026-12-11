@@ -7,14 +7,14 @@ website: https://rogo.com
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: enterprise-doc-analysis
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: 2022
-hq: "New York, NY"
-funding: "Series D $160M 2026-04-29 (Kleiner Perkins lead), over $300M total per release; later round reported, unconfirmed"
+hq: New York, NY
+funding: Series D $160M 2026-04-29 (Kleiner Perkins lead), over $300M total per release; later round reported, unconfirmed
 hf_traction: unverified
 asset_classes: [unverified]
 data_types: [ai-research]
@@ -29,7 +29,7 @@ ai_use_terms: unverified
 available_via: []
 direct: unverified
 rating: 3
-rating_note: "35k+ users at 250+ institutions per company (2026-04), but named clients are banks; no named hedge fund."
+rating_note: 35k+ users at 250+ institutions per company (2026-04), but named clients are banks; no named hedge fund.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv, aisurvey-import]
 last_verified: 2026-12-11

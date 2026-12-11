@@ -7,15 +7,15 @@ website: https://www.factset.com/
 company: FactSet
 parent_page: factset
 categories: [news-sentiment]
-subcategory: null
+subcategory: institutional-newswires
 listed: true
 status: subsidiary
-ownership_note: "Acquired by FactSet in 2012 (Integrity Research 2012-07-06; Wikipedia says June 2012); terms undisclosed"
+ownership_note: Acquired by FactSet in 2012 (Integrity Research 2012-07-06; Wikipedia says June 2012); terms undisclosed
 verify_after: null
 founded: unverified
 hq: unverified
 funding: unverified
-hf_traction: "Described as a news service for institutional investors (Integrity Research, 2012-07); named hedge-fund users not found"
+hf_traction: Described as a news service for institutional investors (Integrity Research, 2012-07); named hedge-fund users not found
 asset_classes: [equities]
 data_types: [news, event-calendar]
 delivery: [terminal-desktop, web-app, api]
@@ -23,13 +23,13 @@ history_depth: unverified
 latency: [real-time]
 point_in_time: unverified
 pricing_model: [unverified]
-free_tier: "AWS Data Exchange listing of XML datasets (2003-2020) states free of charge; undated; core service price not listed"
+free_tier: AWS Data Exchange listing of XML datasets (2003-2020) states free of charge; undated; core service price not listed
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 4
-rating_note: "FactSet-owned institutional news service since 2012, named top news source in 2012 survey; named funds not found"
+rating_note: FactSet-owned institutional news service since 2012, named top news source in 2012 survey; named funds not found
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

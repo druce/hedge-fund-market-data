@@ -7,15 +7,15 @@ website: https://www.prosapient.com/
 company: null
 parent_page: null
 categories: [expert-networks]
-subcategory: null
+subcategory: call-brokering-networks
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: 2017
 hq: London, UK
-funding: "Series A $10M led by Smedvig Capital, 2021-01 (headline); directory lists equity rounds 2017-2022 and a 2023 bridge; totals conflict across trackers; unverified"
-hf_traction: "Unverified: vendor says clients include investment funds; no named hedge funds found; one comparison site claims hedge funds among clients (unnamed)"
+funding: Series A $10M led by Smedvig Capital, 2021-01 (headline); directory lists equity rounds 2017-2022 and a 2023 bridge; totals conflict across trackers; unverified
+hf_traction: 'Unverified: vendor says clients include investment funds; no named hedge funds found; one comparison site claims hedge funds among clients (unnamed)'
 asset_classes: [multi-asset]
 data_types: [expert-calls, transcripts]
 delivery: [web-app]

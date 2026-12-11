@@ -3,7 +3,7 @@ name: Market Data Terminals & Enterprise Data Platforms
 slug: terminals-platforms
 cluster: prices-trading
 csv_label: Market Data Terminals & Enterprise Data Platforms
-vendor_count: 12
+vendor_count: 9
 last_verified: 2026-12-11
 ---
 
@@ -17,11 +17,8 @@ Desktop terminals and enterprise data platforms that bundle prices, fundamentals
 |---|---|---|---|---|---|
 | [Bloomberg Terminal](../vendors/bloomberg-terminal.md) | Desktop financial workstation combining market data, news, research, analytics, messaging and execution for… | subsidiary | true | — | 5 |
 | [FactSet](../vendors/factset.md) | Multi-asset financial data and analytics platform, sold as a desktop/mobile workstation, portfolio analytics,… | public | true | [Snowflake Marketplace](../vendors/snowflake-marketplace.md) | 5 |
-| [ICE Data Services](../vendors/ice-data-services.md) | Enterprise market-data, evaluated-pricing, indices and reference-data business of Intercontinental Exchange,… | subsidiary | unverified | — | 5 |
 | [LSEG Workspace](../vendors/lseg-workspace.md) | Desktop, web and mobile financial-data terminal from LSEG that replaced the Refinitiv Eikon product | subsidiary | true | — | 5 |
 | [Morningstar Direct](../vendors/morningstar-direct.md) | Fund, ETF and manager research and analytics platform from Morningstar, used by asset managers and allocators… | subsidiary | true | — | 4 |
-| [Nasdaq Data Link](../vendors/nasdaq-data-link.md) | Data marketplace and delivery platform from Nasdaq for financial, economic and alternative datasets, built on… | subsidiary | true | — | 4 |
-| [Preqin](../vendors/preqin.md) | Private-markets data and research platform covering private equity, venture capital, private credit, real… | acquired | true | — | 4 |
 | [S&P Capital IQ Pro](../vendors/sp-capital-iq-pro.md) | Desktop research platform and data front end from S&P Global Market Intelligence, combining company… | subsidiary | unverified | — | 4 |
 | [Koyfin](../vendors/koyfin.md) | Browser-based investment research and charting platform for equities, ETFs and macro data, sold by tiered… | independent | unverified | — | 3 |
 | [OpenBB](../vendors/openbb.md) | Open-source financial data-integration layer plus a commercial analyst workspace and AI agents, aimed at… | independent | true | — | 3 |
@@ -58,7 +55,7 @@ As of 2026-12-11, this category holds the aggregators themselves, so the usual q
 - **Ratings-evidence gaps:** [Bloomberg Terminal](../vendors/bloomberg-terminal.md), [LSEG Workspace](../vendors/lseg-workspace.md), [Morningstar Direct](../vendors/morningstar-direct.md), [S&P Capital IQ Pro](../vendors/sp-capital-iq-pro.md), [Koyfin](../vendors/koyfin.md), [YCharts](../vendors/ycharts.md) and [TIKR](../vendors/tikr.md) have `hf_traction` unverified or no named hedge-fund client. The ratings rest on scale. The ICE, Nasdaq Data Link (Quandl, 2018) and Preqin traction figures are company claims, some dated.
 - **Conflicting figures:** TIKR user counts conflict within its own pages (500,000 vs "thousands"), and its funding is unverified. Koyfin funding differs by source ($6M+ vs $3M). Preqin's Transaction Intelligence repository size is $5.4tn in the 2026-07-20 cache and $14.2tn on 2026-12-11. The LSEG 350,000+ Workspace-user claim is a search-summary figure and unverified.
 - **AI-use terms:** `ai_use_terms` is unverified for 11 of 12 vendors, with the OpenBB exception noted above. `redistribution` is unverified for all 12.
-- **Possible mis-categorisation:** [Nasdaq Data Link](../vendors/nasdaq-data-link.md) is a dataset marketplace, and its page asks the curator to confirm the category. [Developer Market-Data APIs](developer-apis.md) may fit better. [ICE Data Services](../vendors/ice-data-services.md) sells feeds and evaluated pricing rather than a terminal, and its page flags the category fit. [Fixed Income Pricing](fixed-income-pricing.md) or [Real-Time, Tick & Derivatives Data](realtime-tick-derivatives.md) are candidates. [Preqin](../vendors/preqin.md) is private-markets data, not a terminal.
+- **Moved (curator, 2026-12-11):** [Nasdaq Data Link](../vendors/nasdaq-data-link.md) → [Developer Market-Data APIs](developer-apis.md); [ICE Data Services](../vendors/ice-data-services.md) → [Real-Time, Tick & Derivatives Data](realtime-tick-derivatives.md); [Preqin](../vendors/preqin.md) → [Due Diligence & Data-Room Agents](due-diligence-data-room.md) (private-markets platforms). Prose above that mentions them predates the move; each keeps terminals-platforms as a secondary category.
 - **Direct status unverified:** `direct` is unverified for ICE Data Services, S&P Capital IQ Pro, Koyfin and TIKR.
 - **Open sourcing items:** The S&P Capital IQ Pro label also names Compustat / Xpressfeed, which are unresearched on that page. The Datastream and Tick History components of LSEG Workspace are partly unsourced.
 - **Size:** 12 vendors, under the guideline of fewer than 20 per category. No subcategories are defined.

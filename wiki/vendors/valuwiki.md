@@ -7,7 +7,7 @@ website: https://www.valuwiki.com
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: public-equity-ai-analysts
 listed: true
 status: independent
 ownership_note: null
@@ -15,7 +15,7 @@ verify_after: null
 founded: unverified
 hq: unverified
 funding: unverified
-hf_traction: "None found; retail-focused, no named institutional customers (2026-07-20, 2026-12-11)"
+hf_traction: None found; retail-focused, no named institutional customers (2026-07-20, 2026-12-11)
 asset_classes: [equities]
 data_types: [ai-research, filings, transcripts, broker-research]
 delivery: [web-app]
@@ -23,11 +23,11 @@ history_depth: unverified
 latency: [unverified]
 point_in_time: unverified
 pricing_model: [freemium, subscription, usage]
-free_tier: "1 full analysis per month on the Free plan (per 2026-07-20 pricing page)"
+free_tier: 1 full analysis per month on the Free plan (per 2026-07-20 pricing page)
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 1
 rating_note: Retail-oriented AI equity-analysis site; founder said he paused it (late 2025); no buy-side customers found.
 rating_date: 2026-12-11

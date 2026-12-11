@@ -7,27 +7,27 @@ website: https://firaresearch.com/
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: public-equity-ai-analysts
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: unverified
-hq: "San Francisco, per YC profile 2026-07-20"
-funding: "Y Combinator Winter 2025; amount undisclosed by company (YC page, 2026-07-20)"
+hq: San Francisco, per YC profile 2026-07-20
+funding: Y Combinator Winter 2025; amount undisclosed by company (YC page, 2026-07-20)
 hf_traction: unverified
 asset_classes: [equities, fx]
 data_types: [filings, transcripts, prices-historical, broker-research, ai-research]
 delivery: [web-app, mcp-server, excel-add-in]
-history_depth: "20+ years of daily stock and FX data (YC launch post, 2026-12-11)"
+history_depth: 20+ years of daily stock and FX data (YC launch post, 2026-12-11)
 latency: [unverified]
 point_in_time: unverified
 pricing_model: [freemium, enterprise]
-free_tier: "Fira MCP free to try; no limits or paid tiers published (YC launch post, 2026-12-11)"
+free_tier: Fira MCP free to try; no limits or paid tiers published (YC launch post, 2026-12-11)
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: YC W25 startup, 4-person team; filings and transcripts via MCP; no named customers or hedge-fund use found.
 rating_date: 2026-12-11

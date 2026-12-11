@@ -7,13 +7,13 @@ website: https://www.alexandriatechnology.com/
 company: null
 parent_page: null
 categories: [news-sentiment]
-subcategory: null
+subcategory: nlp-sentiment-analytics
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: unverified
-hq: "unverified (website lists New York; search summary says Los Angeles)"
+hq: unverified (website lists New York; search summary says Los Angeles)
 funding: unverified
 hf_traction: unverified
 asset_classes: [equities]

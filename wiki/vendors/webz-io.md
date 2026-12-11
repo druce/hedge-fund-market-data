@@ -7,29 +7,29 @@ website: https://webz.io/
 company: null
 parent_page: null
 categories: [news-sentiment]
-subcategory: null
+subcategory: low-cost-news-apis
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
-founded: "2014 (secondary sources, unverified)"
-hq: "Israel (city unverified: sources say Bnei Brak or Tel Aviv)"
+founded: 2014 (secondary sources, unverified)
+hq: 'Israel (city unverified: sources say Bnei Brak or Tel Aviv)'
 funding: unverified
-hf_traction: "SESAMm (fintech) named as an example user in Webz.io marketing, not confirmed on a fetched page; no fund named (2026-12-11)"
+hf_traction: SESAMm (fintech) named as an example user in Webz.io marketing, not confirmed on a fetched page; no fund named (2026-12-11)
 asset_classes: [multi-asset]
 data_types: [news, alternative-data]
 delivery: [api]
-history_depth: "Archive \"over a decade\" claimed; up to 10 years on High Volume/OEM plans; limited on Free/Scale (2026-12-11)"
+history_depth: Archive "over a decade" claimed; up to 10 years on High Volume/OEM plans; limited on Free/Scale (2026-12-11)
 latency: [unverified]
 point_in_time: unverified
 pricing_model: [freemium, usage, enterprise]
-free_tier: "$5 free credits per month, no card, Search and Open Web APIs, limited history (2026-12-11)"
+free_tier: $5 free credits per month, no card, Search and Open Web APIs, limited history (2026-12-11)
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
-rating_note: "Multi-year web-data API with public usage pricing; named customers are media monitors, no hedge fund named."
+rating_note: Multi-year web-data API with public usage pricing; named customers are media monitors, no hedge fund named.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

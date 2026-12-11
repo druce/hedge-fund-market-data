@@ -7,29 +7,29 @@ website: https://datashop.cboe.com/
 company: Cboe Global Markets
 parent_page: null
 categories: [realtime-tick-derivatives]
-subcategory: null
+subcategory: exchange-direct-historical
 listed: true
 status: subsidiary
-ownership_note: "Product of Cboe Global Markets (Cboe: CBOE); Cboe Holdings acquired Livevol, LLC in 2015 per Cboe release (2017-01-06)"
+ownership_note: 'Product of Cboe Global Markets (Cboe: CBOE); Cboe Holdings acquired Livevol, LLC in 2015 per Cboe release (2017-01-06)'
 verify_after: null
-founded: "Livevol, Inc. 2009; DataShop 2016-2017 (per Cboe releases)"
+founded: Livevol, Inc. 2009; DataShop 2016-2017 (per Cboe releases)
 hq: unverified
 funding: unverified
 hf_traction: unverified
 asset_classes: [options, equities, futures, fx, funds-etfs]
 data_types: [prices-historical, tick-order-book, options-analytics, index-data, trade-reporting]
 delivery: [api, flat-files-sftp, streaming-feed]
-history_depth: "Options/equity/ETF history from 2004 per Cboe (2017); option quotes/EOD/trades from 2010, VIX values from 1992, FX trades from 2005 per FAQ"
+history_depth: Options/equity/ETF history from 2004 per Cboe (2017); option quotes/EOD/trades from 2010, VIX values from 1992, FX trades from 2005 per FAQ
 latency: [unverified]
 point_in_time: unverified
 pricing_model: [subscription, usage]
-free_tier: "All Access API 14-day trial, 500 points/day, card required (2026-12-11); academic discount on select datasets"
-redistribution: "redistribution-licensed: non-SIP data under separate redistribution pricing; SIP data from SIP providers"
+free_tier: All Access API 14-day trial, 500 points/day, card required (2026-12-11); academic discount on select datasets
+redistribution: 'redistribution-licensed: non-SIP data under separate redistribution pricing; SIP data from SIP providers'
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 4
-rating_note: "Exchange-owned source of record for Cboe options/VIX history; buy-side use not named in cached sources."
+rating_note: Exchange-owned source of record for Cboe options/VIX history; buy-side use not named in cached sources.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

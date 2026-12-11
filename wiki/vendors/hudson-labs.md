@@ -7,15 +7,15 @@ website: https://www.hudson-labs.com/
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: public-equity-ai-analysts
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: 2019
 hq: Toronto, Canada (per Latka aggregator profile; not stated on company site)
-funding: "Backed by Y Combinator, Good News Ventures, FoundersX Ventures; amounts undisclosed"
-hf_traction: "Hedge-fund testimonial from Princeton Value Partners (site, 2026-07-28); ~100 hedge fund clients, unnamed, per podcast summary 2026-08-06; beta with funds representing $1T+ AUM, company claim 2025-09"
+funding: Backed by Y Combinator, Good News Ventures, FoundersX Ventures; amounts undisclosed
+hf_traction: Hedge-fund testimonial from Princeton Value Partners (site, 2026-07-28); ~100 hedge fund clients, unnamed, per podcast summary 2026-08-06; beta with funds representing $1T+ AUM, company claim 2025-09
 asset_classes: [equities]
 data_types: [filings, transcripts, ai-research, research-search, kpis]
 delivery: [web-app, mcp-server]
@@ -23,11 +23,11 @@ history_depth: unverified
 latency: [unverified]
 point_in_time: unverified
 pricing_model: [subscription, enterprise]
-free_tier: "14-day trial of Core plan, card required (2026-12-11)"
+free_tier: 14-day trial of Core plan, card required (2026-12-11)
 redistribution: unverified
-ai_use_terms: "permitted: customer data, prompts and searches not used to train models (company statement, 2026-12-11)"
+ai_use_terms: 'permitted: customer data, prompts and searches not used to train models (company statement, 2026-12-11)'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
 rating_note: Small independent AI filings analyst, ~$1.7M est. ARR; named small-fund users and claimed ~100 HF clients, none verified
 rating_date: 2026-12-11

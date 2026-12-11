@@ -93,7 +93,7 @@ def rows(repo):
     ("Fiscal.ai", "fiscal-ai"), ("S&P Global", "sp-global"), ("Moody's Orbis", "moodys-orbis"),
     ("FactSet Portfolio Analytics & Risk", "factset-portfolio-analytics-risk"),
     ("BMLL (full order-book history)", "bmll"), ("proSapient", "prosapient"),
-    ("MarketAxess CP+", "marketaxess-cp"), ("2iQ Research", "2iq-research"),
+    ("MarketAxess CP+", "marketaxess-cp"), ("Deutsche Börse", "deutsche-borse"), ("2iQ Research", "2iq-research"),
 ])
 def test_slugify(name, slug):
     assert W.slugify(name) == slug

@@ -4,17 +4,17 @@ slug: amenity-analytics
 kind: vendor
 aka: [Amenity Analytics (Symphony)]
 website: https://symphony.com/amenity-analytics/
-company: "Symphony"
+company: Symphony
 parent_page: null
 categories: [news-sentiment]
-subcategory: null
+subcategory: nlp-sentiment-analytics
 listed: true
 status: acquired
-ownership_note: "Acquired by Symphony (announced 2022-11-29 per Traders Magazine); product rebranded Symphony Analytics."
+ownership_note: Acquired by Symphony (announced 2022-11-29 per Traders Magazine); product rebranded Symphony Analytics.
 verify_after: null
 founded: 2015
-hq: "New York, NY (R&D in Tel Aviv)"
-funding: "approx. $25.6M-$36M total, aggregator-reported, unreconciled (2026-07-20)"
+hq: New York, NY (R&D in Tel Aviv)
+funding: approx. $25.6M-$36M total, aggregator-reported, unreconciled (2026-07-20)
 hf_traction: unverified
 asset_classes: [equities]
 data_types: [sentiment, transcripts]
@@ -27,7 +27,7 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
 rating_note: Folded into Symphony (1,000+ institutions); named customers are banks/Moody's, no named buy-side fund found.
 rating_date: 2026-12-11

@@ -4,30 +4,30 @@ slug: marketstack
 kind: vendor
 aka: []
 website: https://marketstack.com/
-company: "Idera, Inc. (via apilayer)"
+company: Idera, Inc. (via apilayer)
 parent_page: null
 categories: [developer-apis]
-subcategory: null
+subcategory: multi-asset-rest-apis
 listed: true
 status: subsidiary
-ownership_note: "Product of apilayer Data Products GmbH, which Idera, Inc. acquired (press release 2021-01-18)."
+ownership_note: Product of apilayer Data Products GmbH, which Idera, Inc. acquired (press release 2021-01-18).
 verify_after: null
 founded: unverified
-hq: "Vienna, Austria (apilayer imprint, 2026-12-11)"
+hq: Vienna, Austria (apilayer imprint, 2026-12-11)
 funding: unverified
 hf_traction: unverified
 asset_classes: [equities, funds-etfs, commodities]
 data_types: [prices-historical, corporate-actions, reference-data, fundamentals, filings, index-data]
 delivery: [api]
-history_depth: "EOD up to 30 years per docs; plan-limited 1 / 10 / 15+ years per pricing page (2026-12-11)"
+history_depth: EOD up to 30 years per docs; plan-limited 1 / 10 / 15+ years per pricing page (2026-12-11)
 latency: [unverified]
 point_in_time: unverified
 pricing_model: [freemium, subscription, usage]
-free_tier: "100 requests/month, EOD only, 1 year history, non-commercial (2026-12-11)"
+free_tier: 100 requests/month, EOD only, 1 year history, non-commercial (2026-12-11)
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: Self-serve API of an Idera subsidiary; Tiingo/IEX-sourced; no buy-side customers found.
 rating_date: 2026-12-11

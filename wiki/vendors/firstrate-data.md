@@ -7,29 +7,29 @@ website: https://firstratedata.com/
 company: null
 parent_page: null
 categories: [realtime-tick-derivatives]
-subcategory: null
+subcategory: normalized-feeds-tick-platforms
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: 2017
-hq: "Chicago (founded); fully remote, US and Europe staff per 2026-12-11 About page"
-funding: "small round from a family office and a seed-stage VC, amount unstated (2023)"
-hf_traction: "Company claim only: audience listed as traders, hedge funds, academic institutions and AI teams (site, 2026-12-11); no named funds"
+hq: Chicago (founded); fully remote, US and Europe staff per 2026-12-11 About page
+funding: small round from a family office and a seed-stage VC, amount unstated (2023)
+hf_traction: 'Company claim only: audience listed as traders, hedge funds, academic institutions and AI teams (site, 2026-12-11); no named funds'
 asset_classes: [equities, options, futures, fx, crypto, funds-etfs]
 data_types: [prices-historical, tick-order-book, options-analytics, fundamentals, short-interest]
 delivery: [flat-files-sftp, api, mcp-server, web-app]
-history_depth: "Stocks/ETFs from 2000; futures 2008; US indices 2005; FX 2010 (per site; tick and intraday depth statements inconsistent)"
+history_depth: Stocks/ETFs from 2000; futures 2008; US indices 2005; FX 2010 (per site; tick and intraday depth statements inconsistent)
 latency: [eod]
 point_in_time: unverified
 pricing_model: [unverified]
-free_tier: "two-week sample per ticker"
-redistribution: "display-only: private use of Subscriber and affiliates; raw data may not be redistributed or resold; derivative works allowed"
-ai_use_terms: "permitted: may incorporate data into own models; licence text silent on AI/LLM training"
+free_tier: two-week sample per ticker
+redistribution: 'display-only: private use of Subscriber and affiliates; raw data may not be redistributed or resold; derivative works allowed'
+ai_use_terms: 'permitted: may incorporate data into own models; licence text silent on AI/LLM training'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
-rating_note: "Sold-direct historical intraday CSVs since 2017, hedge funds cited as audience; no named funds, small scale."
+rating_note: Sold-direct historical intraday CSVs since 2017, hedge funds cited as audience; no named funds, small scale.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

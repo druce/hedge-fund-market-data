@@ -7,29 +7,29 @@ website: https://www.marketaux.com/
 company: null
 parent_page: null
 categories: [news-sentiment]
-subcategory: null
+subcategory: low-cost-news-apis
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: unverified
-hq: "unverified (site says hosted in the UK, terms under UK law; a third-party listing says Vancouver, Canada)"
+hq: unverified (site says hosted in the UK, terms under UK law; a third-party listing says Vancouver, Canada)
 funding: unverified
 hf_traction: unverified
 asset_classes: [equities, funds-etfs, commodities, futures, fx, crypto]
 data_types: [news, sentiment]
 delivery: [api]
-history_depth: "No archive length stated; entity-stats lookback windows from 7 days (minute) to 10 years (quarter/year) per docs, 2026-12-11"
+history_depth: No archive length stated; entity-stats lookback windows from 7 days (minute) to 10 years (quarter/year) per docs, 2026-12-11
 latency: [unverified]
 point_in_time: unverified
 pricing_model: [freemium, subscription]
-free_tier: "Free plan: 25 requests/day, 3 articles per request (pricing page, 2026-12-11)"
-redistribution: "display-only: terms license content for personal, non-commercial use; commercial use only if endorsed"
-ai_use_terms: "unverified: terms do not mention AI, ML or training"
+free_tier: 'Free plan: 25 requests/day, 3 articles per request (pricing page, 2026-12-11)'
+redistribution: 'display-only: terms license content for personal, non-commercial use; commercial use only if endorsed'
+ai_use_terms: 'unverified: terms do not mention AI, ML or training'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
-rating_note: "Low-cost news and sentiment API with tiered plans; no named customers, terms restrict to personal use."
+rating_note: Low-cost news and sentiment API with tiered plans; no named customers, terms restrict to personal use.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

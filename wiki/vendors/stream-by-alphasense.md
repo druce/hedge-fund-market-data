@@ -7,15 +7,15 @@ website: https://www.alpha-sense.com/
 company: AlphaSense
 parent_page: alphasense
 categories: [expert-networks]
-subcategory: null
+subcategory: expert-transcript-libraries
 listed: true
 status: acquired
-ownership_note: "Acquired by AlphaSense 2021-10-25 (price undisclosed); now part of AlphaSense"
+ownership_note: Acquired by AlphaSense 2021-10-25 (price undisclosed); now part of AlphaSense
 verify_after: null
 founded: unverified
 hq: unverified
 funding: unverified
-hf_traction: "Company claim (2021-10-25): hundreds of investment firms rely on Stream content; no named funds"
+hf_traction: 'Company claim (2021-10-25): hundreds of investment firms rely on Stream content; no named funds'
 asset_classes: [unverified]
 data_types: [expert-calls, transcripts]
 delivery: [web-app, api, mcp-server]
@@ -27,7 +27,7 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
 rating_note: Expert-call transcript library inside AlphaSense; real buy-side use plausible but no named funds found; name now overshadowed by Tegus.
 rating_date: 2026-12-11

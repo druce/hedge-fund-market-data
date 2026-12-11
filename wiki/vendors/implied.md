@@ -7,15 +7,15 @@ website: https://implied.com
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: public-equity-ai-analysts
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: 2023
 hq: San Francisco
-funding: "unverified (Audacious Ventures listed as an investor per South Park Commons; no amount disclosed)"
-hf_traction: "Company claim on homepage, 2026-12-11: used by 5 of the 10 largest US discretionary hedge funds; no firms named"
+funding: unverified (Audacious Ventures listed as an investor per South Park Commons; no amount disclosed)
+hf_traction: 'Company claim on homepage, 2026-12-11: used by 5 of the 10 largest US discretionary hedge funds; no firms named'
 asset_classes: [equities]
 data_types: [ai-research]
 delivery: [web-app]
@@ -27,7 +27,7 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
 rating_note: Founded 2023; claims 5 of top-10 US discretionary HFs (unnamed, self-reported); SOC 2 II; ~10 staff; no press
 rating_date: 2026-12-11

@@ -7,15 +7,15 @@ website: https://tornado.com/
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: enterprise-doc-analysis
 listed: true
 status: independent
-ownership_note: "Operating company is Nvstr Technologies Inc. (site footer, 2026-07-28); retail brokerage accounts sold to Public 2025-09-08"
+ownership_note: Operating company is Nvstr Technologies Inc. (site footer, 2026-07-28); retail brokerage accounts sold to Public 2025-09-08
 verify_after: null
-founded: "2015 (as Nvstr)"
+founded: 2015 (as Nvstr)
 hq: unverified
-funding: "$10M seed 2021-07 (retail brokerage era; led by Alex Rodriguez and Marc Lore of VCP); nothing disclosed for the AI platform"
-hf_traction: "Homepage testimonials from Polpo Capital, Cottonwood Management, Linmar Capital and an unnamed multi-billion L/S fund (company site, 2026-07-28); '$500B+ AUM' is a company claim"
+funding: $10M seed 2021-07 (retail brokerage era; led by Alex Rodriguez and Marc Lore of VCP); nothing disclosed for the AI platform
+hf_traction: Homepage testimonials from Polpo Capital, Cottonwood Management, Linmar Capital and an unnamed multi-billion L/S fund (company site, 2026-07-28); '$500B+ AUM' is a company claim
 asset_classes: [multi-asset]
 data_types: [ai-research]
 delivery: [api, web-app]

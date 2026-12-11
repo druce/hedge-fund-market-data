@@ -7,7 +7,7 @@ website: https://tenzingmemo.com
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: public-equity-ai-analysts
 listed: true
 status: independent
 ownership_note: null
@@ -15,7 +15,7 @@ verify_after: null
 founded: 2022
 hq: unverified
 funding: bootstrapped
-hf_traction: "Testimonials from Khaner Capital Management, Cove Street Capital, Aquitania Capital Management, Andvari Associates, Hawkshaw Research; vendor homepage, 2026-12-11"
+hf_traction: Testimonials from Khaner Capital Management, Cove Street Capital, Aquitania Capital Management, Andvari Associates, Hawkshaw Research; vendor homepage, 2026-12-11
 asset_classes: [equities]
 data_types: [filings, transcripts, news, ai-research]
 delivery: [web-app, api]
@@ -23,11 +23,11 @@ history_depth: unverified
 latency: [periodic]
 point_in_time: unverified
 pricing_model: [subscription]
-free_tier: "Free trial for approved professionals, no credit card; one per verified professional (2026-12-11)"
+free_tier: Free trial for approved professionals, no credit card; one per verified professional (2026-12-11)
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: Real low-cost AI company-research tool; several small named buy-side testimonials, no scale or press evidence.
 rating_date: 2026-12-11

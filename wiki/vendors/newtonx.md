@@ -7,15 +7,15 @@ website: https://www.newtonx.com/
 company: null
 parent_page: null
 categories: [expert-networks]
-subcategory: null
+subcategory: call-brokering-networks
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
-founded: "2016 per a directory; 2017 per TechCrunch (2019); sources differ"
-hq: "New York, NY, USA"
-funding: "$47.68M total per CB Insights snippet; itemised: $3M seed (2018), $12M Series A (2019, Two Sigma Ventures), $32M Series B (2021-11, Marbruck Ventures) per directory"
-hf_traction: "No hedge-fund clients named. Two Sigma Ventures (venture arm of Two Sigma) led the 2019 Series A (TechCrunch, 2019-06-18); not a customer"
+founded: 2016 per a directory; 2017 per TechCrunch (2019); sources differ
+hq: New York, NY, USA
+funding: '$47.68M total per CB Insights snippet; itemised: $3M seed (2018), $12M Series A (2019, Two Sigma Ventures), $32M Series B (2021-11, Marbruck Ventures) per directory'
+hf_traction: No hedge-fund clients named. Two Sigma Ventures (venture arm of Two Sigma) led the 2019 Series A (TechCrunch, 2019-06-18); not a customer
 asset_classes: [multi-asset]
 data_types: [expert-calls]
 delivery: [unverified]
@@ -27,9 +27,9 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
-rating_note: "Real, ~350-staff expert/B2B research firm, but corporate/consulting-led; no named hedge-fund clients, pricing or investor product found."
+rating_note: Real, ~350-staff expert/B2B research firm, but corporate/consulting-led; no named hedge-fund clients, pricing or investor product found.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

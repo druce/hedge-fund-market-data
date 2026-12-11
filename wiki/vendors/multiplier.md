@@ -7,15 +7,15 @@ website: https://www.multiplier.ai/
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: public-equity-ai-analysts
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
-founded: "2025 (per AlleyWatch, 2026-07-06)"
-hq: "unverified (YC profile lists San Francisco Bay Area on 2026-07-20 and New York City on 2026-08-23)"
-funding: "$6M seed, led by Lux Capital (2026-08); earlier $3.98M seed filing (2026-07)"
-hf_traction: "Five to six fundamental equity hedge funds live, company-attributed, per SuperbCrew 2026-08-22; Verso LP and Mercator Partners testimonials on vendor site, 2026-12-11"
+founded: 2025 (per AlleyWatch, 2026-07-06)
+hq: unverified (YC profile lists San Francisco Bay Area on 2026-07-20 and New York City on 2026-08-23)
+funding: $6M seed, led by Lux Capital (2026-08); earlier $3.98M seed filing (2026-07)
+hf_traction: Five to six fundamental equity hedge funds live, company-attributed, per SuperbCrew 2026-08-22; Verso LP and Mercator Partners testimonials on vendor site, 2026-12-11
 asset_classes: [equities]
 data_types: [ai-research]
 delivery: [web-app]

@@ -7,19 +7,19 @@ website: https://www.bmlltech.com
 company: null
 parent_page: null
 categories: [realtime-tick-derivatives]
-subcategory: null
+subcategory: normalized-feeds-tick-platforms
 listed: true
 status: pe-owned
-ownership_note: "Nordic Capital agreed to acquire BMLL (announced 2025-10-27, alongside management and minority holder Optiver); BMLL and trade press describe it as acquired by 2026-04; no completion notice sourced"
+ownership_note: Nordic Capital agreed to acquire BMLL (announced 2025-10-27, alongside management and minority holder Optiver); BMLL and trade press describe it as acquired by 2026-04; no completion notice sourced
 verify_after: null
 founded: 2014
 hq: unverified
-funding: "Series B $26M (2022-23; Nasdaq Ventures, FactSet, IQ Capital, Snowflake Ventures); Optiver-led $21M (2024-10); ~$36M seed and Series A, per company about page, 2026-12-11"
-hf_traction: "Company says clients include hedge funds, no funds named (2026-12-11); named clients are banks, brokers and exchanges (Jefferies, Kepler Cheuvreux, Berenberg, Optiver); hired US hedge-fund sales director 2026-04"
+funding: Series B $26M (2022-23; Nasdaq Ventures, FactSet, IQ Capital, Snowflake Ventures); Optiver-led $21M (2024-10); ~$36M seed and Series A, per company about page, 2026-12-11
+hf_traction: Company says clients include hedge funds, no funds named (2026-12-11); named clients are banks, brokers and exchanges (Jefferies, Kepler Cheuvreux, Berenberg, Optiver); hired US hedge-fund sales director 2026-04
 asset_classes: [equities, options, futures, funds-etfs]
 data_types: [tick-order-book, prices-historical, trade-reporting]
 delivery: [api, flat-files-sftp, cloud-share, python-sdk]
-history_depth: "Varies by venue: from 2015 (NYSE, Nasdaq) per company sample table; 10 years on Snowflake listing"
+history_depth: 'Varies by venue: from 2015 (NYSE, Nasdaq) per company sample table; 10 years on Snowflake listing'
 latency: [eod]
 point_in_time: unverified
 pricing_model: [enterprise]
@@ -27,7 +27,7 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: [snowflake-marketplace, databricks-marketplace]
-direct: "true"
+direct: 'true'
 rating: 4
 rating_note: Multi-year, 100+ clients, PE-acquired 2025; deep Level 3 history; no hedge fund customers named
 rating_date: 2026-12-11

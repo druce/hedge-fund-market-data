@@ -7,29 +7,29 @@ website: https://newsapi.ai/
 company: null
 parent_page: null
 categories: [news-sentiment]
-subcategory: null
+subcategory: low-cost-news-apis
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
-founded: "2017 (secondary source: CB Insights, company slide deck)"
+founded: '2017 (secondary source: CB Insights, company slide deck)'
 hq: Ljubljana, Slovenia
 funding: unverified
 hf_traction: unverified
 asset_classes: [multi-asset]
 data_types: [news, sentiment]
 delivery: [api, python-sdk, mcp-server]
-history_depth: "Archive since 2014 (paid plans); free plan last 30 days"
+history_depth: Archive since 2014 (paid plans); free plan last 30 days
 latency: [unverified]
 point_in_time: unverified
 pricing_model: [freemium, usage, subscription]
-free_tier: "2,000 tokens one time, last 30 days only (2026-12-11)"
-redistribution: "display-only: no resale or redistribution of raw data; headlines, short excerpts and links allowed; derived work owned by customer"
-ai_use_terms: "permitted: AI processing incl. third-party providers if they do not retain data to train their models"
+free_tier: 2,000 tokens one time, last 30 days only (2026-12-11)
+redistribution: 'display-only: no resale or redistribution of raw data; headlines, short excerpts and links allowed; derived work owned by customer'
+ai_use_terms: 'permitted: AI processing incl. third-party providers if they do not retain data to train their models'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
-rating_note: "Multi-year news-analytics API, public pricing, 1000+ claimed customers; no hedge-fund customer named."
+rating_note: Multi-year news-analytics API, public pricing, 1000+ claimed customers; no hedge-fund customer named.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

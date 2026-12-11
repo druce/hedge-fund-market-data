@@ -7,15 +7,15 @@ website: https://www.exegy.com/
 company: null
 parent_page: null
 categories: [realtime-tick-derivatives]
-subcategory: null
+subcategory: normalized-feeds-tick-platforms
 listed: true
 status: pe-owned
-ownership_note: "Backed by Marlin Equity Partners since the 2021 Vela merger (company history page, 2026-12-11); current ownership not restated in the 2026-01 NovaSparks release"
+ownership_note: Backed by Marlin Equity Partners since the 2021 Vela merger (company history page, 2026-12-11); current ownership not restated in the 2026-01 NovaSparks release
 verify_after: null
 founded: unverified
 hq: St. Louis, Missouri
 funding: unverified
-hf_traction: "AQR Capital Management deployed Exegy ticker plants for FX, equity and futures data from late 2012 (WatersTechnology, 2013-02-15); no more recent named funds found"
+hf_traction: AQR Capital Management deployed Exegy ticker plants for FX, equity and futures data from late 2012 (WatersTechnology, 2013-02-15); no more recent named funds found
 asset_classes: [equities, options, futures, fx]
 data_types: [prices-realtime, tick-order-book]
 delivery: [streaming-feed]
@@ -27,7 +27,7 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
 rating_note: Established FPGA ticker-plant vendor (Vela, Enyx, NovaSparks roll-up); buy-side use is dated (AQR 2012) and it is infrastructure, not data.
 rating_date: 2026-12-11

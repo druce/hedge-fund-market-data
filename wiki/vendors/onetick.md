@@ -4,32 +4,32 @@ slug: onetick
 kind: parent
 aka: [OneTick (OneMarketData / KX)]
 website: https://www.onetick.com/
-company: "OneMarketData, LLC (merged with KX, 2025-09)"
+company: OneMarketData, LLC (merged with KX, 2025-09)
 parent_page: null
 categories: [realtime-tick-derivatives]
-subcategory: null
+subcategory: normalized-feeds-tick-platforms
 listed: true
 status: pe-owned
-ownership_note: "OneMarketData, LLC (owner of OneTick) merged with KX on 2025-09-15 per the company press release; KX was acquired by TA Associates in 2025-07 (per the same release). Tick Data is a wholly-owned subsidiary since 2015-10."
+ownership_note: OneMarketData, LLC (owner of OneTick) merged with KX on 2025-09-15 per the company press release; KX was acquired by TA Associates in 2025-07 (per the same release). Tick Data is a wholly-owned subsidiary since 2015-10.
 verify_after: null
-founded: "2004 or 2005 (sources conflict)"
-hq: "New York, NY (release dateline); offices NY/NJ, London, Chicago, Yerevan per search summary"
+founded: 2004 or 2005 (sources conflict)
+hq: New York, NY (release dateline); offices NY/NJ, London, Chicago, Yerevan per search summary
 funding: unverified
-hf_traction: "Tudor Investment Corp rolling out OneTick (WatersTechnology, 2011-06); unnamed large NY hedge fund on OneTick Cloud since 2024, Tick History since 2019 (KX case study, undated); Citadel Securities CTO quoted in merger release (2025-09); company claims 130+/160+ clients (undated)"
+hf_traction: Tudor Investment Corp rolling out OneTick (WatersTechnology, 2011-06); unnamed large NY hedge fund on OneTick Cloud since 2024, Tick History since 2019 (KX case study, undated); Citadel Securities CTO quoted in merger release (2025-09); company claims 130+/160+ clients (undated)
 asset_classes: [equities, options, futures]
 data_types: [tick-order-book, prices-historical, prices-realtime, reference-data, corporate-actions]
 delivery: [api, python-sdk, flat-files-sftp, mcp-server, streaming-feed]
-history_depth: "Cloud data back to 1970; up to 30 years of trades, quotes and 1-minute bars (KX product page, 2026-12-11)"
+history_depth: Cloud data back to 1970; up to 30 years of trades, quotes and 1-minute bars (KX product page, 2026-12-11)
 latency: [eod, real-time]
 point_in_time: unverified
 pricing_model: [subscription, enterprise]
-free_tier: "30-day free trial (KX product page, 2026-12-11)"
-redistribution: "unverified: content entitlements system tracks usage; terms not stated"
+free_tier: 30-day free trial (KX product page, 2026-12-11)
+redistribution: 'unverified: content entitlements system tracks usage; terms not stated'
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 4
-rating_note: "Long-running tick database vendor, merged into KX (TA-backed); hedge-fund evidence dated or anonymous."
+rating_note: Long-running tick database vendor, merged into KX (TA-backed); hedge-fund evidence dated or anonymous.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

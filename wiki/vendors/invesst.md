@@ -7,14 +7,14 @@ website: https://www.invesst.ai
 company: null
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: public-equity-ai-analysts
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
-founded: "2024"
-hq: "New York, NY (LinkedIn, 2026-07-20); Tracxn lists Fort Collins, US"
-funding: "None raised per Tracxn profile (unclaimed), 2026-07-28"
+founded: '2024'
+hq: New York, NY (LinkedIn, 2026-07-20); Tracxn lists Fort Collins, US
+funding: None raised per Tracxn profile (unclaimed), 2026-07-28
 hf_traction: unverified
 asset_classes: [unverified]
 data_types: [unverified]

@@ -7,7 +7,7 @@ website: https://stocksera.com/
 company: null
 parent_page: null
 categories: [developer-apis]
-subcategory: null
+subcategory: unofficial-scraped
 listed: true
 status: unverified
 ownership_note: null
@@ -23,11 +23,11 @@ history_depth: unverified
 latency: [unverified]
 point_in_time: unverified
 pricing_model: [free]
-free_tier: "Free account gives an API key (per PyPI usage note; no paid tier found), 2026-12-11"
+free_tier: Free account gives an API key (per PyPI usage note; no paid tier found), 2026-12-11
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 1
 rating_note: Hobby alt-data app; stocksera.com now redirects to a for-sale page, last PyPI release 2022-03; no buy-side evidence.
 rating_date: 2026-12-11

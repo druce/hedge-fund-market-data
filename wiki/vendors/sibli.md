@@ -4,17 +4,17 @@ slug: sibli
 kind: vendor
 aka: []
 website: https://sibli.ai
-company: "SR AI Inc."
+company: SR AI Inc.
 parent_page: null
 categories: [research-qa]
-subcategory: null
+subcategory: other
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: 2020
-hq: "Toronto, Canada"
-funding: "CAD 6M seed (USD ~4.5M), led by Staircase Ventures, announced 2024-02 per Osler/BetaKit"
+hq: Toronto, Canada
+funding: CAD 6M seed (USD ~4.5M), led by Staircase Ventures, announced 2024-02 per Osler/BetaKit
 hf_traction: unverified
 asset_classes: [multi-asset]
 data_types: [estimates, ai-research]
@@ -27,7 +27,7 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: Real product, seed funding, 2023-24 press; customers unnamed (claimed Canadian pension funds); no named buy-side clients.
 rating_date: 2026-12-11

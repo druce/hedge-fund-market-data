@@ -7,15 +7,15 @@ website: https://www.dialectica.io/
 company: null
 parent_page: null
 categories: [expert-networks]
-subcategory: null
+subcategory: call-brokering-networks
 listed: true
 status: independent
-ownership_note: "Third-party profile says grown without VC funding (Inex One, 2026); CEO George Tsarouchas described as co-founder and main shareholder in search results only; unverified"
+ownership_note: Third-party profile says grown without VC funding (Inex One, 2026); CEO George Tsarouchas described as co-founder and main shareholder in search results only; unverified
 verify_after: null
 founded: 2015
-hq: "Athens, Greece (London sales office); CB Insights lists London"
+hq: Athens, Greece (London sales office); CB Insights lists London
 funding: bootstrapped
-hf_traction: "Hedge funds & asset management listed as a client segment on vendor site (2026-12-11); no named funds found"
+hf_traction: Hedge funds & asset management listed as a client segment on vendor site (2026-12-11); no named funds found
 asset_classes: [equities, private-markets]
 data_types: [expert-calls, alternative-data]
 delivery: [web-app]
@@ -27,9 +27,9 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
-rating_note: "Scaled expert network (claims 1,500+ staff, $100M+ revenue) but no named hedge-fund clients; strength is consulting and PE."
+rating_note: Scaled expert network (claims 1,500+ staff, $100M+ revenue) but no named hedge-fund clients; strength is consulting and PE.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

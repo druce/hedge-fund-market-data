@@ -4,32 +4,32 @@ slug: cme-datamine
 kind: vendor
 aka: []
 website: https://www.cmegroup.com/market-data/datamine-historical-data.html
-company: "CME Group"
+company: CME Group
 parent_page: null
 categories: [realtime-tick-derivatives]
-subcategory: null
+subcategory: exchange-direct-historical
 listed: true
 status: subsidiary
-ownership_note: "Product of CME Group Inc. (Nasdaq: CME per SEC EDGAR record, 2026-12-11)"
+ownership_note: 'Product of CME Group Inc. (Nasdaq: CME per SEC EDGAR record, 2026-12-11)'
 verify_after: null
 founded: unverified
 hq: unverified
 funding: unverified
-hf_traction: "CME states hedge funds are among its data customers (Google Cloud case study, undated, covers CME data generally, not DataMine specifically); named DataMine customers unverified"
+hf_traction: CME states hedge funds are among its data customers (Google Cloud case study, undated, covers CME data generally, not DataMine specifically); named DataMine customers unverified
 asset_classes: [futures, options]
 data_types: [prices-historical, tick-order-book, trade-reporting]
 delivery: [api]
-history_depth: "Time & Sales and End-of-Day from 1982 or contract inception; BBO from 1999-12; Market Depth from 2005 (CME support wiki, 2026-12-11)"
+history_depth: Time & Sales and End-of-Day from 1982 or contract inception; BBO from 1999-12; Market Depth from 2005 (CME support wiki, 2026-12-11)
 latency: [eod]
 point_in_time: unverified
 pricing_model: [subscription, usage]
 free_tier: unverified
-redistribution: "non-display"
+redistribution: non-display
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 4
-rating_note: "Exchange of record for CME futures/options history back to 1982; hedge-fund use cited only generically for CME data"
+rating_note: Exchange of record for CME futures/options history back to 1982; hedge-fund use cited only generically for CME data
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

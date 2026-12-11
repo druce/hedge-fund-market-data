@@ -7,14 +7,14 @@ website: https://www.valyu.ai/
 company: null
 parent_page: null
 categories: [developer-apis]
-subcategory: null
+subcategory: multi-asset-rest-apis
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
-founded: "2023 (LinkedIn profile and Tracxn-derived snippet, 2026-07-20)"
-hq: "London, UK per VC Backed listing; San Francisco with London office per LinkedIn (2026-07-20)"
-funding: "$500K pre-seed, a16z crypto, 2024-03 (VC Backed listing; no later round found 2026-07-28)"
+founded: 2023 (LinkedIn profile and Tracxn-derived snippet, 2026-07-20)
+hq: London, UK per VC Backed listing; San Francisco with London office per LinkedIn (2026-07-20)
+funding: $500K pre-seed, a16z crypto, 2024-03 (VC Backed listing; no later round found 2026-07-28)
 hf_traction: unverified
 asset_classes: [equities, multi-asset]
 data_types: [filings, transcripts, fundamentals, macro-economic, news, prices-delayed, research-search, ai-research]
@@ -23,11 +23,11 @@ history_depth: unverified
 latency: [unverified]
 point_in_time: unverified
 pricing_model: [usage, freemium]
-free_tier: "Docs state 2,000 free credits/month (work email), 1,000 (personal); pricing page states none (2026-12-11)"
+free_tier: Docs state 2,000 free credits/month (work email), 1,000 (personal); pricing page states none (2026-12-11)
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: Real API with hosted MCP and one buy-side intermediary customer; $500K pre-seed, tiny team, no named funds.
 rating_date: 2026-12-11

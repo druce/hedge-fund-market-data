@@ -7,27 +7,27 @@ website: https://www.ravenpack.com/
 company: null
 parent_page: null
 categories: [news-sentiment]
-subcategory: null
+subcategory: nlp-sentiment-analytics
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
-founded: "2003 (per company profile, 2026-07-20)"
-hq: "Marbella, Spain; New York office (per company profile, 2026-07-20)"
-funding: "$35M total over 3 rounds per Crunchbase snapshot; $20M led by GP Bullhound (2024-07); FT Ventures strategic investment, amount undisclosed (2025-12-01)"
-hf_traction: "Company claims only: 40+ institutions on Bigdata.com incl. a top-five credit-focused hedge fund and 10 of the world's largest asset managers (2024-10, unnamed); no named funds"
+founded: 2003 (per company profile, 2026-07-20)
+hq: Marbella, Spain; New York office (per company profile, 2026-07-20)
+funding: $35M total over 3 rounds per Crunchbase snapshot; $20M led by GP Bullhound (2024-07); FT Ventures strategic investment, amount undisclosed (2025-12-01)
+hf_traction: 'Company claims only: 40+ institutions on Bigdata.com incl. a top-five credit-focused hedge fund and 10 of the world''s largest asset managers (2024-10, unnamed); no named funds'
 asset_classes: [equities, fx, commodities, crypto, multi-asset]
 data_types: [news, sentiment, transcripts, filings, insider-transactions, event-calendar, ai-research]
 delivery: [api, cloud-share, web-app]
-history_depth: "From 2000-01-01 (WRDS editions, 2026-12-11); 20+ years per company"
+history_depth: From 2000-01-01 (WRDS editions, 2026-12-11); 20+ years per company
 latency: [unverified]
-point_in_time: "yes"
+point_in_time: 'yes'
 pricing_model: [unverified]
 free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: [snowflake-marketplace, crsp-wrds]
-direct: "true"
+direct: 'true'
 rating: 4
 rating_note: Two-decade news-analytics specialist; Snowflake and WRDS carriage, FT investment; no named fund customers found.
 rating_date: 2026-12-11

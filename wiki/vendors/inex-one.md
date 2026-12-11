@@ -4,18 +4,18 @@ slug: inex-one
 kind: vendor
 aka: []
 website: https://inex.one/
-company: "AB Leverache"
+company: AB Leverache
 parent_page: null
 categories: [expert-networks]
-subcategory: null
+subcategory: call-brokering-networks
 listed: true
 status: independent
-ownership_note: "Legal name AB Leverache, Stockholm, per structured data on the vendor site (2026-12-11); owner not stated"
+ownership_note: Legal name AB Leverache, Stockholm, per structured data on the vendor site (2026-12-11); owner not stated
 verify_after: null
 founded: 2018
-hq: "Stockholm, Sweden"
-funding: "EUR 2.7M, one round 2021-09 (J12 Ventures), per tech.eu database; not a company disclosure"
-hf_traction: "Logos on its hedge-fund page include Monarch Alternative Partners, Bishop Rock, PFH Capital (company page, 2026-12-11); scope of work unstated"
+hq: Stockholm, Sweden
+funding: EUR 2.7M, one round 2021-09 (J12 Ventures), per tech.eu database; not a company disclosure
+hf_traction: Logos on its hedge-fund page include Monarch Alternative Partners, Bishop Rock, PFH Capital (company page, 2026-12-11); scope of work unstated
 asset_classes: [equities, private-markets]
 data_types: [expert-calls, transcripts, ai-research]
 delivery: [web-app, mcp-server]
@@ -27,7 +27,7 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: Small Stockholm expert-network aggregator; MCP and pay-per-call, only logo-level fund names, scale claims unaudited.
 rating_date: 2026-12-11

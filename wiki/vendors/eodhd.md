@@ -7,27 +7,27 @@ website: https://eodhd.com/
 company: null
 parent_page: null
 categories: [developer-apis]
-subcategory: null
+subcategory: multi-asset-rest-apis
 listed: true
 status: independent
-ownership_note: "Operated by Unicorn Data Services, Lyon (per site footer, 2026-12-11); owners not stated"
+ownership_note: Operated by Unicorn Data Services, Lyon (per site footer, 2026-12-11); owners not stated
 verify_after: null
-founded: "2015 (building financial data solutions since April 2015; data delivery launched 2017 as EOD Historical Data)"
+founded: 2015 (building financial data solutions since April 2015; data delivery launched 2017 as EOD Historical Data)
 hq: Lyon, France
 funding: unverified
 hf_traction: unverified
 asset_classes: [equities, funds-etfs, fx, crypto, commodities, govt-bonds, options]
 data_types: [prices-historical, prices-delayed, prices-realtime, fundamentals, corporate-actions, insider-transactions, news, sentiment, macro-economic, event-calendar, filings, tick-order-book]
 delivery: [api, streaming-feed, mcp-server]
-history_depth: "EOD 30+ years (free: 1 year); fundamentals from 1985 (major US) / 2000 (non-US); US 1-min intraday from 2004; US tick from 2008-01-01"
+history_depth: 'EOD 30+ years (free: 1 year); fundamentals from 1985 (major US) / 2000 (non-US); US 1-min intraday from 2004; US tick from 2008-01-01'
 latency: [eod, delayed, intraday, real-time]
 point_in_time: unverified
 pricing_model: [freemium, subscription, usage]
-free_tier: "20 API calls/day, 1 year EOD history, 15-min delayed live data (2026-12-11)"
-redistribution: "unverified: pricing page silent; separate commercial/B2B terms not retrieved"
-ai_use_terms: "unverified: no AI/LLM-specific terms on the MCP page"
+free_tier: 20 API calls/day, 1 year EOD history, 15-min delayed live data (2026-12-11)
+redistribution: 'unverified: pricing page silent; separate commercial/B2B terms not retrieved'
+ai_use_terms: 'unverified: no AI/LLM-specific terms on the MCP page'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: Low-cost multi-asset developer API with MCP server; no named institutional or hedge-fund customers found.
 rating_date: 2026-12-11

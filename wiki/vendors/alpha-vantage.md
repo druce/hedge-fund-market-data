@@ -7,7 +7,7 @@ website: https://www.alphavantage.co/
 company: null
 parent_page: null
 categories: [developer-apis]
-subcategory: null
+subcategory: multi-asset-rest-apis
 listed: true
 status: independent
 ownership_note: null
@@ -19,15 +19,15 @@ hf_traction: unverified
 asset_classes: [equities, options, fx, crypto, commodities, funds-etfs]
 data_types: [prices-realtime, prices-delayed, prices-historical, options-analytics, fundamentals, corporate-actions, transcripts, news, sentiment, insider-transactions, ownership-holdings, event-calendar, macro-economic, commodity-prices]
 delivery: [api, mcp-server, excel-add-in]
-history_depth: "25+ years of time series; intraday by month from 2000-01 (company docs, 2026-12-11)"
+history_depth: 25+ years of time series; intraday by month from 2000-01 (company docs, 2026-12-11)
 latency: [real-time, delayed, eod]
 point_in_time: unverified
 pricing_model: [freemium, subscription]
-free_tier: "25 API requests per day"
-redistribution: "display-only: licence is personal non-commercial; commercial use needs a written agreement"
+free_tier: 25 API requests per day
+redistribution: 'display-only: licence is personal non-commercial; commercial use needs a written agreement'
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
 rating_note: Widely used developer API, Nasdaq-licensed per own claim; no named fund customers and default licence is non-commercial.
 rating_date: 2026-12-11

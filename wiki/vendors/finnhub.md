@@ -7,29 +7,29 @@ website: https://finnhub.io/
 company: null
 parent_page: null
 categories: [developer-apis]
-subcategory: null
+subcategory: multi-asset-rest-apis
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
 founded: unverified
-hq: "New York, NY (per 2020-09-18 press release)"
+hq: New York, NY (per 2020-09-18 press release)
 funding: unverified
-hf_traction: "Company claims hedge funds, mutual funds, investment banks as clients; no named funds found (own site and 2020 press release)"
+hf_traction: Company claims hedge funds, mutual funds, investment banks as clients; no named funds found (own site and 2020 press release)
 asset_classes: [equities, fx, crypto, funds-etfs, govt-bonds, corporate-bonds]
 data_types: [prices-realtime, prices-historical, tick-order-book, fundamentals, estimates, ownership-holdings, filings, transcripts, news, sentiment, event-calendar, corporate-actions, alternative-data]
 delivery: [api, streaming-feed, python-sdk]
-history_depth: "Bulk US tick/trade files from 1992-01, BBO from 1994-01; non-US from 2021-01; TRACE trades from 2002-07 (per pricing page data, 2026-12-11)"
+history_depth: Bulk US tick/trade files from 1992-01, BBO from 1994-01; non-US from 2021-01; TRACE trades from 2002-07 (per pricing page data, 2026-12-11)
 latency: [real-time, eod]
 point_in_time: unverified
 pricing_model: [freemium, subscription]
-free_tier: "Free plan for personal use only (company site, 2026-12-11); call limit unverified on page"
-redistribution: "display-only: terms bar sharing data or derived results without written approval; plans are personal-use unless stated"
-ai_use_terms: "unverified: terms do not mention AI, ML or LLM use"
+free_tier: Free plan for personal use only (company site, 2026-12-11); call limit unverified on page
+redistribution: 'display-only: terms bar sharing data or derived results without written approval; plans are personal-use unless stated'
+ai_use_terms: 'unverified: terms do not mention AI, ML or LLM use'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
-rating_note: "Developer API with free tier; hedge-fund use only claimed, no named funds; terms restrict plans to personal use."
+rating_note: Developer API with free tier; hedge-fund use only claimed, no named funds; terms restrict plans to personal use.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

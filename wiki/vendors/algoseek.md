@@ -7,29 +7,29 @@ website: https://www.algoseek.com/
 company: null
 parent_page: null
 categories: [realtime-tick-derivatives]
-subcategory: null
+subcategory: normalized-feeds-tick-platforms
 listed: true
 status: independent
-ownership_note: "Self-described bootstrapped, employee-owned, self-funded (company site, 2026-12-11)"
+ownership_note: Self-described bootstrapped, employee-owned, self-funded (company site, 2026-12-11)
 verify_after: null
 founded: 2015
 hq: New York
 funding: bootstrapped
-hf_traction: "Company claims 280+ clients incl. quant trading firms, banks, prop shops and two US regulators; no named funds found (algoseek.com/about, 2026-12-11)"
+hf_traction: Company claims 280+ clients incl. quant trading firms, banks, prop shops and two US regulators; no named funds found (algoseek.com/about, 2026-12-11)
 asset_classes: [equities, options, futures]
 data_types: [tick-order-book, prices-historical, prices-realtime, reference-data, corporate-actions, options-analytics]
 delivery: [api, streaming-feed, flat-files-sftp, cloud-share, web-app]
-history_depth: "Equity TAQ and security master since 2007; options and futures since 2015; '20+ years of tick data' per company"
+history_depth: Equity TAQ and security master since 2007; options and futures since 2015; '20+ years of tick data' per company
 latency: [real-time, delayed, eod]
 point_in_time: unverified
 pricing_model: [subscription, enterprise]
-free_tier: "Sandbox with up to a year of history, no credit card (2026-12-11)"
-redistribution: "non-display: internal research/trading use; display or resale needs separate redistribution license"
+free_tier: Sandbox with up to a year of history, no credit card (2026-12-11)
+redistribution: 'non-display: internal research/trading use; display or resale needs separate redistribution license'
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
-rating_note: "Established since 2015 historical/real-time US tick vendor; named clients scarce, mostly company-claimed counts."
+rating_note: Established since 2015 historical/real-time US tick vendor; named clients scarce, mostly company-claimed counts.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

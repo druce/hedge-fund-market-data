@@ -7,14 +7,14 @@ website: https://www.techspert.io/
 company: null
 parent_page: null
 categories: [expert-networks]
-subcategory: null
+subcategory: call-brokering-networks
 listed: true
 status: independent
 ownership_note: null
 verify_after: null
-founded: "2015 (third-party directory, as Biotechspert; pivoted to expert calls 2018)"
-hq: "Cambridge, UK (third-party directory); company registered in England and Wales"
-funding: "Reported (third-party trackers; amounts conflict): Series A GBP 3.76M / USD 5.1M led by Nauta Capital; Series B USD 12M, 2021-10, BGF reported as lead"
+founded: 2015 (third-party directory, as Biotechspert; pivoted to expert calls 2018)
+hq: Cambridge, UK (third-party directory); company registered in England and Wales
+funding: 'Reported (third-party trackers; amounts conflict): Series A GBP 3.76M / USD 5.1M led by Nauta Capital; Series B USD 12M, 2021-10, BGF reported as lead'
 hf_traction: unverified
 asset_classes: [unverified]
 data_types: [expert-calls, transcripts]
@@ -25,9 +25,9 @@ point_in_time: unverified
 pricing_model: [unverified]
 free_tier: unverified
 redistribution: unverified
-ai_use_terms: "restricted: company states no customer data trains AI models; AI tools ring-fenced to transcript data (2026-12-11)"
+ai_use_terms: 'restricted: company states no customer data trains AI models; AI tools ring-fenced to transcript data (2026-12-11)'
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 2
 rating_note: Real healthcare-focused expert network with VC funding, but clients are pharma/consultancies; no hedge-fund customers found.
 rating_date: 2026-12-11

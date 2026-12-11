@@ -7,10 +7,10 @@ website: https://www.nyse.com/market-data/historical
 company: Intercontinental Exchange (ICE)
 parent_page: ice
 categories: [realtime-tick-derivatives]
-subcategory: null
+subcategory: exchange-direct-historical
 listed: true
 status: subsidiary
-ownership_note: "NYSE market-data product of Intercontinental Exchange (ICE); NYSE documents carry ICE copyright (2022 fact sheet, 2026 price sheet), 2026-12-11"
+ownership_note: NYSE market-data product of Intercontinental Exchange (ICE); NYSE documents carry ICE copyright (2022 fact sheet, 2026 price sheet), 2026-12-11
 verify_after: null
 founded: unverified
 hq: unverified
@@ -19,17 +19,17 @@ hf_traction: unverified
 asset_classes: [equities]
 data_types: [tick-order-book, prices-historical, trade-reporting]
 delivery: [flat-files-sftp, cloud-share]
-history_depth: "1993-present (milliseconds timestamps from 2003-10-24; nanoseconds on later files), per price sheet 2026-10"
+history_depth: 1993-present (milliseconds timestamps from 2003-10-24; nanoseconds on later files), per price sheet 2026-10
 latency: [eod]
 point_in_time: unverified
 pricing_model: [subscription]
-free_tier: "none stated; sample data on NYSE FTP (per spec)"
+free_tier: none stated; sample data on NYSE FTP (per spec)
 redistribution: unverified
 ai_use_terms: unverified
 available_via: [crsp-wrds]
-direct: "true"
+direct: 'true'
 rating: 4
-rating_note: "Exchange-sourced consolidated-tape history since 1993, standard for US equity tick research; buy-side use not documented."
+rating_note: Exchange-sourced consolidated-tape history since 1993, standard for US equity tick research; buy-side use not documented.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11
