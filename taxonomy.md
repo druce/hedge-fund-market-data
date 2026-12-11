@@ -19,7 +19,7 @@ Vendors = listed vendor pages whose primary category this is (0 until pages exis
 | reference-index-risk | [Risk & Factor Models](wiki/categories/risk-factor-models.md) (`risk-factor-models`) | 6 | 6 |
 | reference-index-risk | [Securities Lending, Short Interest & Fund Flows](wiki/categories/securities-lending-flows.md) (`securities-lending-flows`) | 8 | 8 |
 | macro-commodities-weather | [Macro & Economic Data](wiki/categories/macro-economic.md) (`macro-economic`) | 8 | 8 |
-| macro-commodities-weather | [Commodity Price Reporting & Physical Flows](wiki/categories/commodities-physical-flows.md) (`commodities-physical-flows`) | 0 | 11 |
+| macro-commodities-weather | [Commodity Price Reporting & Physical Flows](wiki/categories/commodities-physical-flows.md) (`commodities-physical-flows`) | 11 | 11 |
 | macro-commodities-weather | [Weather Data](wiki/categories/weather.md) (`weather`) | 0 | 5 |
 | research-content | [Transcripts & Research Search](wiki/categories/transcripts-research-search.md) (`transcripts-research-search`) | 0 | 7 |
 | research-content | [Sell-Side Research Aggregation & Research Management](wiki/categories/sell-side-research.md) (`sell-side-research`) | 0 | 10 |
@@ -29,7 +29,7 @@ Vendors = listed vendor pages whose primary category this is (0 until pages exis
 | ai-research-tools | [Research / Q&A / Chat-Over-Docs](wiki/categories/research-qa.md) (`research-qa`) | 0 | 29 |
 | ai-research-tools | [Investment-Management Agent Platforms](wiki/categories/agent-platforms.md) (`agent-platforms`) | 0 | 13 |
 | ai-research-tools | [Due Diligence & Data-Room Agents](wiki/categories/due-diligence-data-room.md) (`due-diligence-data-room`) | 0 | 8 |
-| **Total** | | **118** | **242** |
+| **Total** | | **129** | **242** |
 
 ## Prices & Trading Data (`prices-trading`)
 
