@@ -45,9 +45,10 @@ Exchange and market-infrastructure group that owns two index-and-risk data lines
 |---|---|---|---|
 | [STOXX](stoxx.md) | [Index Constituent Licensing](../categories/index-constituents.md) | Benchmark and custom indices (10,000+ per STOXX's own site), index data files and corporate actions; part of ISS STOXX. Licensed to product issuers and asset managers. | Yes: direct index licensing agreement with STOXX ([STOXX](stoxx.md)) |
 | [Axioma](axioma.md) | [Risk & Factor Models](../categories/risk-factor-models.md) | Equity, fixed income and multi-asset factor risk models, risk platform and optimizer; sold as a brand within SimCorp. | Yes: model licences and platform; also on [Snowflake Marketplace](snowflake-marketplace.md) ([Axioma](axioma.md)) |
+| [Deutsche Börse Market Data + Services](deutsche-borse-market-data-services.md) | [Real-Time, Tick & Derivatives Data](../categories/realtime-tick-derivatives.md) | Exchange market-data distributor and analytics unit of Deutsche Börse Group, selling proprietary Xetra and Eurex data (real-time, delayed, historical, index and reference data) plus the cloud-based A7 analytics platform (see product page). | true |
 
 - Segment scale, FY2025 (preliminary, 2026-02-11): Investment Management Solutions net revenue EUR 1,331 million, of which Software Solutions EUR 745 million and ESG & Index EUR 585 million (ESG 260, Index 221, other 104). The release does not split out Axioma or STOXX ([source](../../raw/sources/2026-12-11-deutsche-borse-fy2025-results.md)).
-- Other group data lines (Market Data + Services, ISS governance and ESG data, SimCorp) exist but have no page here; not sourced beyond the above.
+- Other group data lines (ISS governance and ESG data, SimCorp; Market Data + Services now has its own page, 2026-12-11) exist but have no page here; not sourced beyond the above.
 - Third-party datasets redistributed: unverified.
 
 ## Data & coverage
@@ -77,7 +78,7 @@ An exchange group whose data business is a diversification line rather than its 
 - Open item (CLAUDE.md): General Atlantic's 20% of ISS STOXX. Deutsche Börse agreed on 2026-02-11 to buy it for EUR 1.1bn in two tranches, exit expected at end of March 2026 ([release](../../raw/sources/2026-12-11-stoxx-db-iss-stoxx-stake-release.md)). No completion notice found as of 2026-12-11; German press headlines (Börsen-Zeitung, dpa-AFX via onvista, 2026-02-12) describe a full takeover but are not a close notice. Treat as agreed, close unconfirmed. Status stays `public`; the deal affects only the minority stake.
 - Ticker "Xetra: DB1" comes from the seed sheet and register, not a cached source.
 - Axioma-into-SimCorp merger: announced 2023-11-07, completion date not sourced; the seed says "merged 2024".
-- Market Data + Services (the group's own market data unit) is not covered by a page; whether it should be added is a curator question.
+- Market Data + Services got its own page on 2026-12-11 (curator addition).
 
 ## Sources
 

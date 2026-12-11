@@ -50,10 +50,10 @@ Segments per the FY2025 10-K and results release ([10-K business](../../raw/sour
 | [Morningstar Direct](morningstar-direct.md) | [Market Data Terminals & Enterprise Data Platforms](../categories/terminals-platforms.md) | Fund, ETF and manager research and analytics application, built on Morningstar's securities database and third-party data; the lead product of the Direct Platform segment [$830.6M]. Direct AI (agents) launched 2026-10-07. | true: licensed by Morningstar |
 | Morningstar Data (Direct Platform segment) | Not a separate wiki page | Licensed data feeds, APIs and AI integrations for product development, investor communications and research (10-K). | true: licensed by Morningstar |
 | [CRSP / WRDS](crsp-wrds.md) (CRSP part) | [Fundamentals & Estimates](../categories/fundamentals-estimates.md) | Historical US stock data and CRSP indexes; Morningstar completed the acquisition from the University of Chicago on 2026-02-02 ([acquisition](../../raw/sources/2026-12-11-crsp-wrds-morningstar-acquisition.md)). The WRDS distribution platform is run by Wharton, not Morningstar. | true (CRSP), WRDS via Wharton |
-| Morningstar Indexes | Not a separate wiki page | Indexes licensed for product creation and data licensing; $252.3B of asset value linked to them at 2025-12-31 [$87.7M, within Corporate and All Other]. | true |
-| PitchBook | Not a wiki page | Private-market data and insights plus public equity research; priced mainly per licensed user, direct data products by volume and specification [$671.8M]. | true |
-| Morningstar Credit (DBRS) | Not a wiki page | Credit ratings, with revenue from issuer fees and surveillance, plus research and data feeds [$354.4M]. | true |
-| Sustainalytics | Not a wiki page | ESG data, research and ratings for institutional investors, mostly subscription [$112.0M; fell on streamlining of licensed ratings]. | true |
+| [Morningstar Indexes](morningstar-indexes.md) | [Index Constituent Licensing](../categories/index-constituents.md) | Indexes licensed for product creation and data licensing; $252.3B of asset value linked to them at 2025-12-31 [$87.7M, within Corporate and All Other]. | true |
+| [PitchBook](pitchbook.md) | [Due Diligence & Data-Room Agents](../categories/due-diligence-data-room.md) | Private-market data and insights plus public equity research; priced mainly per licensed user, direct data products by volume and specification [$671.8M]. | true |
+| [Morningstar DBRS](morningstar-dbrs.md) | [CDS, Loans & Ratings Data](../categories/cds-loans-ratings.md) | Credit ratings, with revenue from issuer fees and surveillance, plus research and data feeds [$354.4M]. | true |
+| [Morningstar Sustainalytics](morningstar-sustainalytics.md) | [Alternative Data](../categories/alternative-data.md) | ESG data, research and ratings for institutional investors, mostly subscription [$112.0M; fell on streamlining of licensed ratings]. | true |
 | Morningstar Wealth, Retirement, Advisor Workstation | Out of scope (advisor and plan-sponsor tools) | Investment management, model portfolios and retirement services; not front-office data. | n/a |
 
 Third-party content: the 10-K says products draw on licensed third-party providers, internal development and public sources such as regulatory filings, without naming providers. Specific redistributed datasets: unverified. Yahoo Finance names Morningstar as one of its underlying data providers ([Yahoo Finance](yahoo-finance.md)).
@@ -83,7 +83,7 @@ A scaled, listed group that is the category reference for fund and ETF data and,
 - CRSP to Morningstar (CLAUDE.md open item): resolved. Announced 2025-09-23 at $375M, completed 2026-02-02 at $365M subject to adjustments, per Morningstar releases ([acquisition](../../raw/sources/2026-12-11-crsp-wrds-morningstar-acquisition.md)). The seed sheet's "~$375M" is the announced price.
 - Hedge-fund traction unverified: rating rests on group scale and category standing, not named funds.
 - 10-K was read through a summarising fetch of roughly the first 100,000 characters; segment details outside that are unread.
-- No wiki pages yet for PitchBook, Morningstar Credit/DBRS, Sustainalytics or Morningstar Indexes as such; the register does not list them (per vendors.csv search).
+- PitchBook, Morningstar DBRS, Morningstar Sustainalytics and Morningstar Indexes got pages on 2026-12-11 (curator addition); see their pages for sourcing.
 
 ## Sources
 

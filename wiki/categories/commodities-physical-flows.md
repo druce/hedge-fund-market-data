@@ -23,10 +23,10 @@ Price-reporting agencies (benchmark assessments), energy/metals research, and ca
 | [Kpler](../vendors/kpler.md) | Physical commodity-flow intelligence platform tracking cargoes, vessels and terminals across energy, dry… | independent | unverified | — | 4 |
 | [OPIS](../vendors/opis.md) | Price-reporting agency and data provider for fuels, petrochemicals and environmental commodities, founded… | subsidiary | true | — | 4 |
 | [Fastmarkets](../vendors/fastmarkets.md) | Price reporting agency publishing independent price assessments and indices for metals and mining,… | pe-owned | true | [Bloomberg](../vendors/bloomberg.md), [FactSet](../vendors/factset.md), [LSEG](../vendors/lseg.md) | 3 |
+| [Kayrros](../vendors/kayrros.md) | Satellite and geospatial analytics for energy, commodities and listed-company activity, sold by subscription… | acquired | true | — | 3 |
 | [Rystad Energy](../vendors/rystad-energy.md) | Energy market-intelligence and asset-level data provider covering oil and gas, power and renewables, supply… | independent | true | — | 3 |
 | [Vortexa](../vendors/vortexa.md) | Physical oil, gas and freight flow analytics platform tracking waterborne cargoes, vessels and inventories | independent | true | — | 3 |
 | [Wood Mackenzie](../vendors/wood-mackenzie.md) | Commercial intelligence provider for energy, renewables and natural resources, selling research, data and… | pe-owned | unverified | — | 3 |
-| [Kayrros](../vendors/kayrros.md) | unverified | unverified | unverified | — | 2 |
 
 ## Aggregator vs direct
 

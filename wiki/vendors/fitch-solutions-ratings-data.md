@@ -66,7 +66,7 @@ One of the three major global rating agencies' data arms, alongside [Moody's rat
 
 ## Flags
 
-- **Trepp (open):** Fitch Group announced on 2026-04-30 a definitive agreement to acquire Trepp from Rothermere Continuation Holdings (DMGT's parent), to become a wholly owned subsidiary of Fitch Solutions; about USD 1 billion in cash per Baker McKenzie (terms undisclosed by parties); close expected Q2 2026 subject to HSR clearance. Searches on 2026-12-11 found no closing announcement. Treat as agreed, not closed. See [deal source](../../raw/sources/2026-12-11-fitch-solutions-ratings-data-trepp-deal.md).
+- **[Trepp](trepp.md) (open):** Fitch Group announced on 2026-04-30 a definitive agreement to acquire Trepp from Rothermere Continuation Holdings (DMGT's parent), to become a wholly owned subsidiary of Fitch Solutions; about USD 1 billion in cash per Baker McKenzie (terms undisclosed by parties); close expected Q2 2026 subject to HSR clearance. Searches on 2026-12-11 found no closing announcement. Treat as agreed, not closed. See [deal source](../../raw/sources/2026-12-11-fitch-solutions-ratings-data-trepp-deal.md).
 - Seed note "Subsidiary of Fitch Group (Hearst, private)" is confirmed by the same source (Fitch Group "is owned by Hearst").
 - AI licence tension: unverified third-party claim that Fitch terms of use bar inputting data into AI platforms, versus the Nexus connector; check Fitch's terms.
 - Product naming: the brochure and connector refer to "Fitch Credit Ratings Data" / "rdr" tools; no separate page for Fitch Connect, CreditSights or BMI exists in the register.

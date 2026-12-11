@@ -19,12 +19,12 @@ Machine-readable newswires, event detection, and NLP-derived sentiment signals.
 |---|---|---|---|---|---|
 | [Bloomberg Event-Driven Feeds](../vendors/bloomberg-event-driven-feeds.md) | Machine-readable real-time news, news-analytics, economic-data and corporate-event feeds from Bloomberg,… | subsidiary | true | — | 4 |
 | [Dow Jones Newswires](../vendors/dow-jones-newswires.md) | Real-time business and financial newswire from Dow Jones, the Dow Jones segment of News Corp | subsidiary | unverified | — | 4 |
+| [Factiva](../vendors/factiva.md) | Business-news archive, search and licensed-content service from Dow Jones, a segment of News Corp | subsidiary | true | — | 4 |
 | [FactSet StreetAccount](../vendors/factset-streetaccount.md) | Real-time financial news and market-summary service for institutional investors, owned by FactSet | subsidiary | true | — | 4 |
 | [Reuters News via LSEG](../vendors/reuters-news-via-lseg.md) | Machine-readable newswire feed carrying Reuters news plus third-party newswires, sold by LSEG for algorithmic… | subsidiary | true | [LSEG](../vendors/lseg.md) | 4 |
 | [Dataminr](../vendors/dataminr.md) | Real-time event-detection and alerting service that scans public data (social posts, news, images, video,… | independent | true | — | 3 |
 | [MT Newswires](../vendors/mt-newswires.md) | Real-time financial newswire of short, original business and market stories, licensed to brokers, terminals,… | independent | true | [Bloomberg](../vendors/bloomberg.md), [FactSet](../vendors/factset.md) | 3 |
 | [The Fly](../vendors/the-fly.md) | Real-time equity news service from Theflyonthewall.com Inc. (d/b/a The Fly), covering analyst actions,… | acquired | true | — | 3 |
-| [Factiva](../vendors/factiva.md) | unverified | unverified | unverified | — | 2 |
 
 ### NLP / sentiment analytics
 

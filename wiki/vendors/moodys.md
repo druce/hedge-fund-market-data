@@ -45,8 +45,9 @@ Listed credit-ratings and risk-data group that owns Moody's Investors Service (r
 |---|---|---|---|
 | [Moody's ratings data](moodys-ratings-data.md) | [CDS, Loans & Ratings Data](../categories/cds-loans-ratings.md) | Moody's Ratings credit ratings as datasets: more than 10,500 organizations and 290,500 instruments, plus US public finance, updated daily (Snowflake partner page, 2026-12-11) | Yes: licensed by Moody's and shared via [Snowflake Marketplace](snowflake-marketplace.md); also redistributed by vendors, per 2013-14 trade press |
 | [Moody's Orbis](moodys-orbis.md) | [Reference Data, Corporate Actions & Entities](../categories/reference-data.md) | Private and listed company, ownership and hierarchy data, 650M+ entities per Moody's, from Bureau van Dijk (acquisition completed 2017-08-10) | Yes: demo-request sale by Moody's, also on Snowflake Marketplace |
+| [Moody's EDF-X](moodys-edf-x.md) | [CDS, Loans & Ratings Data](../categories/cds-loans-ratings.md) | Probability-of-default platform from Moody's Analytics that pre-calculates default measures (Expected Default Frequency, EDF) for public and private companies worldwide, rated and unrated (see product page). | true |
 
-- Other Moody's lines seen on the cached pages but without wiki pages: EDF-X probability-of-default data and Economic Forecast Data (named on the Snowflake partner page). They are not researched here.
+- Other Moody's lines seen on the cached pages but without wiki pages: Economic Forecast Data (EDF-X now has its own page, 2026-12-11) (named on the Snowflake partner page). They are not researched here.
 - The group says it already offers MCP connectors for AI agents, including through Snowflake (press release, 2026-11-24). Which products they cover is not stated.
 - Third-party content redistributed: Orbis draws on 145+ data providers and includes Bitsight cyber ratings, per the Orbis product page. Moody's does not state this as a resale arrangement, so no bundled third-party dataset is recorded.
 

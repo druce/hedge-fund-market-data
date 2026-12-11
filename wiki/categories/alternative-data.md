@@ -15,14 +15,14 @@ Transaction, web, geolocation and other non-traditional datasets, plus alt-data 
 
 | Vendor | One-liner | Status | Direct? | Via | Rating |
 |---|---|---|---|---|---|
+| [MSCI ESG Ratings](../vendors/msci-esg-ratings.md) | Issuer-level ESG rating and scores product that rates companies AAA to CCC on industry-specific… | subsidiary | true | — | 4 |
 | [YipitData](../vendors/yipitdata.md) | Alternative-data and market-intelligence provider that sells transaction-based consumer and B2B spend… | independent | true | — | 4 |
 | [Exabel](../vendors/exabel.md) | Alternative-data discovery, integration and analytics platform that maps third-party datasets to listed… | acquired | true | — | 3 |
 | [M Science](../vendors/m-science.md) | Alternative-data research and analytics provider that sells analyst-curated datasets, written research and an… | subsidiary | unverified | — | 3 |
+| [Morningstar Sustainalytics](../vendors/morningstar-sustainalytics.md) | ESG ratings, research and data provider covering more than 16,000 companies, owned by Morningstar | subsidiary | true | — | 3 |
 | [Neudata](../vendors/neudata.md) | Alternative-data scouting, research and marketplace platform that helps institutional buyers find and… | independent | true | — | 3 |
 | [SafeGraph](../vendors/safegraph.md) | Location-intelligence dataset vendor selling points-of-interest (POI) attributes, building footprints,… | independent | true | [Snowflake Marketplace](../vendors/snowflake-marketplace.md), [Databricks Marketplace](../vendors/databricks-marketplace.md) | 3 |
 | [Thinknum](../vendors/thinknum.md) | Web-scraped alternative-data platform that turns public web content (job listings, store locations, product… | independent | true | — | 3 |
-| [Morningstar Sustainalytics](../vendors/morningstar-sustainalytics.md) | unverified | unverified | unverified | — | 2 |
-| [MSCI ESG Ratings](../vendors/msci-esg-ratings.md) | unverified | unverified | unverified | — | 2 |
 
 ## Aggregator vs direct
 

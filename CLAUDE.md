@@ -301,7 +301,7 @@ Each item is detailed on the named page's `## Flags`; this list tracks only what
 - **Still open (deals not confirmed closed):** Blackstone–Enverus (agreed 2025-08-06,
   `acquired-pending`); Deutsche Börse buying General Atlantic's 20% of ISS STOXX (agreed
   2026-02-11, see `stoxx`); LSEG–Octus (agreed 2026-10-22); Fitch–Trepp (agreed 2026-04-30, on
-  `fitch-solutions-ratings-data`; Trepp has no page); Captide→Model ML (2026-02-12, close date
+  `fitch-solutions-ratings-data` and `trepp`); Captide→Model ML (2026-02-12, close date
   unstated); Rivanna→Rogo (Rivanna homepage only); Accern→Wand AI (LinkedIn/blog snippet only);
   OptionMetrics→Equality AM (completion read via a mirror only); BlueMatrix–FactSet RMS
   Partners (announced, close unstated).

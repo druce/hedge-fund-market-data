@@ -19,8 +19,8 @@ Low-latency feeds, tick and order-book history, and options/derivatives datasets
 |---|---|---|---|---|---|
 | [Cboe DataShop](../vendors/cboe-datashop.md) | E-commerce data store of Cboe Global Markets for historical and subscription market data, centred on US… | subsidiary | true | — | 4 |
 | [CME DataMine](../vendors/cme-datamine.md) | Self-service historical market-data service from CME Group, the futures and options exchange operator,… | subsidiary | true | — | 4 |
+| [Deutsche Börse Market Data + Services](../vendors/deutsche-borse-market-data-services.md) | Exchange market-data distributor and analytics unit of Deutsche Börse Group, selling proprietary Xetra and… | subsidiary | true | — | 4 |
 | [NYSE TAQ](../vendors/nyse-taq.md) | Historical and next-day US equity trade-and-quote files built from the consolidated tape (CTA and UTP SIPs),… | subsidiary | true | [CRSP / WRDS](../vendors/crsp-wrds.md) | 4 |
-| [Deutsche Börse Market Data + Services](../vendors/deutsche-borse-market-data-services.md) | unverified | unverified | unverified | — | 2 |
 
 ### Normalized feeds & tick platforms
 

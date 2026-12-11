@@ -45,6 +45,7 @@ Listed media and information group whose Dow Jones segment sells financial news,
 |---|---|---|---|
 | [Dow Jones Newswires](dow-jones-newswires.md) | [News & Sentiment Feeds](../categories/news-sentiment.md) | Real-time business and financial newswire (over 17,000 items a day, 10-K FY2025), used as an input to automated trading; sits beside Factiva (archive/search, about 1.1 million activated users). Seed row pairs the two. | unverified (the Dow Jones page says Dow Jones sells direct; pricing unverified) |
 | [OPIS](opis.md) | [Commodity Price Reporting & Physical Flows](../categories/commodities-physical-flows.md) | Fuel, NGL, petrochemical and environmental-commodity price benchmarks, part of Dow Jones Energy. News Corp completed its $1.15B purchase from S&P Global/IHS Markit on 2022-02-28 (per the OPIS page). | Yes per the OPIS page (subscription, Rack API); also listed in ICE's developer catalogue |
+| [Factiva](factiva.md) | [News & Sentiment Feeds](../categories/news-sentiment.md) | Business-news archive, search and licensed-content service from Dow Jones, a segment of News Corp (see product page). | true |
 
 Other product lines named in the 10-K, with no register row or page here: Dow Jones Risk & Compliance (FY2025 revenue $337 million, up 15%); Factiva as a separate archive product (revenue down on "a customer dispute", 8-K 2025-08-05); The Wall Street Journal (about 4.5 million average daily subscriptions in Q4 FY2025), Barron's Group, MarketWatch and Investor's Business Daily (consumer/news titles).
 
