@@ -1,0 +1,5 @@
+URL: https://inex.one/expert-network-listing/third-bridge
+Retrieved: 2026-12-11
+Good for: history, HQ, revenue, Library/Bloomberg/AI distribution (third-party directory; secondary, verify)
+
+Inex One profile (third-party directory): founded in London 2007 as Cognolink, rebranded Third Bridge 2015. HQ London. 2012 Beringea ~13% stake; 2017 IK Investment Partners; 2021 Astorg bought IK's stake and invested alongside founders (later reported >$200M). Revenue reported GBP 215M for FY2023. Library (formerly Forum, launched 2015): transcript database covering 65,000+ companies; per-seat subscriptions; per the page's expert sources ~25% of revenue. Distribution partners listed: Bloomberg first (start year unknown); 2025 content on Portrait Analytics, Hebbia, Model ML; winter 2025-26 Anthropic, Finster AI, Samaya AI, Rogo; April 2026 Bloomberg ASKB partnership. March 2026 MCP layer (100,000+ transcripts); November 2026 agent-led calls. Headcount figures conflict on the page (about 1,800 vs about 2,600 by March 2026). Hedge-fund clients not named.

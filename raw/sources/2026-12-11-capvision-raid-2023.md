@@ -1,0 +1,7 @@
+URL: https://www.aljazeera.com/economy/2023/5/9/china-probes-global-consulting-firm-amid-security-crackdown
+Retrieved: 2026-12-11
+Good for: May 2023 Chinese state raid on Capvision; company response; market reaction (also https://www.yahoo.com/news/china-consultancy-crackdown-rattles-foreign-092151329.html, Reuters via Yahoo, updated 2023-05-10)
+
+Al Jazeera, 2023-05-09: CCTV disclosed that national security authorities had dealt with Capvision "in accordance with regulations". Offices in Shanghai, Beijing, Suzhou and Shenzhen were reported involved. CCTV said the firm "accepted a large number of consulting projects from overseas companies on industries sensitive to China", some with ties to foreign governments, militaries or intelligence agencies. CCTV did not say whether Capvision was sanctioned. Capvision, in a WeChat statement, said it would adhere to China's national security regulations. No clients named. The article describes it both as "Shanghai-headquartered" and as having headquarters in New York and Shanghai.
+
+Reuters via Yahoo (2023-05-10): CCTV said Capvision gathered information including "state secrets and intelligence" on sensitive sectors such as defense and advanced technology (an allegation). Per an internal memo, CICC Capital's research division barred all teams from using Capvision for due diligence-related expert calls and asked teams to review past dealings. CICC declined to comment.

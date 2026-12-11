@@ -1,0 +1,7 @@
+URL: https://www.guidepoint.com/about-us/ ; https://www.guidepoint.com/clients/institutional-investors/hedge-funds/
+Retrieved: 2026-12-11
+Good for: founding, HQ, scale claims, product list, hedge-fund positioning (no named funds)
+
+About page (as fetched 2026-12-11): founded 2003, New York City; HQ 675 6th Avenue, Floor 2, New York, NY 10010. Company claims 2M+ advisors (experts), 2,000+ employees, 20 global offices, 5,000+ client organizations. Segments: institutional investors, investment banks, corporations, consulting firms, professional services. Products: Expert Consultation (1-to-1 calls), Expert Insights (library transcripts, 150,000+), Surveys, Healthcare Intelligence (qSight data), Guidepoint360 (Network, Library, AskGp), AI Moderation, compliance tools, Guidepoint Tracker (alternative data product launched 2007). Platform access: web, API, mobile app, MCP, Guidepoint Labs. Ownership/investors: not stated.
+
+Hedge funds page: "hedge fund teams interpret catalysts, pressure-test execution, and refine scenarios in hours, not days." No named hedge-fund clients. Expert counts given inconsistently on the same page: 1,750,000+ advisors across 300+ industries, and 2M+ experts. AskGp described as "AI synthesis, fully cited." Compliance: "Controls, screening, and audit trails across every engagement." Case study titled "Evaluating A Healthcare IPO: Hedge Funds Look Beyond Hype". Private/growth equity page: more than 100 private and growth equity firms use it (company claim).

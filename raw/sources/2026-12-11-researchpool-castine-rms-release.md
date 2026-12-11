@@ -1,0 +1,8 @@
+URL: https://markets.financialcontent.com/wral/article/bizwire-2025-7-24-castine-unveils-transformative-rms-upgrade-redefining-research-management-for-asset-managers (Business Wire, 2025-07-24); also https://castinellc.com/
+Retrieved: 2026-12-11
+Good for: post-acquisition status (RMS part of Castine offering), customer scale claims, AI/data-use statement
+
+- Castine's Research Management System (RMS) is used by asset managers to organise and tag internal research and content from brokers and research providers. The 2025-07-24 upgrade adds a larger central repository, Microsoft Office integration, fund holdings views and corporate hierarchy diagrams, and over 100 million financial instrument data elements. Available to clients from September 1 (2025). No AI features described.
+- RMS "became part of Castine's offering after Castine acquired ResearchPool", a Paris-based firm. Former ResearchPool president Pedro Fernandes, now a Castine Director, led design and architecture of the RMS suite. (Past-tense: the deal is treated as completed by 2025-07.) Castine says it serves more than 500 asset managers and brokers and over 2,000 research providers.
+- castinellc.com (retrieved 2026-12-11): lists Research Management (RMS) among products for asset managers; claims 500+ asset managers, 50+ brokers, 500+ research providers, 2,500+ firms in 25+ countries; "Benefit from access to 500+ firms' research, contract management, and compliance in one portal." The page does not name ResearchPool. Statement: "Your data and AI prompts are never shared. We never use your data to train our LLMs."
+- https://www.researchpool.com returned a 301 redirect to https://castinellc.com/ on 2026-12-11.

@@ -1,0 +1,5 @@
+URL: https://cfainstitute.org/about/press-room/2022/cfa-institute-partners-with-smartkarma-investment-data-alliance
+Retrieved: 2026-12-11
+Good for: Company description, backers, coverage size, Smartkarma Plus access tier (2022-11-28).
+
+CFA Institute press release, 28 Nov 2022. CFA Institute Research Foundation partners with Smartkarma to give CFA Institute members access to APAC investment research via Smartkarma Plus; Smartkarma joins the CFA Institute Investment Data Alliance. Smartkarma is described as an independent investment research network publishing analysis on companies, markets and industries, focused on fast-growing Asian markets; serves asset managers, private accredited investors, corporates and analysts. Won a Knowledge Enterprise Award at the 2021 Singapore FinTech Festival Global FinTech Awards. Backers named: Sequoia Capital, SGX, Wavemaker Partners, Jungle Ventures, Enterprise Singapore. Coverage: over 6,000 entities across equities, bonds, macro and digital assets. (The "almost 200,000 members" figure is CFA Institute's membership, not Smartkarma's.)
