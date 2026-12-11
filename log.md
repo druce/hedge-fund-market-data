@@ -22,3 +22,4 @@ Append-only chronicle, one line per operation (format: CLAUDE.md §Log).
 - 2026-12-11 14:20 [setup] Phase 3: six skills in .claude/skills/ (wiki-create, wiki-research, wiki-update, wiki-discover, wiki-lint, wiki-query), each with frontmatter name/description, hard rules and a numbered loop
 - 2026-12-11 14:40 [taxonomy] status vocab adds `unverified` (scaffold default: a stub must not assert ownership); taxonomy.md regenerated
 - 2026-12-11 14:45 [scaffold] parents & aggregators: 11 parent pages (bloomberg, sp-global, lseg, ice, msci, moodys, news-corp, deutsche-borse, relx, tmx-group, morningstar), 2 aggregator pages (snowflake-marketplace, databricks-marketplace), wiki/overview.md stub; scripts/scaffold.py added (curator parent map: 37 product rows → parent_page, each flagged for sourcing; Verity/CRSP/Vantager/Aiera deals deliberately not mapped)
+- 2026-12-11 14:45 [scaffold] terminals-platforms: category page + 12 row pages
