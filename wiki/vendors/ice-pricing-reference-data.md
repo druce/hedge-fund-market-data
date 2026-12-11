@@ -28,8 +28,8 @@ redistribution: 'redistribution-licensed: resellers pay fees; terms negotiated'
 ai_use_terms: unverified
 available_via: []
 direct: 'true'
-rating: 4
-rating_note: ICE unit; 2.9M+ instruments, evaluated prices widely used; ICE-wide 37 of top hedge funds; hedge funds listed as clients.
+rating: 5
+rating_note: ICE unit evaluating 2.9M+ instruments; long-standing standard pricer; ICE claims 37 of top HFs (2022, company-wide).
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

@@ -10,12 +10,12 @@ categories: [fixed-income-pricing]
 subcategory: null
 listed: true
 status: subsidiary
-ownership_note: "Product of LSEG (rebranded from Refinitiv; Refinitiv brand retired per LSEG, 2026-12-11)"
+ownership_note: Product of LSEG (rebranded from Refinitiv; Refinitiv brand retired per LSEG, 2026-12-11)
 verify_after: null
 founded: unverified
 hq: unverified
 funding: unverified
-hf_traction: "Aimed at asset managers and mutual funds per LSEG factsheet; no named funds found (2026-12-11)"
+hf_traction: Aimed at asset managers and mutual funds per LSEG factsheet; no named funds found (2026-12-11)
 asset_classes: [govt-bonds, corporate-bonds, munis, structured-credit, loans, rates, cds]
 data_types: [evaluated-pricing]
 delivery: [flat-files-sftp, api, cloud-share, web-app]
@@ -27,9 +27,9 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: [lseg]
-direct: "true"
+direct: 'true'
 rating: 4
-rating_note: "LSEG evaluated pricing, 3M+ instruments, SOC1, 2a-5 packet; but no named buy-side customers found, so held at 4."
+rating_note: LSEG evaluated pricing, 3M+ instruments, SOC1, 2a-5 packet; no named buy-side customers found.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11
@@ -73,7 +73,6 @@ One of the established evaluated-pricing vendors for the buy-side, alongside [Bl
 - Coverage figures conflict by source: 3M+ (web page), 2.7M+ (older factsheet), 9.7M RICs (broader data page). Not reconciled.
 - Per the seed sheet (2026-12-11): "Product of LSEG (LSE: LSEG)". LSEG listing not separately sourced here.
 - Waters Technology award claim is a graphic on LSEG's page; unverified externally.
-- Rating held at 4 because `hf_traction` has no named buy-side customers.
 
 ## Sources
 

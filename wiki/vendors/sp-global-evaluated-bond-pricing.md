@@ -2,7 +2,7 @@
 name: S&P Global Evaluated Bond Pricing
 slug: sp-global-evaluated-bond-pricing
 kind: product
-aka: ["S&P Global evaluated bond pricing", "IHS Markit bond pricing"]
+aka: [S&P Global evaluated bond pricing, IHS Markit bond pricing]
 website: https://www.spglobal.com/marketintelligence/en/mi/products/pricing-data-bonds.html
 company: S&P Global
 parent_page: sp-global
@@ -10,7 +10,7 @@ categories: [fixed-income-pricing]
 subcategory: null
 listed: true
 status: subsidiary
-ownership_note: "Product of S&P Global Market Intelligence; heritage IHS Markit pricing business (IHS Markit-branded materials now redirect to spglobal.com, 2026-12-11)"
+ownership_note: Product of S&P Global Market Intelligence; heritage IHS Markit pricing business (IHS Markit-branded materials now redirect to spglobal.com, 2026-12-11)
 verify_after: null
 founded: unverified
 hq: unverified
@@ -27,9 +27,9 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
-rating: 3
-rating_note: Scaled S&P/IHS Markit service, 2025 WatersTechnology award; no named hedge-fund users found, so capped at 3.
+direct: 'true'
+rating: 4
+rating_note: Scaled S&P/IHS Markit pricing service, 2025 WatersTechnology award; no named hedge-fund users found.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

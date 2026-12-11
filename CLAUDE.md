@@ -165,7 +165,7 @@ capital raised.
 | 1 | Dormant or out of scope | Defunct, pivoted out, absorbed with the product discontinued, or unidentifiable. |
 
 Tie-breaks: documented hedge-fund use beats generic enterprise scale at equal size;
-**`hf_traction: unverified` caps the rating at 3**, and at 2 when scale is also undocumented;
+`hf_traction: unverified` weighs against a high tier but is **not a hard cap** (curator, 2026-12-11, replacing the earlier cap at 3): a source of record (TRACE, EMMA), a near-universal category standard, or a vendor at clear category-defining scale may rate 4–5 on judgment, and `rating_note` must name that evidence;
 company-claimed figures support a tier but never establish one; `acquired`/`subsidiary`/
 `public-good` is not automatically low (rate the product's current standing). Free government/SRO
 sources (FRED, EDGAR, TRACE, CFTC COT, GLEIF) are rated on buy-side salience like anyone else,
@@ -270,7 +270,7 @@ Brief: `docs/bootstrap-prompt.md` (2026-12-11), as amended by the curator decisi
 | 3 | Skills: the six in §Operations, modeled on the sibling wikis' skill structure (frontmatter `name`/`description`, numbered loop, hard rules). | **done** 2026-12-11 |
 | 4 | Scaffold: all 242 row pages + 11 parent + 2 aggregator pages, frontmatter complete with `unverified`, body headings with `Unverified.`; 22 category pages; `wiki/overview.md` stub. Slug table decided once (log it). One commit per category. | **done** 2026-12-11: 255 pages via `scripts/scaffold.py`; lint clean |
 | 5 | Import: the 71 rows that have sibling-wiki pages (all rows with a non-empty seed `Wiki URL`): copy their cited sources, log provenance. | **done** 2026-12-11: 227 files byte-identical; listed under each page's `## Sources` |
-| 6 | **Pilot** (ask first): Fixed Income Pricing (9 rows) + `bloomberg` parent page, ~10 agents, ~$5–10. Curator reviews the output, then the template/prompt is adjusted. | **done** 2026-12-11: brief in `docs/research-brief.md`; awaiting curator review (rating-cap question, SolveBlock) |
+| 6 | **Pilot** (ask first): Fixed Income Pricing (9 rows) + `bloomberg` parent page, ~10 agents, ~$5–10. Curator reviews the output, then the template/prompt is adjusted. | **done** 2026-12-11: brief in `docs/research-brief.md`; curator review done: rating cap dropped (judgment), SolveBlock = SOLVE, brief amended |
 | 7 | Remaining clusters (ask first): ~190 agents total, roughly $130–250 (estimate, not measured), one cluster per batch → sync → lint → commit. Imported pages get a lighter "extend with data-buyer fields + verify" pass. | todo |
 | 8 | Comparisons: `aggregator-vs-direct` (dataset × {Bloomberg, FactSet, LSEG, CapIQ, AlphaSense, Snowflake MP, direct}), `ma-map` (S&P–IHS Markit–Visible Alpha, AlphaSense–Tegus–BamSEC–Stream–Canalyst, BlueMatrix roll-up, Morningstar–CRSP, TMX–Verity/WSH, …), `ai-ready-data` (MCP / LLM-licensed data), `free-and-low-cost-stack`; `wiki/overview.md` thesis. | todo |
 | 9 | Acceptance: every register row has a page; `wiki-sync --check` clean; `wiki-lint` clean or every warning explained; tests pass. | todo |
@@ -296,7 +296,6 @@ Brief: `docs/bootstrap-prompt.md` (2026-12-11), as amended by the curator decisi
 
 ### Open items to verify (from the 2026-12-11 seed build; do not trust, source them)
 
-- "SolveBlock" (curator's term) mapped to SOLVE Quotes; unconfirmed.
 - Blackstone–Enverus: agreed (2025-08, $6B+ per seed), close unconfirmed → `acquired-pending`.
 - Deutsche Börse buying General Atlantic's ISS STOXX stake (2026-02 per seed): close unconfirmed.
 - EPFR owner: Montagu vs ISI Markets.

@@ -2,7 +2,7 @@
 name: MarketAxess CP+
 slug: marketaxess-cp
 kind: vendor
-aka: ["MarketAxess Composite+", "CP+"]
+aka: [MarketAxess Composite+, CP+]
 website: https://www.marketaxess.com/data-solutions
 company: MarketAxess Holdings Inc.
 parent_page: null
@@ -10,7 +10,7 @@ categories: [fixed-income-pricing]
 subcategory: null
 listed: true
 status: subsidiary
-ownership_note: "Product of MarketAxess Holdings (Nasdaq: MKTX), per S&P release of 2024-10-31"
+ownership_note: 'Product of MarketAxess Holdings (Nasdaq: MKTX), per S&P release of 2024-10-31'
 verify_after: null
 founded: unverified
 hq: unverified
@@ -27,9 +27,9 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: [factset, sp-global]
-direct: "true"
-rating: 3
-rating_note: "Nasdaq-listed owner, S&P and FactSet distribution; but no named hedge-fund users found, so capped at 3."
+direct: 'true'
+rating: 4
+rating_note: Real-time pricing engine of Nasdaq-listed MarketAxess, distributed via FactSet and S&P; no named HF users found.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11
@@ -72,7 +72,6 @@ An exchange-style trading venue's own pricing, built on dealer-to-client RFQ and
 - Per the seed sheet (2026-12-11): "feeds S&P evaluated pricing (2025-09)". Sources show the partnership announced 2024-10-31 with integration expected from H1 2025; the 2025-09 go-live date is unconfirmed.
 - LSEG appears to list MarketAxess CP+ (Level 1 quotes) per a search summary; the LSEG page could not be confirmed, so `lseg` is not in `available_via`.
 - Whether TraX is a MarketAxess subsidiary or a separately branded product: unverified; sources only call it MarketAxess data.
-- Hedge-fund adoption unverified; rating capped at 3.
 
 ## Sources
 

@@ -10,16 +10,16 @@ categories: [fixed-income-pricing]
 subcategory: null
 listed: true
 status: public
-ownership_note: "Product of Tradeweb Markets Inc. (Nasdaq: TW); Refinitiv/LSEG held an indirect majority interest per FY2024 10-K (controlled company); current stake not confirmed"
+ownership_note: 'Product of Tradeweb Markets Inc. (Nasdaq: TW); Refinitiv/LSEG held an indirect majority interest per FY2024 10-K (controlled company); current stake not confirmed'
 verify_after: null
-founded: "1996 (Tradeweb; Ai-Price launched for munis 2022-04)"
+founded: 1996 (Tradeweb; Ai-Price launched for munis 2022-04)
 hq: unverified
 funding: public
 hf_traction: unverified
 asset_classes: [corporate-bonds, munis]
 data_types: [evaluated-pricing]
 delivery: [api, excel-add-in, cloud-share, web-app]
-history_depth: "unverified; historical point-in-time data via API described as planned (2022 article)"
+history_depth: unverified; historical point-in-time data via API described as planned (2022 article)
 latency: [intraday]
 point_in_time: unverified
 pricing_model: [enterprise]
@@ -27,9 +27,9 @@ free_tier: unverified
 redistribution: unverified
 ai_use_terms: unverified
 available_via: []
-direct: "true"
+direct: 'true'
 rating: 3
-rating_note: Product of a listed electronic-markets operator; no named hedge-fund users of Ai-Price found, so hf_traction unverified caps at 3.
+rating_note: Product of listed Tradeweb; newer ML pricing service with no named users or coverage counts in cached sources.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11

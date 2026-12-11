@@ -40,9 +40,27 @@ do not `git add` or commit. Do not read or link any sibling directory (`../aisur
 - **The ownership flag** ("Ownership … set at scaffold from the curator's parent map") is
   removed once you cite a source for `company`/`parent_page`; if the source contradicts the
   map, keep both and flag it.
-- **Rating** per CLAUDE.md §Rating (funding is never scored; `hf_traction: unverified` caps
-  at 3; when torn, choose the lower tier). Replace the seed `rating_note` with the evidence
-  that decided the tier (≤140 chars, one line). `rating_date` and `last_verified`: 2026-12-11.
+- **Rating** per CLAUDE.md §Rating, by judgment. Funding is never scored. `hf_traction:
+  unverified` weighs against a high tier but is **not** a hard cap: a source of record, a
+  near-universal category standard, or a vendor at category-defining scale can rate 4–5. Name
+  the deciding evidence in `rating_note` (≤140 chars, one line, no "capped" language). When
+  torn, choose the lower tier. `rating_date` and `last_verified`: 2026-12-11.
+- **`hf_traction`** is dated evidence ("Named customers X, Y per <source>, 2025-06"; "N of top
+  100 hedge funds, company claim, 2024") or `unverified`. Never a label like "documented".
+  Search specifically for buy-side adoption: case studies, customer pages, press releases
+  naming funds, trade-press articles, conference/award write-ups.
+- **No inferred vocab values.** Set `latency`, `delivery`, `point_in_time`, `pricing_model`
+  etc. only from a source statement; marketing adjectives ("real-time insights") do not count.
+- **Blocked sites.** Many vendor sites return 403/404 to fetchers (bloomberg.com,
+  tradeweb.com, spglobal.com did in the pilot). Before relying on a search snippet, look for
+  the same text elsewhere: press-release wires (Business Wire, PR Newswire, GlobeNewswire),
+  SEC filings, PDFs (factsheets, brochures, Form ADV), developer/docs subdomains, archived
+  copies. A claim known only from a search snippet is `unverified`.
+- **Imported pages** (the page already lists sources "imported … from the sibling aisurvey
+  wiki"): read those files first and build on them. Keep them listed under `## Sources`
+  (drop the "not yet read" wording for files you used), re-verify anything volatile
+  (ownership, funding, M&A, pricing) with at least one fresh 2026-12-11 source, and add the
+  data-buyer fields. 1–2 new sources is enough when the imports hold up.
 - **YAML:** inline flow lists; quote strings containing `:` or `#`; quote `"yes"`/`"no"`/
   `"true"`/`"false"` for `point_in_time` and `direct`. Keep every key in the template order;
   `unverified` (or `[unverified]` for list fields) where unknown. `available_via` only uses

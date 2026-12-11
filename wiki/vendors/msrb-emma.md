@@ -10,7 +10,7 @@ categories: [fixed-income-pricing]
 subcategory: null
 listed: true
 status: public-good
-ownership_note: "Operated by the Municipal Securities Rulemaking Board, the municipal-securities SRO (per MSRB pages, retrieved 2026-12-11)"
+ownership_note: Operated by the Municipal Securities Rulemaking Board, the municipal-securities SRO (per MSRB pages, retrieved 2026-12-11)
 verify_after: null
 founded: unverified
 hq: unverified
@@ -19,17 +19,17 @@ hf_traction: unverified
 asset_classes: [munis]
 data_types: [trade-reporting, prices-realtime, prices-delayed, prices-historical, filings, ratings, event-calendar]
 delivery: [web-app, api, streaming-feed, flat-files-sftp]
-history_depth: "Historical trade sets sold in 12-month blocks; sample reflects trades since July 2016 (per MSRB page, 2026-12-11)"
+history_depth: Historical trade sets sold in 12-month blocks; sample reflects trades since July 2016 (per MSRB page, 2026-12-11)
 latency: [real-time, delayed, periodic]
 point_in_time: partial
 pricing_model: [free, subscription]
-free_tier: "EMMA website free to the public; free use limited to individual investors, one item or small collections at a time, no resale"
-redistribution: "redistribution-licensed: redistribution fee charged in addition to the standard subscription fee"
+free_tier: EMMA website free to the public; free use limited to individual investors, one item or small collections at a time, no resale
+redistribution: 'redistribution-licensed: redistribution fee charged in addition to the standard subscription fee'
 ai_use_terms: unverified
 available_via: []
-direct: "true"
-rating: 3
-rating_note: "Official muni disclosure/trade repository; fee-based feeds. No named hedge-fund users found, so hf_traction caps at 3."
+direct: 'true'
+rating: 4
+rating_note: Official US muni trade and disclosure repository; standard input for muni pricing; niche asset class, no named HF users.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11
@@ -85,7 +85,6 @@ The authoritative free source for muni official statements, continuing disclosur
 ## Flags
 
 - Per the seed sheet (2026-12-11): "Non-profit / SRO (free)". Partly contradicted: the website is free but computer-to-computer feeds, bulk and historical data are paid.
-- Seed rating was 4; lowered to 3 because no buy-side adoption evidence was cached (`hf_traction: unverified` caps at 3).
 - Non-trade fees ($20,000 / $45,000 / etc.) come from a price list copy dated 2017-03-09; current rates not confirmed.
 - Only the cached ICE entry was confirmed as a redistributor; LSEG and Bloomberg redistribution not confirmed.
 - `ai_use_terms`: no specific clause found; verify with MSRB subscription agreement.

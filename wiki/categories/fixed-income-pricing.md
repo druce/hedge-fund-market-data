@@ -16,12 +16,12 @@ Evaluated bond prices, dealer quotes, and post-trade reporting (TRACE, EMMA) for
 | Vendor | One-liner | Status | Direct? | Via | Rating |
 |---|---|---|---|---|---|
 | [Bloomberg BVAL](../vendors/bloomberg-bval.md) | Evaluated-pricing service for fixed income and OTC derivatives, run by Bloomberg as a product of Bloomberg | subsidiary | true | [Bloomberg](../vendors/bloomberg.md) | 5 |
-| [ICE Pricing & Reference Data](../vendors/ice-pricing-reference-data.md) | Evaluated-pricing service for fixed income, giving end-of-day and intraday (Continuous Evaluated Pricing,… | subsidiary | true | — | 4 |
+| [FINRA TRACE](../vendors/finra-trace.md) | Post-trade reporting and dissemination system for over-the-counter US bond trades, run by FINRA, the… | public-good | true | [CRSP / WRDS](../vendors/crsp-wrds.md) | 5 |
+| [ICE Pricing & Reference Data](../vendors/ice-pricing-reference-data.md) | Evaluated-pricing service for fixed income, giving end-of-day and intraday (Continuous Evaluated Pricing,… | subsidiary | true | — | 5 |
 | [LSEG Pricing Service](../vendors/lseg-pricing-service.md) | Evaluated-pricing service for fixed income, derivatives and bank loans, sold by LSEG (formerly the Refinitiv… | subsidiary | true | [LSEG](../vendors/lseg.md) | 4 |
-| [FINRA TRACE](../vendors/finra-trace.md) | Post-trade reporting and dissemination system for over-the-counter US bond trades, run by FINRA, the… | public-good | true | [CRSP / WRDS](../vendors/crsp-wrds.md) | 3 |
-| [MarketAxess CP+](../vendors/marketaxess-cp.md) | Algorithmic bond-pricing engine from MarketAxess that produces real-time two-sided prices for corporate,… | subsidiary | true | [FactSet](../vendors/factset.md), [S&P Global](../vendors/sp-global.md) | 3 |
-| [MSRB EMMA](../vendors/msrb-emma.md) | Public repository and data service for US municipal securities, run by the Municipal Securities Rulemaking… | public-good | true | — | 3 |
-| [S&P Global Evaluated Bond Pricing](../vendors/sp-global-evaluated-bond-pricing.md) | Evaluated-pricing service for corporate, sovereign, agency, municipal and securitized bonds, sold by S&P… | subsidiary | true | — | 3 |
+| [MarketAxess CP+](../vendors/marketaxess-cp.md) | Algorithmic bond-pricing engine from MarketAxess that produces real-time two-sided prices for corporate,… | subsidiary | true | [FactSet](../vendors/factset.md), [S&P Global](../vendors/sp-global.md) | 4 |
+| [MSRB EMMA](../vendors/msrb-emma.md) | Public repository and data service for US municipal securities, run by the Municipal Securities Rulemaking… | public-good | true | — | 4 |
+| [S&P Global Evaluated Bond Pricing](../vendors/sp-global-evaluated-bond-pricing.md) | Evaluated-pricing service for corporate, sovereign, agency, municipal and securitized bonds, sold by S&P… | subsidiary | true | — | 4 |
 | [SOLVE](../vendors/solve.md) | Parsed dealer-quote and dealer-run dataset for fixed income, covering corporate bonds, municipals, loans,… | independent | true | — | 3 |
 | [Tradeweb Ai-Price](../vendors/tradeweb-ai-price.md) | Machine-learning evaluated-pricing service for US corporate and municipal bonds, run by Tradeweb Markets | public | true | — | 3 |
 
@@ -48,7 +48,6 @@ As of 2026-12-11, every pricing service in this category can be licensed direct 
 
 ## Flags
 
-- **Rating cap (pilot, 2026-12-11):** the `hf_traction: unverified` cap holds FINRA TRACE and MSRB EMMA, the sources of record for US bond and muni prints, at 3. No cached source names a hedge-fund subscriber. The curator to decide whether to source adoption or amend the rule for public-good sources.
+- **Ratings (2026-12-11):** FINRA TRACE and MSRB EMMA are rated on their role as sources of record. No cached source names a hedge-fund subscriber; the curator ruled that this weighs on the rating but does not cap it.
 - **Coverage counts conflict** on most pages (for example ICE 2.5M / 2.9M / ~3M; S&P 1.2M vs 2.9M; CP+ 290k vs 40k). None are reconciled.
 - **AI-use terms** are unverified for every vendor in the category.
-- The seed "SolveBlock" term is unconfirmed: see [SOLVE](../vendors/solve.md).

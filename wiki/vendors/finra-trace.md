@@ -12,24 +12,24 @@ listed: true
 status: public-good
 ownership_note: null
 verify_after: null
-founded: "unverified"
+founded: unverified
 hq: unverified
 funding: n/a (public-good)
 hf_traction: unverified
 asset_classes: [corporate-bonds, govt-bonds, structured-credit]
 data_types: [trade-reporting, prices-realtime, prices-historical]
 delivery: [streaming-feed, flat-files-sftp, api, web-app]
-history_depth: "Corporate bond trades from TRACE's July 2002 launch (per WRDS); public historic files delayed 6 months (corporate/agency), 18 months (securitized), 36 months (academic) under Rule 7730"
+history_depth: Corporate bond trades from TRACE's July 2002 launch (per WRDS); public historic files delayed 6 months (corporate/agency), 18 months (securitized), 36 months (academic) under Rule 7730
 latency: [real-time, delayed, eod]
 point_in_time: unverified
 pricing_model: [subscription, free]
-free_tier: "Delayed display and aggregate statistics no charge; non-professional real-time no charge (Rule 7730); personal non-commercial display no charge (per pricing page, undated)"
-redistribution: "redistribution-licensed: vendor agreement required; retransmission vendor feed $1,500 per month per data set; enhanced historic redistribution $1 per CUSIP per year capped $1,000 (pricing page) though Rule 7730 text says bulk redistribution of standard historic data is not permitted; academic data not redistributable"
-ai_use_terms: "unverified: no AI/LLM clause found in the fee schedule or rules; agreements not reviewed"
+free_tier: Delayed display and aggregate statistics no charge; non-professional real-time no charge (Rule 7730); personal non-commercial display no charge (per pricing page, undated)
+redistribution: 'redistribution-licensed: vendor agreement required; retransmission vendor feed $1,500 per month per data set; enhanced historic redistribution $1 per CUSIP per year capped $1,000 (pricing page) though Rule 7730 text says bulk redistribution of standard historic data is not permitted; academic data not redistributable'
+ai_use_terms: 'unverified: no AI/LLM clause found in the fee schedule or rules; agreements not reviewed'
 available_via: [crsp-wrds]
-direct: "true"
-rating: 3
-rating_note: "SRO source of record for US bond trades, but no named hedge-fund users in cached sources, so hf_traction unverified caps at 3."
+direct: 'true'
+rating: 5
+rating_note: SRO source of record for US corporate bond prints; near-universal input to evaluated pricing and TCA; no named HF users.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11
@@ -82,7 +82,6 @@ The authoritative public source for US corporate bond trade prints, and cheap re
 - Per the seed sheet (2026-12-11): "Non-profit / SRO (free and fee-based feeds)". Consistent with the pricing page: some products free, others fee-based.
 - **Contradiction:** the pricing page lists a $1 per CUSIP redistribution fee for Enhanced Historic data, while Rule 7730 text states bulk redistribution of standard historic data is not permitted (qualifying tax-exempt organizations may). Possibly different tiers; confirm with FINRA.
 - The pricing page is undated; fees may have changed.
-- Rating held at 3 by the `hf_traction: unverified` rule; on market-structure salience it would otherwise rank at the top of the category. Curator may wish to source named buy-side users.
 - Treasury dissemination rules and any 2026 changes (for example the new Allocations field effective 2026-06-08, per a FINRA technical notice seen in search only) were not cached.
 
 ## Sources

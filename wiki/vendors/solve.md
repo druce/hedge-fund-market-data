@@ -29,7 +29,7 @@ ai_use_terms: unverified
 available_via: []
 direct: 'true'
 rating: 3
-rating_note: Pre-trade dealer-quote specialist since 2011, $80M+ PE backing; no named buy-side customers found, so capped at 3.
+rating_note: Pre-trade dealer-quote specialist since 2011, $80M+ PE backing; no named buy-side customers found.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11
@@ -72,7 +72,7 @@ Specialist in pre-trade dealer quotes, a different dataset from evaluated pricin
 
 ## Flags
 
-- "SolveBlock" (curator's term): web searches found no product, company or feature called SolveBlock/Solve Blocks in fixed income (hits were PTC Mathcad "solve blocks"). The seed sheet's mapping to SOLVE Quotes is plausible, since SOLVE has block-trade-adjacent tools (BWIC Monitor), but is unconfirmed; the name may be a mis-transcription.
+- "SolveBlock" was the curator's name for this vendor; the curator confirmed on 2026-12-11 that it means SOLVE (solvefixedincome.com). No product called SolveBlock was found.
 - HQ differs within SOLVE's own release: dateline Rockville Centre, N.Y.; boilerplate says Connecticut.
 - Charlesbank stake and control not disclosed; status kept `independent`, not `pe-owned`.
 - MBS Source acquisition: company page says SOLVE acquired it; no terms or close date seen; announcement date 2025-10-16 comes from a search result (A-Team Insight, not opened). Treat as per SOLVE's own claim.

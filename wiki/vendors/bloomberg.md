@@ -3,17 +3,17 @@ name: Bloomberg
 slug: bloomberg
 kind: parent
 aka: []
-website: "https://www.bloomberg.com"
+website: https://www.bloomberg.com
 company: null
 parent_page: null
 categories: [terminals-platforms, fixed-income-pricing, index-constituents, risk-factor-models, news-sentiment]
 subcategory: null
 listed: false
 status: independent
-ownership_note: "Private; Michael Bloomberg owns an estimated 88% (Forbes estimate via Semafor, 2026-07-28; not a filing)."
+ownership_note: Private; Michael Bloomberg owns an estimated 88% (Forbes estimate via Semafor, 2026-07-28; not a filing).
 verify_after: null
 founded: 1981
-hq: "New York, NY"
+hq: New York, NY
 funding: bootstrapped
 hf_traction: unverified
 asset_classes: [multi-asset]
@@ -28,8 +28,8 @@ redistribution: unverified
 ai_use_terms: unverified
 available_via: []
 direct: unverified
-rating: 3
-rating_note: "Scale clearly top-tier (~$13-15B revenue, 300k+ Terminal users) but hedge-fund use not documented in cached sources; capped at 3."
+rating: 5
+rating_note: ~$13-15B revenue, 300k+ Terminal users; the category-defining terminal and enterprise-data bundle.
 rating_date: 2026-12-11
 seed_refs: [survey-market-data.csv]
 last_verified: 2026-12-11
@@ -87,7 +87,6 @@ The reference bundle that other vendors are measured against: terminal, real-tim
 
 - Bloomberg's own pages (bloomberg.com/professional, /company) returned HTTP 403 to the fetcher; several product claims rest on search-result summaries of those pages and are labelled unverified.
 - Ownership and revenue are third-party estimates (Forbes, WSJ) and disagree ($13B vs $15B); the 88% stake is an estimate, and Semafor reports some shares moved to Bloomberg Philanthropies (not confirmed from opened text).
-- Rating is capped at 3 by the `hf_traction: unverified` rule, though scale would otherwise support 5; curator may want to source buy-side adoption and re-rate.
 - Seed item "S3 Partners data on Bloomberg Data License (2025-09)": confirmed by S3's 2025-09-16 release; Bloomberg-side confirmation not obtained.
 - DL+ Snowflake Native App, B-PIPE instrument counts and the Data License per-security/bulk split need a readable Bloomberg primary source.
 

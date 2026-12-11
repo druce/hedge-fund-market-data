@@ -18,8 +18,13 @@ claim dated and anchored to a cached source.
   deal you cannot open the primary source for.
 - **Seed claims are leads, not facts.** Cite the seed sheet only as "per the seed sheet".
 - **Contradictions are flagged** under `## Flags`, never silently resolved.
-- **Funding is recorded, never scored.** Rate by CLAUDE.md §Rating; `hf_traction: unverified`
-  caps at 3 (2 if scale is also undocumented); when torn, pick the lower tier.
+- **Funding is recorded, never scored.** Rate by CLAUDE.md §Rating. `hf_traction: unverified`
+  weighs against a high tier but is not a hard cap: sources of record, category standards and
+  category-defining scale may rate 4–5, with the evidence named in `rating_note`. When torn,
+  pick the lower tier.
+- **`hf_traction` is dated evidence or `unverified`**, never a label such as "documented".
+- **No inferred vocab values.** `latency`, `delivery`, `point_in_time` and the rest come from a
+  source statement, not from marketing adjectives; otherwise `unverified`.
 - **Never rename the slug.** A new official name → change `name`, keep the old in `aka`.
 - **Plain voice.** No vendor superlatives; neutral and comparative.
 - A fan-out subagent writes **only** its own `wiki/vendors/<slug>.md` and its `raw/sources/`
