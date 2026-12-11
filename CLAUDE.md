@@ -85,7 +85,7 @@ wiki/overview.md     # landscape thesis: aggregator vs direct, buy-vs-build, AI 
 wiki/categories/     # one page per taxonomy category (23)
 wiki/vendors/        # one page per vendors.csv row + parent + aggregator pages
 wiki/comparisons/    # cross-cutting analyses
-scripts/             # gen_taxonomy_md.py, wikilib.py, wiki-sync.py, wiki-lint.py, build_register.py (one-time)
+scripts/             # gen_taxonomy_md.py, wikilib.py, wiki-sync.py, wiki-lint.py, build_register.py (one-time), quartz_prep.py (site build only)
 tests/               # pytest
 .claude/skills/      # wiki-create, wiki-research, wiki-update, wiki-discover, wiki-lint, wiki-query
 docs/                # bootstrap-prompt.md (original brief), slug-table.csv (slug decisions), research-brief.md (fan-out agent brief), subcategory-proposals.csv
@@ -238,8 +238,11 @@ Tags: `[setup]` `[decision]` `[taxonomy]` `[scaffold]` `[import]` `[research]` `
 
 ## Workflow discipline
 
-- `git init` done 2026-12-11. **Never push or create a remote without asking.** Check
-  `git ls-files` for autosave junk before any first push.
+- `git init` done 2026-12-11. Remote `origin` = github.com/druce/hedge-fund-market-data (public,
+  created 2026-12-11 at the curator's request). **Push only when the curator asks.** Every push to
+  `master` redeploys https://druce.ai/hedge-fund-market-data/ via `.github/workflows/deploy-quartz.yml`
+  (Quartz v4; `quartz.config.ts`, `quartz.layout.ts`, `custom.scss`; `scripts/quartz_prep.py` titles
+  pages in the build copy only). Check `git ls-files` for autosave junk before pushing.
 - Commits: scaffolding is **one commit per category** (`scaffold: <category>`); research is
   **≤ one cluster per commit** (`research: <cluster>`); single-vendor work
   `research: <slug>`; plus `taxonomy: …`, `register: …`, `lint: …`, `schema: …`, `update: …`.

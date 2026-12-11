@@ -5,6 +5,7 @@ Sync and lint run as subprocesses against a throwaway copy of the repo skeleton 
 """
 import csv
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -62,6 +63,8 @@ def repo(tmp_path):
     for f in ["overview.md"] + ["comparisons/" + os.path.basename(c)
                                 for c in os.listdir(os.path.join(REPO, "wiki", "comparisons"))]:
         (tmp_path / "wiki" / f).write_text("stub\n")      # index.md links these
+    for src in re.findall(r"\]\((raw/sources/[^)]+)\)", open(tmp_path / "out-of-scope.md").read()):
+        (tmp_path / src).write_text("stub\n")              # out-of-scope.md cites these
     tax = yaml.safe_load(open(tmp_path / "taxonomy.yaml"))
     for c in tax["categories"]:
         (tmp_path / "wiki" / "categories" / f"{c['slug']}.md").write_text(category_page(c))
