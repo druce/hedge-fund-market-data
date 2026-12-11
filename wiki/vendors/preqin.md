@@ -6,7 +6,7 @@ aka: []
 website: https://www.preqin.com/
 company: BlackRock
 parent_page: null
-categories: [due-diligence-data-room, terminals-platforms]
+categories: [private-markets-data, terminals-platforms]
 subcategory: null
 listed: true
 status: acquired
@@ -75,7 +75,7 @@ A category-standard source for private-markets fund, investor and performance da
 - The imported AI-integration source relies on search snippets and is directional only; the MCP page is the primary source for AI access.
 - hf_traction unverified: no named hedge-fund clients found.
 - Transaction Intelligence repository size differs between sources: $5.4tn (cached 2026-07-20) vs $14.2tn (2026-12-11). Latest figure is the current page.
-- Category: moved from terminals-platforms to due-diligence-data-room by the curator, 2026-12-11 (private-markets data platform; that category's definition covers private-markets platforms); terminals-platforms kept as secondary.
+- Category: moved from terminals-platforms to due-diligence-data-room, then to the new private-markets-data category, by the curator, 2026-12-11; terminals-platforms kept as secondary.
 
 ## Sources
 

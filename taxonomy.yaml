@@ -87,6 +87,12 @@ categories:
     cluster: fundamentals-filings
     rows_at_seed: 13
     definition: Filings search and APIs, XBRL, 13F/insider ownership, and filing-derived analytics.
+  - slug: private-markets-data
+    name: Private Markets Data
+    csv_label: "Private Markets Data"
+    cluster: fundamentals-filings
+    rows_at_seed: 0   # created by the curator 2026-12-11 from rows moved out of due-diligence-data-room
+    definition: Private-company, deal, fund and investor data — PE, VC and private-credit fundraising, fund performance and benchmarks, LP/GP intelligence, and private-company financials.
 
   # ---- reference-index-risk ---------------------------------------------------------------
   - slug: reference-data
@@ -200,7 +206,7 @@ categories:
     csv_label: "Due Diligence & Data-Room Agents"
     cluster: ai-research-tools
     rows_at_seed: 8
-    definition: AI over deal data rooms and diligence documents, plus the data-room and private-markets platforms they sit on.
+    definition: AI over deal data rooms and diligence documents, plus the data-room and private-markets workflow platforms they sit on (private-markets data itself is in private-markets-data).
 
 # Pages that are not vendors.csv rows: conglomerate parents and aggregator/marketplace pages.
 # A row page may double as a parent (`kind: parent`, `listed: true`) when the row IS the company.

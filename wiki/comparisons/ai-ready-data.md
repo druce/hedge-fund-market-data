@@ -50,8 +50,8 @@ Access conditions are as stated on the pages; "entitlement-based" means the vend
 | [Inex One](../vendors/inex-one.md) | [Expert networks](../categories/expert-networks.md) | MCP access and AI summaries; chat over the client's own library | Included in pay-as-you-go plan |
 | [Qualitate](../vendors/qualitate.md) | [Expert networks](../categories/expert-networks.md) | MCP integration claimed on homepage | No public docs verified |
 | [Datasite](../vendors/datasite.md) | [Due diligence & data room](../categories/due-diligence-data-room.md) | MCP server for Claude, ChatGPT, Copilot, BlueFlame AI over live data-room content (2026-04-28) | Claude connector requires the BlueFlame AI module; permissions preserved |
-| [PitchBook](../vendors/pitchbook.md) | [Due diligence & data room](../categories/due-diligence-data-room.md) | Data MCP and LLM connectors (search summary only) | Premium connector needs a PitchBook licence plus an enterprise licence with the AI partner and SSO; a lighter connector exposes limited data without a licence |
-| [Preqin](../vendors/preqin.md) | [Due diligence & data room](../categories/due-diligence-data-room.md) | MCP for private-markets data; listed in ChatGPT Marketplace | Within existing entitlements; pricing by demo request |
+| [PitchBook](../vendors/pitchbook.md) | [Private markets data](../categories/private-markets-data.md) | Data MCP and LLM connectors (search summary only) | Premium connector needs a PitchBook licence plus an enterprise licence with the AI partner and SSO; a lighter connector exposes limited data without a licence |
+| [Preqin](../vendors/preqin.md) | [Private markets data](../categories/private-markets-data.md) | MCP for private-markets data; listed in ChatGPT Marketplace | Within existing entitlements; pricing by demo request |
 
 ### AI research tools built on MCP
 
@@ -158,6 +158,7 @@ Primary category is the first entry in each page's `categories`. "Unverified" co
 | [CDS, loans & ratings](../categories/cds-loans-ratings.md) | 12 | 11 | 0 | 0 | 1 | 0 | 5 |
 | [Fundamentals & estimates](../categories/fundamentals-estimates.md) | 13 | 12 | 0 | 1 | 0 | 0 | 7 |
 | [SEC filings & ownership](../categories/sec-filings-ownership.md) | 14 | 11 | 0 | 2 | 0 | 1 | 2 |
+| [Private markets data](../categories/private-markets-data.md) | 3 | 3 | 0 | 0 | 0 | 0 | 2 |
 | [Reference data](../categories/reference-data.md) | 5 | 4 | 1 | 0 | 0 | 0 | 1 |
 | [Index constituents](../categories/index-constituents.md) | 9 | 9 | 0 | 0 | 0 | 0 | 0 |
 | [Risk & factor models](../categories/risk-factor-models.md) | 6 | 6 | 0 | 0 | 0 | 0 | 1 |
@@ -172,10 +173,10 @@ Primary category is the first entry in each page's `categories`. "Unverified" co
 | [Alternative data](../categories/alternative-data.md) | 8 | 8 | 0 | 0 | 0 | 0 | 2 |
 | [Research Q&A](../categories/research-qa.md) | 29 | 22 | 7 | 0 | 0 | 0 | 11 |
 | [Agent platforms](../categories/agent-platforms.md) | 13 | 9 | 2 | 2 | 0 | 0 | 2 |
-| [Due diligence & data room](../categories/due-diligence-data-room.md) | 11 | 11 | 0 | 0 | 0 | 0 | 3 |
+| [Due diligence & data room](../categories/due-diligence-data-room.md) | 8 | 8 | 0 | 0 | 0 | 0 | 1 |
 | **Total** | **266** | **234** | **18** | **10** | **2** | **2** | **78** |
 
-Reading the table: 234 of 266 pages (88%) leave AI-use terms unverified. Fixed income pricing, index constituents, weather, sell-side research, due diligence and risk models have no recorded position at all; the first three have no MCP route listed either. Research Q&A and agent platforms hold most of the "permitted" entries, because those are vendor statements about their own models rather than data-licence clauses.
+Reading the table: 234 of 266 pages (88%) leave AI-use terms unverified. Fixed income pricing, index constituents, weather, sell-side research, due diligence, private markets and risk models have no recorded position at all; the first three have no MCP route listed either. Research Q&A and agent platforms hold most of the "permitted" entries, because those are vendor statements about their own models rather than data-licence clauses.
 
 ## 4. What the pattern means
 

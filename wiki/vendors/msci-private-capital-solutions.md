@@ -6,7 +6,7 @@ aka: [Burgiss]
 website: https://www.msci.com/our-solutions/private-capital
 company: MSCI
 parent_page: msci
-categories: [due-diligence-data-room]
+categories: [private-markets-data]
 subcategory: null
 listed: true
 status: acquired
@@ -61,7 +61,7 @@ A primary benchmark and data source for private-fund performance, inside a liste
 
 ## Flags
 
-- Category fit: placed in due-diligence-data-room by the curator; the product is mostly private-fund data and benchmarking, closer to a data category. Curator to decide.
+- Category: moved from due-diligence-data-room to the new private-markets-data category by the curator, 2026-12-11.
 - Acquisition price (USD 697M) and Hoboken HQ / Caissa platform appear only in a search summary; not stated here as fact.
 - Page figures for fund counts and assets are internally inconsistent; both noted above.
 - Research was via summaries of MSCI pages; businesswire.com and ir.msci.com blocked fetches.

@@ -87,6 +87,9 @@ fundamentals-filings,"SEC Filings, Ownership & Regulatory Data",,2iQ Research,In
 fundamentals-filings,"SEC Filings, Ownership & Regulatory Data",,Captide (ModelML),Acquired by Model ML (2026-02),2,https://www.captide.ai/,wiki/vendors/captide.md
 fundamentals-filings,"SEC Filings, Ownership & Regulatory Data",,Last10K,Independent (ownership unverified),2,https://last10k.com,wiki/vendors/last10k.md
 fundamentals-filings,"SEC Filings, Ownership & Regulatory Data",,XBRL US API,Non-profit (XBRL US consortium),2,https://xbrl.us/xbrl-reference/xbrl-api/,wiki/vendors/xbrl-us-api.md
+fundamentals-filings,Private Markets Data,,Preqin,"Acquired by BlackRock, ~$3.2B / £2.55B, announced 2024-07-01, closed 2025-03",4,https://www.preqin.com/,wiki/vendors/preqin.md
+fundamentals-filings,Private Markets Data,,MSCI Private Capital Solutions,Added by curator 2026-12-11 (gap found in Phase 7),3,https://www.msci.com/our-solutions/private-capital,wiki/vendors/msci-private-capital-solutions.md
+fundamentals-filings,Private Markets Data,,PitchBook,Added by curator 2026-12-11 (gap found in Phase 7),3,https://pitchbook.com,wiki/vendors/pitchbook.md
 reference-index-risk,"Reference Data, Corporate Actions & Entities",,GLEIF (LEI),Non-profit (free),4,https://www.gleif.org/,wiki/vendors/gleif.md
 reference-index-risk,"Reference Data, Corporate Actions & Entities",,Moody's Orbis (Bureau van Dijk),Product of Moody's (NYSE: MCO); BvD acq. 2017,4,https://www.moodys.com/web/en/us/capabilities/company-reference-data/orbis.html,wiki/vendors/moodys-orbis.md
 reference-index-risk,"Reference Data, Corporate Actions & Entities",,OpenFIGI,Product of Bloomberg L.P. (private); free,4,https://www.openfigi.com/,wiki/vendors/openfigi.md
@@ -241,12 +244,9 @@ ai-research-tools,Investment-Management Agent Platforms,,Clifton AI,Independent,
 ai-research-tools,Investment-Management Agent Platforms,,Deep Insight Labs,Independent,2,https://deepinsightlabs.ai/,wiki/vendors/deep-insight-labs.md
 ai-research-tools,Investment-Management Agent Platforms,,DeepVest,Independent,2,https://www.deepvest.ai/,wiki/vendors/deepvest.md
 ai-research-tools,Investment-Management Agent Platforms,,Wokelo,Independent,2,https://www.wokelo.ai/,wiki/vendors/wokelo.md
-ai-research-tools,Due Diligence & Data-Room Agents,,Preqin,"Acquired by BlackRock, ~$3.2B / £2.55B, announced 2024-07-01, closed 2025-03",4,https://www.preqin.com/,wiki/vendors/preqin.md
 ai-research-tools,Due Diligence & Data-Room Agents,,Anduin,Survey write-in (no wiki page). Independent,3,https://www.anduintransact.com,wiki/vendors/anduin.md
 ai-research-tools,Due Diligence & Data-Room Agents,,Ansarada,"Acquired by Datasite (CapVest-backed); scheme announced 2024-02-13, completed 2024-08-28, ~A$236-240M. Ansarada brand retained; ESG/GRC/Board businesses carved out to co-founder Sam Riley.",3,https://www.ansarada.com/,wiki/vendors/ansarada.md
 ai-research-tools,Due Diligence & Data-Room Agents,,Datasite,"Portfolio company of CapVest Partners (agreement 2020-10, deal closed 2021)",3,https://www.datasite.com/,wiki/vendors/datasite.md
-ai-research-tools,Due Diligence & Data-Room Agents,,MSCI Private Capital Solutions,Added by curator 2026-12-11 (gap found in Phase 7),3,https://www.msci.com/our-solutions/private-capital,wiki/vendors/msci-private-capital-solutions.md
-ai-research-tools,Due Diligence & Data-Room Agents,,PitchBook,Added by curator 2026-12-11 (gap found in Phase 7),3,https://pitchbook.com,wiki/vendors/pitchbook.md
 ai-research-tools,Due Diligence & Data-Room Agents,,Toltiq,Independent,3,https://toltiq.com/,wiki/vendors/toltiq.md
 ai-research-tools,Due Diligence & Data-Room Agents,,Carta,Survey write-in (no wiki page). Independent (private),2,https://carta.com,wiki/vendors/carta.md
 ai-research-tools,Due Diligence & Data-Room Agents,,Finpilot,Independent,2,https://www.finpilot.ai/,wiki/vendors/finpilot.md

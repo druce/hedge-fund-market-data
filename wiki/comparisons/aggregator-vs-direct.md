@@ -7,7 +7,7 @@ last_verified: 2026-12-11
 
 **As of 2026-12-11, almost every dataset in the wiki can be licensed direct from its owner. Bundles (Bloomberg, FactSet, LSEG, S&P Capital IQ) mainly add one contract, one entitlement layer and workflow integration, and the two cloud marketplaces move delivery into a warehouse the fund already runs. The wiki found few datasets that can only be had through a bundle, and the one clear case is each house's own terminal.**
 
-This page maps each of the 22 categories against the eight routes a buyer can take. It uses only what the vendor pages state. A dash means no route is sourced on the pages. That is not proof that none exists. Every claim links to the page that sources it.
+This page maps each of the 23 categories against the eight routes a buyer can take. It uses only what the vendor pages state. A dash means no route is sourced on the pages. That is not proof that none exists. Every claim links to the page that sources it.
 
 ## How to read the tables
 
@@ -41,6 +41,7 @@ Parent bundles: [Bloomberg](../vendors/bloomberg.md), [FactSet](../vendors/facts
 |---|---|---|---|---|---|---|---|---|
 | [Fundamentals & estimates](../categories/fundamentals-estimates.md) | — (page does not cover Bloomberg's own fundamentals) | [Wall Street Horizon](../vendors/wall-street-horizon.md) on Open:FactSet Marketplace (2019-11-19), not re-checked | — | [Visible Alpha](../vendors/visible-alpha.md): direct and a Capital IQ Pro add-on (launched 2025-03-25) | [Canalyst](../vendors/canalyst.md) models now part of AlphaSense; standalone licence unconfirmed | [Daloopa](../vendors/daloopa.md) (since 2026-11-18, can use committed Snowflake spend); [CRSP / WRDS](../vendors/crsp-wrds.md); [Visible Alpha](../vendors/visible-alpha.md) unconfirmed | — | [Estimize](../vendors/estimize.md), [Sharadar](../vendors/sharadar.md), [Zacks Data](../vendors/zacks-data.md), [roic.ai](../vendors/roic-ai.md): empty `available_via`. [Fiscal.ai](../vendors/fiscal-ai.md): direct unverified |
 | [SEC filings & ownership](../categories/sec-filings-ownership.md) | — | — | — | — | [BamSEC](../vendors/bamsec.md) is a sub-product of AlphaSense, no documented API | — | — | [SEC EDGAR APIs](../vendors/sec-edgar-apis.md) free, no key. [Audit Analytics](../vendors/audit-analytics.md) and [2iQ Research](../vendors/2iq-research.md) also on WRDS. [Intelligize](../vendors/intelligize.md), [Fintel](../vendors/fintel.md), [WhaleWisdom](../vendors/whalewisdom.md): direct |
+| [Private markets data](../categories/private-markets-data.md) | — | — | — | — | — | — | — | [Preqin](../vendors/preqin.md): direct, also inside BlackRock Aladdin/eFront. [MSCI Private Capital Solutions](../vendors/msci-private-capital-solutions.md): direct (Private i, Data API). [PitchBook](../vendors/pitchbook.md): sold by Morningstar per licensed user, `direct` unverified |
 
 ### Reference, index and risk
 

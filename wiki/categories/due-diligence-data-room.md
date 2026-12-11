@@ -3,24 +3,21 @@ name: Due Diligence & Data-Room Agents
 slug: due-diligence-data-room
 cluster: ai-research-tools
 csv_label: Due Diligence & Data-Room Agents
-vendor_count: 11
+vendor_count: 8
 last_verified: 2026-12-11
 ---
 
 ## Definition
 
-AI over deal data rooms and diligence documents, plus the data-room and private-markets platforms they sit on.
+AI over deal data rooms and diligence documents, plus the data-room and private-markets workflow platforms they sit on (private-markets data itself is in private-markets-data).
 
 ## Landscape
 
 | Vendor | One-liner | Status | Direct? | Via | Rating |
 |---|---|---|---|---|---|
-| [Preqin](../vendors/preqin.md) | Private-markets data and research platform covering private equity, venture capital, private credit, real… | acquired | true | — | 4 |
 | [Anduin](../vendors/anduin.md) | Investor-onboarding and fund-subscription platform for private-markets fund managers, with a marketing data… | independent | true | — | 3 |
 | [Ansarada](../vendors/ansarada.md) | Virtual data room and deal-management platform for M&A, capital raising and procurement, sold as software… | acquired | unverified | — | 3 |
 | [Datasite](../vendors/datasite.md) | Virtual data room and deal-workflow platform for M&A, owned by CapVest Partners, that since 2025 also owns… | pe-owned | true | — | 3 |
-| [MSCI Private Capital Solutions](../vendors/msci-private-capital-solutions.md) | Private-markets data, benchmarking and portfolio-analytics line of MSCI, formerly Burgiss, covering… | acquired | true | — | 3 |
-| [PitchBook](../vendors/pitchbook.md) | Private-capital-markets data and research platform covering venture capital, private equity and M&A, with… | subsidiary | unverified | — | 3 |
 | [Toltiq](../vendors/toltiq.md) | AI platform for private-markets due diligence that reads virtual-data-room (VDR) documents and produces… | independent | unverified | — | 3 |
 | [Carta](../vendors/carta.md) | Private-markets software and fund-administration platform (cap tables, fund admin, valuations) that sits… | independent | true | — | 2 |
 | [Finpilot](../vendors/finpilot.md) | AI platform for institutional investment offices that links an allocator's documents and systems, answers… | independent | true | — | 2 |
@@ -48,16 +45,17 @@ As of 2026-12-11, no vendor page in this category lists an aggregator or marketp
 
 - [Research / Q&A / Chat-Over-Docs](research-qa.md)
 - [Investment-Management Agent Platforms](agent-platforms.md)
+- [Private Markets Data](private-markets-data.md)
 
 ## Flags
 
 - **Pending deal:** [Rivanna](../vendors/rivanna.md) is `acquired-pending` (`verify_after` 2027-03-11). The Rogo acquisition rests on Rivanna's own homepage and LinkedIn tagline. No Rogo release or trade press was found, and the announcement post returned 404. Do not state it as settled; the [Rogo](../vendors/rogo.md) page should carry the matching note.
 - **Datasite deal status:** [Datasite](../vendors/datasite.md) SourceScrub close is unconfirmed (release says "announced its acquisition" under a "to Acquire" headline, 2025-08-08). The Grata price ("over $200 million") is unverified. The CapVest close date conflicts: the seed sheet says 2021, secondary evidence says 2020-12-23. A discovery lead that Datasite bought Hudson Labs appears incorrect. The MCP details come from search summaries and need a primary source.
 - **Ansarada:** the seed sheet's completion date (2024-08-28) differs from the ASX implementation date (2024-09-06). The "brand retained" claim is unsourced, and Aware Super funding was never reconfirmed.
-- **Ratings evidence:** no vendor has `hf_traction` evidence. Anduin lists hedge funds as an asset type served, a company claim only. The 3 ratings for [Anduin](../vendors/anduin.md), [Ansarada](../vendors/ansarada.md), [Datasite](../vendors/datasite.md) and [ToltIQ](../vendors/toltiq.md) rest on scale and PE or M&A customers. Under the rating rules, `hf_traction: unverified` caps ratings at 3, and the 2s ([Carta](../vendors/carta.md), [Finpilot](../vendors/finpilot.md), [Keye](../vendors/keye.md), [Rivanna](../vendors/rivanna.md)) follow from undocumented scale or traction.
+- **Ratings evidence:** no vendor has `hf_traction` evidence. Anduin lists hedge funds as an asset type served, a company claim only. The 3 ratings for [Anduin](../vendors/anduin.md), [Ansarada](../vendors/ansarada.md), [Datasite](../vendors/datasite.md) and [ToltIQ](../vendors/toltiq.md) rest on scale and PE or M&A customers. `hf_traction: unverified` weighs against a higher tier, and the 2s ([Carta](../vendors/carta.md), [Finpilot](../vendors/finpilot.md), [Keye](../vendors/keye.md), [Rivanna](../vendors/rivanna.md)) follow from undocumented scale or traction.
 - **AI-use terms** are unverified on all eight pages. Training and retention statements are company claims (see how_to_evaluate).
 - **Company-claim figures:** [Datasite](../vendors/datasite.md) deal and user counts differ between snapshots (55k+ deals a year, 2m+ users, against 626,000 dealmakers and 16,000+ transactions) and are not reconciled. [Keye](../vendors/keye.md) and [Rivanna](../vendors/rivanna.md) usage figures are company claims, and [Rivanna](../vendors/rivanna.md) revenue is a third-party estimate. [Anduin](../vendors/anduin.md) founding year conflicts (2014 vs 2018) and its funding is only in secondary summaries. [Carta](../vendors/carta.md) and [Finpilot](../vendors/finpilot.md) funding totals are also secondary, and Wikipedia's Carta-Avantia acquisition was not confirmed.
 - **Source gaps:** the carta.com, Anduin and Business Wire (ToltIQ Series A) pages returned 403, so some claims rest on search summaries.
 - **Possible mis-categorisation:** [Carta](../vendors/carta.md) (fund admin, cap tables) and [Anduin](../vendors/anduin.md) (investor onboarding) are private-markets workflow software, not diligence tools. Both pages say they sit at or outside the edge of scope and were kept under the no-filtering decision. [Finpilot](../vendors/finpilot.md) is an allocator-facing AI layer and could fit [Investment-Management Agent Platforms](agent-platforms.md) or [Research / Q&A / Chat-Over-Docs](research-qa.md) better. No better category is stated on the other pages.
 - **Size:** 8 vendors, under the 20-per-category guideline, and no subcategories are defined.
-- **Moved (curator, 2026-12-11):** [Preqin](../vendors/preqin.md) moved here from [Market Data Terminals & Enterprise Data Platforms](terminals-platforms.md); the prose sections above predate the move and do not yet discuss it.
+- **Moved out (curator, 2026-12-11):** [Preqin](../vendors/preqin.md), [PitchBook](../vendors/pitchbook.md) and [MSCI Private Capital Solutions](../vendors/msci-private-capital-solutions.md) moved to the new [Private Markets Data](private-markets-data.md) category; Preqin had moved here from terminals-platforms earlier the same day.

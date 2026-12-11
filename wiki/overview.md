@@ -9,20 +9,20 @@ last_verified: 2026-12-11
 
 This page is the landscape thesis for a hedge-fund CTO, CIO or head of data choosing vendors. It summarises the register of 266 pages (197 vendor, 50 product, 17 parent, 2 aggregator pages) and points to the comparison pages for detail. It uses only what the vendor pages state, with dates. Counts come from page frontmatter on 2026-12-11. For the machine-readable structure see [the taxonomy](../taxonomy.md); for the page catalog see [the index](../index.md).
 
-## 1. How the 22 categories fit together
+## 1. How the 23 categories fit together
 
-The wiki groups 22 categories into 8 clusters by data domain. The clusters run roughly from market inputs, through company and reference data, to content, and then to the AI tools that read the content. Page counts are by primary category.
+The wiki groups 23 categories into 8 clusters by data domain. The clusters run roughly from market inputs, through company and reference data, to content, and then to the AI tools that read the content. Page counts are by primary category.
 
 | Cluster | Categories | Pages | What the cluster covers |
 |---|---|---|---|
 | Prices & trading | [Terminals & platforms](categories/terminals-platforms.md), [Developer APIs](categories/developer-apis.md), [Real-time, tick & derivatives](categories/realtime-tick-derivatives.md) | 50 | Terminals and enterprise platforms (the aggregators), self-serve price APIs, and low-latency, tick and options data |
 | Credit & fixed income | [Fixed income pricing](categories/fixed-income-pricing.md), [CDS, loans & ratings](categories/cds-loans-ratings.md) | 21 | Evaluated bond prices, post-trade reporting, ratings and credit data |
-| Fundamentals & filings | [Fundamentals & estimates](categories/fundamentals-estimates.md), [SEC filings & ownership](categories/sec-filings-ownership.md) | 27 | Company financials, estimates, filings and holdings |
+| Fundamentals & filings | [Fundamentals & estimates](categories/fundamentals-estimates.md), [SEC filings & ownership](categories/sec-filings-ownership.md), [Private markets data](categories/private-markets-data.md) | 30 | Company financials, estimates, filings and holdings; private-company, fund and investor data |
 | Reference, index & risk | [Reference data](categories/reference-data.md), [Index constituents](categories/index-constituents.md), [Risk & factor models](categories/risk-factor-models.md), [Securities lending & flows](categories/securities-lending-flows.md) | 28 | Identifiers and entities, benchmark licensing, risk models, short interest and fund flows |
 | Macro, commodities & weather | [Macro & economic](categories/macro-economic.md), [Commodities & physical flows](categories/commodities-physical-flows.md), [Weather](categories/weather.md) | 25 | Economic series, commodity price reporting and physical flows, weather |
 | Research content | [Transcripts & research search](categories/transcripts-research-search.md), [Sell-side research](categories/sell-side-research.md), [Expert networks](categories/expert-networks.md) | 35 | Transcripts, research distribution and management, expert calls |
 | News & alternative data | [News & sentiment](categories/news-sentiment.md), [Alternative data](categories/alternative-data.md) | 27 | Newswires, NLP and sentiment, non-traditional datasets |
-| AI research tools | [Research Q&A](categories/research-qa.md), [Agent platforms](categories/agent-platforms.md), [Due diligence & data room](categories/due-diligence-data-room.md) | 53 | Copilots and chat-over-documents, investment agent platforms, due-diligence agents |
+| AI research tools | [Research Q&A](categories/research-qa.md), [Agent platforms](categories/agent-platforms.md), [Due diligence & data room](categories/due-diligence-data-room.md) | 50 | Copilots and chat-over-documents, investment agent platforms, due-diligence agents |
 
 Three things follow from the structure.
 
@@ -81,7 +81,7 @@ Constraints on "build" shown on the pages:
 - **Access is usually entitlement-gated.** [AlphaSense](vendors/alphasense.md), [GLG](vendors/glg.md), [Fitch Solutions Ratings Data](vendors/fitch-solutions-ratings-data.md), [Preqin](vendors/preqin.md) and [LSEG](vendors/lseg.md) tie access to existing entitlements. That keeps permissioning but does not itself grant training or retrieval-augmented generation (RAG) rights.
 - **Where training is written down, it is priced or barred separately.** [Energy Aspects](vendors/energy-aspects.md) (separate Training Licence), [Macrobond](vendors/macrobond.md) (separate generative-AI entitlement), [Massive](vendors/massive.md) (barred unless an Order Form permits) and [Ortex](vendors/ortex.md) (consumer terms bar it).
 - **No stated terms at the largest houses.** For [Bloomberg Terminal](vendors/bloomberg-terminal.md), [FactSet](vendors/factset.md), [LSEG](vendors/lseg.md) and [ICE](vendors/ice.md), no cached source states LLM-use, training or redistribution terms.
-- **Some whole categories have no recorded position.** [Fixed income pricing](categories/fixed-income-pricing.md), [Index constituents](categories/index-constituents.md), [Weather](categories/weather.md), [Sell-side research](categories/sell-side-research.md), [Due diligence & data room](categories/due-diligence-data-room.md) and [Risk & factor models](categories/risk-factor-models.md) record no AI-use position at all.
+- **Some whole categories have no recorded position.** [Fixed income pricing](categories/fixed-income-pricing.md), [Index constituents](categories/index-constituents.md), [Weather](categories/weather.md), [Sell-side research](categories/sell-side-research.md), [Due diligence & data room](categories/due-diligence-data-room.md), [Private markets data](categories/private-markets-data.md) and [Risk & factor models](categories/risk-factor-models.md) record no AI-use position at all.
 - **Most AI research tools are software, not data.** They depend on content licences you must already hold. [Matterfact](vendors/matterfact.md) uses licensed FactSet and S&P Capital IQ content, and its page says the terms for that data are not stated.
 
 Treat "AI-ready" as a contract question to settle in writing: inference, retrieval and training are separate rights, and a vendor's "no training on your data" statement says nothing about what you may do with the vendor's content. See [AI-ready data](comparisons/ai-ready-data.md) for the vendor-by-vendor tables and buyer asks.

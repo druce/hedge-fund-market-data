@@ -6,7 +6,7 @@ aka: []
 website: https://pitchbook.com
 company: Morningstar
 parent_page: morningstar
-categories: [due-diligence-data-room]
+categories: [private-markets-data]
 subcategory: null
 listed: true
 status: subsidiary
@@ -37,7 +37,7 @@ last_verified: 2026-12-11
 
 ## What it is
 
-Private-capital-markets data and research platform covering venture capital, private equity and M&A, with public-company data from Morningstar added. It is sold mainly to private-markets investors, advisers and corporates; hedge-fund use is not evidenced in the sources cached. It sits in this category as a company and deal due-diligence source rather than a data-room tool.
+Private-capital-markets data and research platform covering venture capital, private equity and M&A, with public-company data from Morningstar added. It is sold mainly to private-markets investors, advisers and corporates; hedge-fund use is not evidenced in the sources cached. It supplies private-company and deal data, not data-room software.
 
 ## Data & coverage
 
@@ -57,12 +57,12 @@ Morningstar's PitchBook segment reported FY2025 revenue of $671.8M (+8.6%) and a
 
 ## Position
 
-Large, established source for private-company and deal data, owned by [Morningstar](morningstar.md). Closest wiki peers in the category are data-room and diligence agents, which do different jobs; PitchBook supplies the underlying company and deal data rather than document review. Buyers with a hedge-fund mandate should check how much private-markets coverage they need before paying per seat.
+Large, established source for private-company and deal data, owned by [Morningstar](morningstar.md). Closest wiki peers are [Preqin](preqin.md) and [MSCI Private Capital Solutions](msci-private-capital-solutions.md), which lean towards fund, investor and performance data; PitchBook leans towards private-company and deal data. Buyers with a hedge-fund mandate should check how much private-markets coverage they need before paying per seat.
 
 ## Flags
 
 - Ownership now cited to a source (2016-12-01 completion release); the scaffold flag is resolved.
-- Added by the curator 2026-12-11 after Phase 7 found no row for it. Primary category `due-diligence-data-room` is a loose fit (data source, not data-room software); curator may prefer another category.
+- Added by the curator 2026-12-11 after Phase 7 found no row for it. Moved from due-diligence-data-room to the new private-markets-data category by the curator, 2026-12-11.
 - Delivery and MCP details come from search summaries because pitchbook.com returns 403; confirm on the vendor site.
 - Pre-/post-acquisition price differs by source: about $180M paid for the ~80% not already owned vs $225M company value (fact sheet, seen via search summary).
 - No open item in CLAUDE.md names PitchBook.

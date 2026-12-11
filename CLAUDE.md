@@ -82,7 +82,7 @@ vendors.csv          # the register (canonical; curator + agent edit; see §Regi
 raw/seeds/           # IMMUTABLE inputs: survey-market-data.csv (2026-12-11 seed sheet), marketdata-README.md
 raw/sources/         # IMMUTABLE dated cached sources: YYYY-MM-DD-<slug>-<topic>.md
 wiki/overview.md     # landscape thesis: aggregator vs direct, buy-vs-build, AI readiness
-wiki/categories/     # one page per taxonomy category (22)
+wiki/categories/     # one page per taxonomy category (23)
 wiki/vendors/        # one page per vendors.csv row + parent + aggregator pages
 wiki/comparisons/    # cross-cutting analyses
 scripts/             # gen_taxonomy_md.py, wikilib.py, wiki-sync.py, wiki-lint.py, build_register.py (one-time)
@@ -99,7 +99,7 @@ docs/                # bootstrap-prompt.md (original brief), slug-table.csv (slu
 
 ## Taxonomy
 
-`taxonomy.yaml` is canonical. **8 clusters, 22 categories** (cluster split "A", by data domain,
+`taxonomy.yaml` is canonical. **8 clusters, 23 categories** (cluster split "A", by data domain,
 chosen 2026-12-11). One category = one `Category` value in `vendors.csv`, matched by the exact
 `csv_label`.
 
@@ -107,7 +107,7 @@ chosen 2026-12-11). One category = one `Category` value in `vendors.csv`, matche
 |---|---|
 | `prices-trading` | `terminals-platforms` · `developer-apis` · `realtime-tick-derivatives` |
 | `credit-fixed-income` | `fixed-income-pricing` · `cds-loans-ratings` |
-| `fundamentals-filings` | `fundamentals-estimates` · `sec-filings-ownership` |
+| `fundamentals-filings` | `fundamentals-estimates` · `sec-filings-ownership` · `private-markets-data` (added 2026-12-11) |
 | `reference-index-risk` | `reference-data` · `index-constituents` · `risk-factor-models` · `securities-lending-flows` |
 | `macro-commodities-weather` | `macro-economic` · `commodities-physical-flows` · `weather` |
 | `research-content` | `transcripts-research-search` · `sell-side-research` · `expert-networks` |
