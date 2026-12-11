@@ -33,3 +33,4 @@ Append-only chronicle, one line per operation (format: CLAUDE.md §Log).
 - 2026-12-11 14:45 [scaffold] index-constituents: category page + 6 row pages
 - 2026-12-11 14:45 [scaffold] risk-factor-models: category page + 6 row pages
 - 2026-12-11 14:45 [scaffold] securities-lending-flows: category page + 8 row pages
+- 2026-12-11 14:45 [scaffold] macro-economic: category page + 8 row pages
