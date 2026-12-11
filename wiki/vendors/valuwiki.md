@@ -31,7 +31,7 @@ direct: unverified
 rating: 1
 rating_note: Seed-sheet rating; not yet researched.
 rating_date: 2026-12-11
-seed_refs: [survey-market-data.csv]
+seed_refs: [survey-market-data.csv, aisurvey-import]
 last_verified: 2026-12-11
 ---
 
@@ -65,4 +65,6 @@ Unverified.
 
 ## Sources
 
-None cached yet.
+- [valuwiki-homepage](../../raw/sources/2026-07-20-valuwiki-homepage.md) (retrieved 2026-07-20; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)
+- [valuwiki-pricing](../../raw/sources/2026-07-20-valuwiki-pricing.md) (retrieved 2026-07-20; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)
+- [valuwiki-traction](../../raw/sources/2026-07-28-valuwiki-traction.md) (retrieved 2026-07-28; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)

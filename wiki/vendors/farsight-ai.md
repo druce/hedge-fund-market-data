@@ -31,7 +31,7 @@ direct: unverified
 rating: 3
 rating_note: Seed-sheet rating; not yet researched.
 rating_date: 2026-12-11
-seed_refs: [survey-market-data.csv]
+seed_refs: [survey-market-data.csv, aisurvey-import]
 last_verified: 2026-12-11
 ---
 
@@ -65,4 +65,6 @@ Unverified.
 
 ## Sources
 
-None cached yet.
+- [farsight-ai-funding](../../raw/sources/2026-07-20-farsight-ai-funding.md) (retrieved 2026-07-20; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)
+- [farsight-ai-homepage](../../raw/sources/2026-07-20-farsight-ai-homepage.md) (retrieved 2026-07-20; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)
+- [farsight-ai-sp-global-partnership](../../raw/sources/2026-07-28-farsight-ai-sp-global-partnership.md) (retrieved 2026-07-28; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)

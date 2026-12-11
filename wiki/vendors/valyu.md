@@ -31,7 +31,7 @@ direct: unverified
 rating: 2
 rating_note: Seed-sheet rating; not yet researched.
 rating_date: 2026-12-11
-seed_refs: [survey-market-data.csv]
+seed_refs: [survey-market-data.csv, aisurvey-import]
 last_verified: 2026-12-11
 ---
 
@@ -65,4 +65,7 @@ Unverified.
 
 ## Sources
 
-None cached yet.
+- [valyu-finance-product](../../raw/sources/2026-07-20-valyu-finance-product.md) (retrieved 2026-07-20; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)
+- [valyu-funding](../../raw/sources/2026-07-20-valyu-funding.md) (retrieved 2026-07-20; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)
+- [valyu-homepage](../../raw/sources/2026-07-20-valyu-homepage.md) (retrieved 2026-07-20; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)
+- [valyu-traction](../../raw/sources/2026-07-28-valyu-traction.md) (retrieved 2026-07-28; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)

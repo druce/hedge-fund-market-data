@@ -31,7 +31,7 @@ direct: unverified
 rating: 4
 rating_note: Seed-sheet rating; not yet researched.
 rating_date: 2026-12-11
-seed_refs: [survey-market-data.csv]
+seed_refs: [survey-market-data.csv, aisurvey-import]
 last_verified: 2026-12-11
 ---
 
@@ -65,4 +65,7 @@ Unverified.
 
 ## Sources
 
-None cached yet.
+- [preqin-ai-integration](../../raw/sources/2026-07-20-preqin-ai-integration.md) (retrieved 2026-07-20; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)
+- [preqin-blackrock-acquisition](../../raw/sources/2026-07-20-preqin-blackrock-acquisition.md) (retrieved 2026-07-20; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)
+- [preqin-product-customers](../../raw/sources/2026-07-20-preqin-product-customers.md) (retrieved 2026-07-20; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)
+- [preqin-traction](../../raw/sources/2026-07-28-preqin-traction.md) (retrieved 2026-07-28; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)

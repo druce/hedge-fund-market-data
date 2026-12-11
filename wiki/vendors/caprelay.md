@@ -31,7 +31,7 @@ direct: unverified
 rating: 2
 rating_note: Seed-sheet rating; not yet researched.
 rating_date: 2026-12-11
-seed_refs: [survey-market-data.csv]
+seed_refs: [survey-market-data.csv, aisurvey-import]
 last_verified: 2026-12-11
 ---
 
@@ -65,4 +65,6 @@ Unverified.
 
 ## Sources
 
-None cached yet.
+- [caprelay-about](../../raw/sources/2026-07-20-caprelay-about.md) (retrieved 2026-07-20; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)
+- [caprelay-homepage](../../raw/sources/2026-07-20-caprelay-homepage.md) (retrieved 2026-07-20; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)
+- [caprelay-launch](../../raw/sources/2026-07-20-caprelay-launch.md) (retrieved 2026-07-20; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)

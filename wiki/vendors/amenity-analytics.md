@@ -31,7 +31,7 @@ direct: unverified
 rating: 3
 rating_note: Seed-sheet rating; not yet researched.
 rating_date: 2026-12-11
-seed_refs: [survey-market-data.csv]
+seed_refs: [survey-market-data.csv, aisurvey-import]
 last_verified: 2026-12-11
 ---
 
@@ -65,4 +65,7 @@ Unverified.
 
 ## Sources
 
-None cached yet.
+- [amenity-analytics-acquisition](../../raw/sources/2026-07-20-amenity-analytics-acquisition.md) (retrieved 2026-07-20; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)
+- [amenity-analytics-founding-funding](../../raw/sources/2026-07-20-amenity-analytics-founding-funding.md) (retrieved 2026-07-20; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)
+- [amenity-analytics-symphony-rebrand](../../raw/sources/2026-07-20-amenity-analytics-symphony-rebrand.md) (retrieved 2026-07-20; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)
+- [amenity-analytics-traction](../../raw/sources/2026-07-28-amenity-analytics-traction.md) (retrieved 2026-07-28; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)

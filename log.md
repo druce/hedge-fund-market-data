@@ -44,3 +44,5 @@ Append-only chronicle, one line per operation (format: CLAUDE.md §Log).
 - 2026-12-11 14:45 [scaffold] research-qa: category page + 29 row pages
 - 2026-12-11 14:45 [scaffold] agent-platforms: category page + 13 row pages
 - 2026-12-11 14:45 [scaffold] due-diligence-data-room: category page + 8 row pages
+- 2026-12-11 15:00 [import] 227 source files copied byte-for-byte (cmp-checked) from the sibling aisurvey wiki's raw/sources/ into raw/sources/ — every file cited by the 71 sibling pages matching seed rows (2–6 each, none missing, no name clashes). Each of the 71 pages lists its files under ## Sources (marked "not yet read into this page") and has seed_refs [survey-market-data.csv, aisurvey-import]. Sibling page prose not copied; slug mapping withai→multiplier, fyva→machine-analyst
+- 2026-12-11 15:00 [decision] SCHEMA.md §5 amended to match CLAUDE.md: imported sources carry no added `Imported:` line (raw/ is immutable; provenance lives in log.md + seed_refs)

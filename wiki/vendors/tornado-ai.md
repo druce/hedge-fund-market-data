@@ -31,7 +31,7 @@ direct: unverified
 rating: 2
 rating_note: Seed-sheet rating; not yet researched.
 rating_date: 2026-12-11
-seed_refs: [survey-market-data.csv]
+seed_refs: [survey-market-data.csv, aisurvey-import]
 last_verified: 2026-12-11
 ---
 
@@ -65,4 +65,8 @@ Unverified.
 
 ## Sources
 
-None cached yet.
+- [tornado-ai-search](../../raw/sources/2026-07-20-tornado-ai-search.md) (retrieved 2026-07-20; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)
+- [tornado-ai-investors](../../raw/sources/2026-07-28-tornado-ai-investors.md) (retrieved 2026-07-28; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)
+- [tornado-ai-nvstr-rebrand-2021](../../raw/sources/2026-07-28-tornado-ai-nvstr-rebrand-2021.md) (retrieved 2026-07-28; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)
+- [tornado-ai-site](../../raw/sources/2026-07-28-tornado-ai-site.md) (retrieved 2026-07-28; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)
+- [tornado-ai-traction](../../raw/sources/2026-07-28-tornado-ai-traction.md) (retrieved 2026-07-28; imported 2026-12-11 from the sibling aisurvey wiki, not yet read into this page)
