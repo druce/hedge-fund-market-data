@@ -42,3 +42,4 @@ Append-only chronicle, one line per operation (format: CLAUDE.md §Log).
 - 2026-12-11 14:45 [scaffold] news-sentiment: category page + 17 row pages
 - 2026-12-11 14:45 [scaffold] alternative-data: category page + 6 row pages
 - 2026-12-11 14:45 [scaffold] research-qa: category page + 29 row pages
+- 2026-12-11 14:45 [scaffold] agent-platforms: category page + 13 row pages
