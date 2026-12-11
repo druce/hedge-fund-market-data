@@ -13,3 +13,4 @@ Append-only chronicle, one line per operation (format: CLAUDE.md §Log).
 - 2026-12-11 12:55 [taxonomy] taxonomy.yaml v1 written; all 22 csv_labels and row counts validated against the seed (242 rows); taxonomy.md generated
 - 2026-12-11 13:00 [setup] CLAUDE.md, SCHEMA.md, index.md, out-of-scope.md written — awaiting curator review (Phase 1)
 - 2026-12-11 13:00 [open] seed open items carried into CLAUDE.md §Open items to verify (SolveBlock, Enverus, ISS STOXX, EPFR, Aiera–BlueMatrix, S&P URLs, 37 unverified flags, big-name ownership sourcing)
+- 2026-12-11 13:20 [decision] research-qa subcategories approved: enterprise-doc-analysis, public-equity-ai-analysts, model-integrated-research, + other if needed; curator to review balance after research

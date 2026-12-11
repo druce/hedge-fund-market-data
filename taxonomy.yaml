@@ -182,12 +182,13 @@ categories:
     cluster: ai-research-tools
     rows_at_seed: 29
     definition: AI research copilots that answer questions over filings, transcripts, broker research and a fund's own documents, with citations.
-    # PROVISIONAL (proposed 2026-12-11, curator has not yet confirmed subcategories vs. a split
-    # into two categories). Assign after each vendor is researched.
+    # Approved 2026-12-11 (curator), to be reviewed after research. `other` only when a vendor
+    # fits none of the three; assign after each vendor is researched.
     subcategories:
       enterprise-doc-analysis: Enterprise document-analysis platforms
       public-equity-ai-analysts: Public-equity AI analysts
       model-integrated-research: Model- & Excel-integrated research
+      other: Other
   - slug: agent-platforms
     name: Investment-Management Agent Platforms
     csv_label: "Investment-Management Agent Platforms"

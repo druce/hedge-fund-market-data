@@ -118,9 +118,9 @@ chosen 2026-12-11). One category = one `Category` value in `vendors.csv`, matche
 unofficial/scraped), `realtime-tick-derivatives` (exchange-direct historical · normalized feeds &
 tick platforms · options analytics), `expert-networks` (call-brokering networks · expert-transcript
 libraries), `news-sentiment` (institutional newswires · NLP/sentiment · low-cost news APIs).
-`research-qa` (29 rows) has **provisional** subcategories (enterprise doc-analysis · public-equity
-AI analysts · model/Excel-integrated). The curator has not yet decided between subcategories and
-a split into two categories; ask.
+`research-qa` (29 rows): enterprise doc-analysis · public-equity AI analysts · model/Excel-integrated
+· other (only when a vendor fits none). Approved 2026-12-11; the curator will review the split
+after research (Phase 7), so report subcategory balance then.
 
 **Rules:** guideline **< 20 vendors per category**; past that, propose subcategories or a split
 in `log.md`, and the curator decides. A vendor has one **primary** category (first in
@@ -281,7 +281,8 @@ Brief: `docs/bootstrap-prompt.md` (2026-12-11), as amended by the curator decisi
 2. Scope widened to front-office research: the 3 AI-research categories stay (50 rows, incl.
    write-ins Vantager (MSCI), Carta, Anduin, which get pages here).
 3. Cluster split **A** (by data domain), 8 clusters.
-4. Subcategories for developer-apis, realtime-tick-derivatives, expert-networks, news-sentiment.
+4. Subcategories for developer-apis, realtime-tick-derivatives, expert-networks, news-sentiment,
+   and research-qa (3 + `other`; review after research).
 5. CSV renamed `vendors.csv`; expanded parent-page set (above); `taxonomy.yaml` as source of
    `taxonomy.md`; status vocab adds `public-good`, `acquired-pending`, `pe-owned`;
    `funding: bootstrapped` allowed.
@@ -290,7 +291,8 @@ Brief: `docs/bootstrap-prompt.md` (2026-12-11), as amended by the curator decisi
 
 ### Open questions for the curator
 
-- `research-qa` (29 rows): keep provisional subcategories, or split into two categories?
+- None outstanding. After Phase 7: review the `research-qa` subcategory balance (first-guess
+  placement from sibling-wiki one-liners was 7 / 15 / 3 with 4 unplaced).
 
 ### Open items to verify (from the 2026-12-11 seed build; do not trust, source them)
 
@@ -308,7 +310,8 @@ Brief: `docs/bootstrap-prompt.md` (2026-12-11), as amended by the curator decisi
   Morningstar (2026-02), PriceStats to State Street (2025-11), Verity to TMX (2025-10), Fitch–Trepp
   (2026), Kpler–Sixth Street (2026-11), Energy Aspects–Kayrros (2026-03), Captide→Model ML
   (2026-02), Vantager→MSCI (2026-03-02), Plux/Rivanna→Rogo, S3 on Bloomberg Data License (2025-09).
-- Categories at 15–18 rows already have subcategories; `research-qa` (29) is over the guideline.
+- Categories at 15–18 rows, and `research-qa` (29), have subcategories; `research-qa` stays over the
+  < 20 guideline as one category by curator choice, so revisit after research.
 - `raw/seeds/marketdata-README.md`: every entry maps to a sheet row except **IEX Cloud** (not on
   the sheet; status to verify, then record in out-of-scope.md) and generic "crypto-related stuff"
   (out of scope: recorded). Stocksera URL differs between README and sheet; verify.

@@ -157,7 +157,7 @@ Vendors = listed vendor pages whose primary category this is (0 until pages exis
 
 - **Name / CSV label:** Research / Q&A / Chat-Over-Docs
 - **Definition:** AI research copilots that answer questions over filings, transcripts, broker research and a fund's own documents, with citations.
-- **Subcategories:** Enterprise document-analysis platforms (`enterprise-doc-analysis`) · Public-equity AI analysts (`public-equity-ai-analysts`) · Model- & Excel-integrated research (`model-integrated-research`)
+- **Subcategories:** Enterprise document-analysis platforms (`enterprise-doc-analysis`) · Public-equity AI analysts (`public-equity-ai-analysts`) · Model- & Excel-integrated research (`model-integrated-research`) · Other (`other`)
 
 ### 21. agent-platforms
 
