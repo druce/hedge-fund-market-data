@@ -3,45 +3,45 @@ prices-trading,Market Data Terminals & Enterprise Data Platforms,,Bloomberg Term
 prices-trading,Market Data Terminals & Enterprise Data Platforms,,FactSet,Public (NYSE: FDS),5,https://www.factset.com/,wiki/vendors/factset.md
 prices-trading,Market Data Terminals & Enterprise Data Platforms,,ICE Data Services,Product of ICE (NYSE: ICE),5,https://www.ice.com/market-data,wiki/vendors/ice-data-services.md
 prices-trading,Market Data Terminals & Enterprise Data Platforms,,LSEG Workspace / Data Platform (Refinitiv),"Product of LSEG (LSE: LSEG); ex-Refinitiv, bought 2021; incl. Datastream, Tick History",5,https://www.lseg.com/en/data-analytics,wiki/vendors/lseg-workspace.md
-prices-trading,Market Data Terminals & Enterprise Data Platforms,,S&P Capital IQ Pro (incl. Compustat / Xpressfeed),Product of S&P Global (NYSE: SPGI),5,https://www.spglobal.com/market-intelligence/en/solutions/products/sp-capital-iq-pro,wiki/vendors/sp-capital-iq-pro.md
 prices-trading,Market Data Terminals & Enterprise Data Platforms,,Morningstar Direct,Product of Morningstar (Nasdaq: MORN),4,https://www.morningstar.com/products/direct,wiki/vendors/morningstar-direct.md
 prices-trading,Market Data Terminals & Enterprise Data Platforms,,Nasdaq Data Link (formerly Quandl),"Product of Nasdaq (Nasdaq: NDAQ); ex-Quandl, acq. 2018",4,https://data.nasdaq.com/,wiki/vendors/nasdaq-data-link.md
 prices-trading,Market Data Terminals & Enterprise Data Platforms,,Preqin,"Acquired by BlackRock, ~$3.2B / £2.55B, announced 2024-07-01, closed 2025-03",4,https://www.preqin.com/,wiki/vendors/preqin.md
+prices-trading,Market Data Terminals & Enterprise Data Platforms,,S&P Capital IQ Pro (incl. Compustat / Xpressfeed),Product of S&P Global (NYSE: SPGI),4,https://www.spglobal.com/market-intelligence/en/solutions/products/sp-capital-iq-pro,wiki/vendors/sp-capital-iq-pro.md
 prices-trading,Market Data Terminals & Enterprise Data Platforms,,Koyfin,Independent,3,https://www.koyfin.com/,wiki/vendors/koyfin.md
 prices-trading,Market Data Terminals & Enterprise Data Platforms,,OpenBB,Independent,3,https://openbb.co/,wiki/vendors/openbb.md
 prices-trading,Market Data Terminals & Enterprise Data Platforms,,YCharts,PE-backed (LLR Partners),3,https://ycharts.com/,wiki/vendors/ycharts.md
 prices-trading,Market Data Terminals & Enterprise Data Platforms,,TIKR,Independent,2,https://www.tikr.com/,wiki/vendors/tikr.md
-prices-trading,Developer Market-Data APIs,,Alpaca Market Data API,"Product of Alpaca (independent, VC-backed)",3,https://alpaca.markets/data,wiki/vendors/alpaca-market-data-api.md
 prices-trading,Developer Market-Data APIs,,Alpha Vantage,Independent,3,https://www.alphavantage.co/,wiki/vendors/alpha-vantage.md
 prices-trading,Developer Market-Data APIs,,Financial Modeling Prep (FMP),Independent,3,https://site.financialmodelingprep.com/,wiki/vendors/financial-modeling-prep.md
 prices-trading,Developer Market-Data APIs,,Intrinio,Independent,3,https://intrinio.com/,wiki/vendors/intrinio.md
 prices-trading,Developer Market-Data APIs,,Massive.com (former Polygon),Independent,3,https://massive.com,wiki/vendors/massive.md
 prices-trading,Developer Market-Data APIs,,OANDA Exchange Rates API,Product of OANDA (ownership unverified),3,https://developer.oanda.com/exchange-rates-api/,wiki/vendors/oanda-exchange-rates-api.md
+prices-trading,Developer Market-Data APIs,,Twelve Data,Independent,3,https://twelvedata.com/,wiki/vendors/twelve-data.md
 prices-trading,Developer Market-Data APIs,,Xignite,Acq. by QUODD (2023-02),3,https://www.xignite.com/,wiki/vendors/xignite.md
+prices-trading,Developer Market-Data APIs,,"Yahoo Finance (yfinance, unofficial)",Unofficial open-source library; data from Yahoo,3,https://finance.yahoo.com/,wiki/vendors/yahoo-finance.md
+prices-trading,Developer Market-Data APIs,,Alpaca Market Data API,"Product of Alpaca (independent, VC-backed)",2,https://alpaca.markets/data,wiki/vendors/alpaca-market-data-api.md
 prices-trading,Developer Market-Data APIs,,EODHD,Independent,2,https://eodhd.com/,wiki/vendors/eodhd.md
 prices-trading,Developer Market-Data APIs,,Finnhub,Independent,2,https://finnhub.io/,wiki/vendors/finnhub.md
 prices-trading,Developer Market-Data APIs,,marketstack,Product of apilayer,2,https://marketstack.com/,wiki/vendors/marketstack.md
-prices-trading,Developer Market-Data APIs,,Stocksera,Independent,2,https://stocksera.com/,wiki/vendors/stocksera.md
 prices-trading,Developer Market-Data APIs,,Tiingo,Independent,2,https://www.tiingo.com/,wiki/vendors/tiingo.md
-prices-trading,Developer Market-Data APIs,,Twelve Data,Independent,2,https://twelvedata.com/,wiki/vendors/twelve-data.md
 prices-trading,Developer Market-Data APIs,,Valyu,Independent,2,https://www.valyu.ai/,wiki/vendors/valyu.md
-prices-trading,Developer Market-Data APIs,,"Yahoo Finance (yfinance, unofficial)",Unofficial open-source library; data from Yahoo,2,https://finance.yahoo.com/,wiki/vendors/yahoo-finance.md
+prices-trading,Developer Market-Data APIs,,Stocksera,Independent,1,https://stocksera.com/,wiki/vendors/stocksera.md
+prices-trading,"Real-Time, Tick & Derivatives Data",,BMLL (full order-book history),"Independent (VC-backed; Nasdaq Ventures, FactSet, Optiver investors)",4,https://www.bmlltech.com,wiki/vendors/bmll.md
 prices-trading,"Real-Time, Tick & Derivatives Data",,Cboe DataShop / LiveVol,Product of Cboe Global Markets (Cboe: CBOE),4,https://datashop.cboe.com/,wiki/vendors/cboe-datashop.md
 prices-trading,"Real-Time, Tick & Derivatives Data",,CME DataMine,Product of CME Group (Nasdaq: CME),4,https://www.cmegroup.com/market-data/datamine-historical-data.html,wiki/vendors/cme-datamine.md
 prices-trading,"Real-Time, Tick & Derivatives Data",,Databento,Independent,4,https://databento.com/,wiki/vendors/databento.md
-prices-trading,"Real-Time, Tick & Derivatives Data",,Exegy,PE-backed (Marlin Equity); acquired NovaSparks 2026-01,4,https://www.exegy.com/,wiki/vendors/exegy.md
 prices-trading,"Real-Time, Tick & Derivatives Data",,NYSE TAQ,Product of ICE (NYSE: ICE),4,https://www.nyse.com/market-data/historical,wiki/vendors/nyse-taq.md
 prices-trading,"Real-Time, Tick & Derivatives Data",,OneTick (OneMarketData / KX),"Merged with KX (2025-09, per company); owns Tick Data",4,https://www.onetick.com/,wiki/vendors/onetick.md
+prices-trading,"Real-Time, Tick & Derivatives Data",,OptionMetrics,Acquisition pending,4,https://optionmetrics.com/,wiki/vendors/optionmetrics.md
+prices-trading,"Real-Time, Tick & Derivatives Data",,AlgoSeek,Independent (ownership unverified),3,https://www.algoseek.com/,wiki/vendors/algoseek.md
 prices-trading,"Real-Time, Tick & Derivatives Data",,Barchart (incl. cmdty),Independent (private; ownership unverified),3,https://www.barchart.com/,wiki/vendors/barchart.md
-prices-trading,"Real-Time, Tick & Derivatives Data",,BMLL (full order-book history),"Independent (VC-backed; Nasdaq Ventures, FactSet, Optiver investors)",3,https://www.bmlltech.com,wiki/vendors/bmll.md
 prices-trading,"Real-Time, Tick & Derivatives Data",,dxFeed,Independent (Devexperts group),3,https://dxfeed.com/,wiki/vendors/dxfeed.md
-prices-trading,"Real-Time, Tick & Derivatives Data",,OptionMetrics,Independent,3,https://optionmetrics.com/,wiki/vendors/optionmetrics.md
+prices-trading,"Real-Time, Tick & Derivatives Data",,Exegy,PE-backed (Marlin Equity); acquired NovaSparks 2026-01,3,https://www.exegy.com/,wiki/vendors/exegy.md
+prices-trading,"Real-Time, Tick & Derivatives Data",,FirstRate Data,Independent,3,https://firstratedata.com/,wiki/vendors/firstrate-data.md
+prices-trading,"Real-Time, Tick & Derivatives Data",,ORATS,Independent,3,https://orats.com/,wiki/vendors/orats.md
 prices-trading,"Real-Time, Tick & Derivatives Data",,Tick Data,Subsidiary of OneTick/OneMarketData (acq. 2015-10),3,https://www.tickdata.com/,wiki/vendors/tick-data.md
 prices-trading,"Real-Time, Tick & Derivatives Data",,Unusual Whales API,Independent,3,https://unusualwhales.com/,wiki/vendors/unusual-whales-api.md
-prices-trading,"Real-Time, Tick & Derivatives Data",,AlgoSeek,Independent (ownership unverified),2,https://www.algoseek.com/,wiki/vendors/algoseek.md
-prices-trading,"Real-Time, Tick & Derivatives Data",,FirstRate Data,Independent,2,https://firstratedata.com/,wiki/vendors/firstrate-data.md
 prices-trading,"Real-Time, Tick & Derivatives Data",,Kibot,Independent,2,https://www.kibot.com/,wiki/vendors/kibot.md
-prices-trading,"Real-Time, Tick & Derivatives Data",,ORATS,Independent,2,https://orats.com/,wiki/vendors/orats.md
 credit-fixed-income,Fixed Income Pricing & Trade Data,,Bloomberg BVAL,Product of Bloomberg L.P. (private),5,https://www.bloomberg.com/professional/products/data/pricing-data/bval/,wiki/vendors/bloomberg-bval.md
 credit-fixed-income,Fixed Income Pricing & Trade Data,,FINRA TRACE,Non-profit / SRO (free and fee-based feeds),5,https://www.finra.org/filing-reporting/trace,wiki/vendors/finra-trace.md
 credit-fixed-income,Fixed Income Pricing & Trade Data,,ICE Pricing & Reference Data (evaluated pricing),Product of ICE (NYSE: ICE),5,https://developer.ice.com/fixed-income-data-services/catalog/ice-continuous-evaluated-pricingtm-ceptm,wiki/vendors/ice-pricing-reference-data.md
@@ -51,34 +51,34 @@ credit-fixed-income,Fixed Income Pricing & Trade Data,,MSRB EMMA (munis),Non-pro
 credit-fixed-income,Fixed Income Pricing & Trade Data,,S&P Global evaluated bond pricing,Product of S&P Global (NYSE: SPGI); URL unverified,4,https://www.spglobal.com/marketintelligence/en/mi/products/pricing-data-bonds.html,wiki/vendors/sp-global-evaluated-bond-pricing.md
 credit-fixed-income,Fixed Income Pricing & Trade Data,,SOLVE (Solve Quotes),Independent (Solve Advisors); curator's 'SolveBlock' = this vendor (confirmed 2026-12-11),3,https://solvefixedincome.com/products/solve-quotes/,wiki/vendors/solve.md
 credit-fixed-income,Fixed Income Pricing & Trade Data,,Tradeweb Ai-Price,Product of Tradeweb Markets (Nasdaq: TW),3,https://www.tradeweb.com/newsroom/media-center/news-releases/tradeweb-enhances-ai-price-advancing-corporate-bond-pricing/,wiki/vendors/tradeweb-ai-price.md
-credit-fixed-income,"CDS, Loans & Ratings Data",,Moody's ratings data,Public (NYSE: MCO),5,https://www.moodys.com/,wiki/vendors/moodys-ratings-data.md
-credit-fixed-income,"CDS, Loans & Ratings Data",,S&P Global CDS pricing (ex-Markit),Product of S&P Global (NYSE: SPGI); IHS Markit merged 2022-02,5,https://www.spglobal.com/market-intelligence/en/solutions/products/cds-pricing,wiki/vendors/sp-global-cds-pricing.md
-credit-fixed-income,"CDS, Loans & Ratings Data",,S&P Global loan pricing (LPC / LCD),Product of S&P Global (NYSE: SPGI); URL unverified,5,https://www.spglobal.com/market-intelligence/en/solutions/products/leveraged-loan-pricing,wiki/vendors/sp-global-loan-pricing.md
-credit-fixed-income,"CDS, Loans & Ratings Data",,S&P Global Ratings data (RatingsDirect / Xpressfeed),Product of S&P Global (NYSE: SPGI),5,https://www.spglobal.com/ratings/en/,wiki/vendors/sp-global-ratings-data.md
 credit-fixed-income,"CDS, Loans & Ratings Data",,Fitch Solutions ratings data,"Subsidiary of Fitch Group (Hearst, private); agreed to buy Trepp 2026-04",4,https://www.fitchsolutions.com/,wiki/vendors/fitch-solutions-ratings-data.md
+credit-fixed-income,"CDS, Loans & Ratings Data",,Intex (structured credit / CLO),Independent (unverified),4,https://www.intex.com/,wiki/vendors/intex.md
 credit-fixed-income,"CDS, Loans & Ratings Data",,LSTA loan market data,Non-profit trade association (member data),4,https://www.lsta.org/,wiki/vendors/lsta-loan-market-data.md
+credit-fixed-income,"CDS, Loans & Ratings Data",,Moody's ratings data,Public (NYSE: MCO),4,https://www.moodys.com/,wiki/vendors/moodys-ratings-data.md
 credit-fixed-income,"CDS, Loans & Ratings Data",,Octus (formerly Reorg),Independent (PE-backed; sponsor unverified); rebranded from Reorg,4,https://octus.com/,wiki/vendors/octus.md
-credit-fixed-income,"CDS, Loans & Ratings Data",,Intex (structured credit / CLO),Independent (unverified),3,https://www.intex.com/,wiki/vendors/intex.md
-fundamentals-filings,Fundamentals & Estimates,,Canalyst,Acq. by Tegus (2022-08); now AlphaSense,4,https://www.canalyst.com/,wiki/vendors/canalyst.md
+credit-fixed-income,"CDS, Loans & Ratings Data",,S&P Global CDS pricing (ex-Markit),Product of S&P Global (NYSE: SPGI); IHS Markit merged 2022-02,4,https://www.spglobal.com/market-intelligence/en/solutions/products/cds-pricing,wiki/vendors/sp-global-cds-pricing.md
+credit-fixed-income,"CDS, Loans & Ratings Data",,S&P Global loan pricing (LPC / LCD),Product of S&P Global (NYSE: SPGI); URL unverified,4,https://www.spglobal.com/marketintelligence/en/mi/products/pricing-data-loans.html,wiki/vendors/sp-global-loan-pricing.md
+credit-fixed-income,"CDS, Loans & Ratings Data",,S&P Global Ratings data (RatingsDirect / Xpressfeed),Product of S&P Global (NYSE: SPGI),4,https://www.spglobal.com/ratings/en/,wiki/vendors/sp-global-ratings-data.md
 fundamentals-filings,Fundamentals & Estimates,,CRSP / WRDS,"CRSP acq. by Morningstar (Nasdaq: MORN) (2026-02, ~$375M); WRDS run by Wharton (UPenn)",4,https://www.crsp.org,wiki/vendors/crsp-wrds.md
 fundamentals-filings,Fundamentals & Estimates,,Visible Alpha,Acq. by S&P Global (2024-05),4,https://visiblealpha.com/,wiki/vendors/visible-alpha.md
+fundamentals-filings,Fundamentals & Estimates,,Wall Street Horizon,Acq. by TMX Group (2022-11),4,https://www.wallstreethorizon.com/,wiki/vendors/wall-street-horizon.md
+fundamentals-filings,Fundamentals & Estimates,,Canalyst,Acq. by Tegus (2022-08); now AlphaSense,3,https://www.canalyst.com/,wiki/vendors/canalyst.md
 fundamentals-filings,Fundamentals & Estimates,,Daloopa,Independent,3,https://daloopa.com/,wiki/vendors/daloopa.md
+fundamentals-filings,Fundamentals & Estimates,,Estimize,"Acq. by ExtractAlpha (2021, unverified)",3,https://www.estimize.com/,wiki/vendors/estimize.md
 fundamentals-filings,Fundamentals & Estimates,,Financial Datasets,Independent (YC-backed),3,https://www.financialdatasets.ai/,wiki/vendors/financial-datasets.md
 fundamentals-filings,Fundamentals & Estimates,,Fiscal.ai,Independent,3,https://fiscal.ai/,wiki/vendors/fiscal-ai.md
 fundamentals-filings,Fundamentals & Estimates,,Quiver Quantitative,Independent,3,https://www.quiverquant.com/,wiki/vendors/quiver-quantitative.md
-fundamentals-filings,Fundamentals & Estimates,,Wall Street Horizon,Acq. by TMX Group (2022-11),3,https://www.wallstreethorizon.com/,wiki/vendors/wall-street-horizon.md
+fundamentals-filings,Fundamentals & Estimates,,Sharadar,Independent (distributed via Nasdaq Data Link),3,https://www.sharadar.com/,wiki/vendors/sharadar.md
 fundamentals-filings,Fundamentals & Estimates,,Zacks Data,"Independent (Zacks Investment Research, private)",3,https://www.zacks.com/data/,wiki/vendors/zacks-data.md
-fundamentals-filings,Fundamentals & Estimates,,Estimize,"Acq. by ExtractAlpha (2021, unverified)",2,https://www.estimize.com/,wiki/vendors/estimize.md
 fundamentals-filings,Fundamentals & Estimates,,roic.ai,Independent,2,https://www.roic.ai/,wiki/vendors/roic-ai.md
-fundamentals-filings,Fundamentals & Estimates,,Sharadar,Independent (distributed via Nasdaq Data Link),2,https://www.sharadar.com/,wiki/vendors/sharadar.md
 fundamentals-filings,"SEC Filings, Ownership & Regulatory Data",,SEC EDGAR APIs (data.sec.gov),Government (free),4,https://www.sec.gov/page/sec-api-documentation,wiki/vendors/sec-edgar-apis.md
-fundamentals-filings,"SEC Filings, Ownership & Regulatory Data",,Verity (VerityData / InsiderScore / VerityRMS),Acq. by TMX Group (TSX: X) (2025-10),4,https://www.verityplatform.com,wiki/vendors/verity.md
 fundamentals-filings,"SEC Filings, Ownership & Regulatory Data",,Audit Analytics,Acq. by Ideagen (2021-10),3,https://www.auditanalytics.com,wiki/vendors/audit-analytics.md
 fundamentals-filings,"SEC Filings, Ownership & Regulatory Data",,BamSEC (AlphaSense),Acq. by Tegus (2021); now AlphaSense (2024-07),3,https://www.alpha-sense.com/bamsec-and-alphasense/,wiki/vendors/bamsec.md
 fundamentals-filings,"SEC Filings, Ownership & Regulatory Data",,Calcbench,Independent,3,https://www.calcbench.com,wiki/vendors/calcbench.md
 fundamentals-filings,"SEC Filings, Ownership & Regulatory Data",,Fintel,Independent (ownership unverified),3,https://fintel.io,wiki/vendors/fintel.md
 fundamentals-filings,"SEC Filings, Ownership & Regulatory Data",,Intelligize,Product of RELX / LexisNexis (LSE: REL),3,https://www.intelligize.com,wiki/vendors/intelligize.md
 fundamentals-filings,"SEC Filings, Ownership & Regulatory Data",,sec-api.io,Independent (ownership unverified),3,https://sec-api.io,wiki/vendors/sec-api-io.md
+fundamentals-filings,"SEC Filings, Ownership & Regulatory Data",,Verity (VerityData / InsiderScore / VerityRMS),Acq. by TMX Group (TSX: X) (2025-10),3,https://www.verityplatform.com,wiki/vendors/verity.md
 fundamentals-filings,"SEC Filings, Ownership & Regulatory Data",,WhaleWisdom,Independent (ownership unverified),3,https://whalewisdom.com,wiki/vendors/whalewisdom.md
 fundamentals-filings,"SEC Filings, Ownership & Regulatory Data",,2iQ Research,Independent (ownership unverified); URL unverified,2,https://www.2iqresearch.com,wiki/vendors/2iq-research.md
 fundamentals-filings,"SEC Filings, Ownership & Regulatory Data",,Captide (ModelML),Acquired by Model ML (2026-02),2,https://www.captide.ai/,wiki/vendors/captide.md
@@ -89,155 +89,155 @@ reference-index-risk,"Reference Data, Corporate Actions & Entities",,Moody's Orb
 reference-index-risk,"Reference Data, Corporate Actions & Entities",,OpenFIGI,Product of Bloomberg L.P. (private); free,4,https://www.openfigi.com/,wiki/vendors/openfigi.md
 reference-index-risk,"Reference Data, Corporate Actions & Entities",,SIX Financial Information,Product of SIX Group (owned by ~120 banks),4,https://www.six-group.com/en/products-services/financial-information.html,wiki/vendors/six-financial-information.md
 reference-index-risk,"Reference Data, Corporate Actions & Entities",,Exchange Data International (EDI),Independent,3,https://www.exchange-data.com/,wiki/vendors/exchange-data-international.md
-reference-index-risk,Index Constituent Licensing,,Bloomberg Indices,Product of Bloomberg L.P. (private),5,https://www.bloomberg.com/professional/products/indices/,wiki/vendors/bloomberg-indices.md
 reference-index-risk,Index Constituent Licensing,,FTSE Russell,Product of LSEG (LSE: LSEG),5,https://www.lseg.com/en/ftse-russell,wiki/vendors/ftse-russell.md
 reference-index-risk,Index Constituent Licensing,,MSCI indexes,Public (NYSE: MSCI),5,https://www.msci.com/indexes,wiki/vendors/msci-indexes.md
 reference-index-risk,Index Constituent Licensing,,S&P Dow Jones Indices,Division of S&P Global (NYSE: SPGI),5,https://www.spglobal.com/spdji/en/,wiki/vendors/sp-dow-jones-indices.md
+reference-index-risk,Index Constituent Licensing,,Bloomberg Indices,Product of Bloomberg L.P. (private),4,https://www.bloomberg.com/professional/products/indices/,wiki/vendors/bloomberg-indices.md
+reference-index-risk,Index Constituent Licensing,,Solactive,Independent (ownership unverified),4,https://www.solactive.com/,wiki/vendors/solactive.md
 reference-index-risk,Index Constituent Licensing,,STOXX (ISS STOXX),"Deutsche Börse (Xetra: DB1); agreed to buy GA's 20% stake 2026-02, close unconfirmed",4,https://www.stoxx.com/,wiki/vendors/stoxx.md
-reference-index-risk,Index Constituent Licensing,,Solactive,Independent (ownership unverified),3,https://www.solactive.com/,wiki/vendors/solactive.md
-reference-index-risk,Risk & Factor Models,,BlackRock Aladdin Risk,Product of BlackRock (NYSE: BLK),5,https://www.blackrock.com/aladdin,wiki/vendors/blackrock-aladdin-risk.md
-reference-index-risk,Risk & Factor Models,,Bloomberg PORT,Product of Bloomberg L.P. (private),5,https://www.bloomberg.com/professional/products/bloomberg-terminal/,wiki/vendors/bloomberg-port.md
-reference-index-risk,Risk & Factor Models,,FactSet Portfolio Analytics & Risk,Product of FactSet (NYSE: FDS),5,https://www.factset.com/,wiki/vendors/factset-portfolio-analytics-risk.md
 reference-index-risk,Risk & Factor Models,,MSCI Barra,Product of MSCI (NYSE: MSCI),5,https://www.msci.com/our-solutions/analytics,wiki/vendors/msci-barra.md
 reference-index-risk,Risk & Factor Models,,Axioma (SimCorp),Product of SimCorp / Deutsche Börse (Xetra: DB1); merged into SimCorp 2024,4,https://www.simcorp.com/,wiki/vendors/axioma.md
+reference-index-risk,Risk & Factor Models,,BlackRock Aladdin Risk,Product of BlackRock (NYSE: BLK),4,https://www.blackrock.com/aladdin,wiki/vendors/blackrock-aladdin-risk.md
+reference-index-risk,Risk & Factor Models,,Bloomberg PORT,Product of Bloomberg L.P. (private),4,https://www.bloomberg.com/professional/products/bloomberg-terminal/,wiki/vendors/bloomberg-port.md
+reference-index-risk,Risk & Factor Models,,FactSet Portfolio Analytics & Risk,Product of FactSet (NYSE: FDS),4,https://www.factset.com/,wiki/vendors/factset-portfolio-analytics-risk.md
 reference-index-risk,Risk & Factor Models,,Northfield Information Services,Independent,3,https://www.northinfo.com/,wiki/vendors/northfield-information-services.md
-reference-index-risk,"Securities Lending, Short Interest & Fund Flows",,S&P Global Securities Finance (ex-IHS Markit),Product of S&P Global (NYSE: SPGI),5,https://www.spglobal.com/market-intelligence/en/solutions/products/securities-finance,wiki/vendors/sp-global-securities-finance.md
 reference-index-risk,"Securities Lending, Short Interest & Fund Flows",,CFTC Commitments of Traders,Government (free),4,https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm,wiki/vendors/cftc-commitments-of-traders.md
 reference-index-risk,"Securities Lending, Short Interest & Fund Flows",,EPFR,"Acq. by Montagu from Informa (2022-07); ISI Markets ownership reported, unverified",4,https://www.epfr.com/,wiki/vendors/epfr.md
 reference-index-risk,"Securities Lending, Short Interest & Fund Flows",,EquiLend DataLend,"Product of EquiLend (PE-backed, sponsor unverified); acq. Finadium 2026-05",4,https://equilend.com/,wiki/vendors/equilend-datalend.md
 reference-index-risk,"Securities Lending, Short Interest & Fund Flows",,FINRA short interest,Non-profit / SRO (free),4,https://www.finra.org/finra-data/browse-catalog/equity-short-interest,wiki/vendors/finra-short-interest.md
-reference-index-risk,"Securities Lending, Short Interest & Fund Flows",,Hazeltree,PE-backed (investors unverified); acq. Siman Systems 2025-08,4,https://www.hazeltree.com/,wiki/vendors/hazeltree.md
+reference-index-risk,"Securities Lending, Short Interest & Fund Flows",,S&P Global Securities Finance (ex-IHS Markit),Product of S&P Global (NYSE: SPGI),4,https://www.spglobal.com/market-intelligence/en/solutions/products/securities-finance,wiki/vendors/sp-global-securities-finance.md
 reference-index-risk,"Securities Lending, Short Interest & Fund Flows",,S3 Partners,Independent (private); data on Bloomberg Data License (2025-09),4,https://s3partners.com/,wiki/vendors/s3-partners.md
+reference-index-risk,"Securities Lending, Short Interest & Fund Flows",,Hazeltree,PE-backed (investors unverified); acq. Siman Systems 2025-08,3,https://www.hazeltree.com/,wiki/vendors/hazeltree.md
 reference-index-risk,"Securities Lending, Short Interest & Fund Flows",,ORTEX,Independent (investors unverified),3,https://public.ortex.com/,wiki/vendors/ortex.md
+macro-commodities-weather,Macro & Economic Data,,CEIC Data (ISI Markets),"PE-backed (Montagu, via ISI Markets)",4,https://www.ceicdata.com/,wiki/vendors/ceic-data.md
 macro-commodities-weather,Macro & Economic Data,,FRED (St. Louis Fed),Government (free),4,https://fred.stlouisfed.org/,wiki/vendors/fred.md
 macro-commodities-weather,Macro & Economic Data,,ISM Report On Business,Non-profit (Institute for Supply Management),4,https://www.ismworld.org,wiki/vendors/ism-report-on-business.md
 macro-commodities-weather,Macro & Economic Data,,Macrobond,PE-backed (Nordic Capital),4,https://www.macrobond.com/,wiki/vendors/macrobond.md
 macro-commodities-weather,Macro & Economic Data,,S&P Global PMI,Product of S&P Global (NYSE: SPGI),4,https://www.pmi.spglobal.com/,wiki/vendors/sp-global-pmi.md
-macro-commodities-weather,Macro & Economic Data,,CEIC Data (ISI Markets),"PE-backed (Montagu, via ISI Markets)",3,https://www.ceicdata.com/,wiki/vendors/ceic-data.md
 macro-commodities-weather,Macro & Economic Data,,Haver Analytics,Independent (ownership unverified),3,https://www.haver.com/,wiki/vendors/haver-analytics.md
 macro-commodities-weather,Macro & Economic Data,,PriceStats,Acq. by State Street (NYSE: STT) (2025-11),3,https://www.pricestats.com,wiki/vendors/pricestats.md
-macro-commodities-weather,Macro & Economic Data,,Trading Economics,Independent,2,https://tradingeconomics.com/,wiki/vendors/trading-economics.md
+macro-commodities-weather,Macro & Economic Data,,Trading Economics,Independent,3,https://tradingeconomics.com/,wiki/vendors/trading-economics.md
 macro-commodities-weather,Commodity Price Reporting & Physical Flows,,S&P Global Platts (Commodity Insights),Product of S&P Global (NYSE: SPGI); division now 'S&P Global Energy',5,https://www.spglobal.com/commodity-insights/en,wiki/vendors/sp-global-platts.md
 macro-commodities-weather,Commodity Price Reporting & Physical Flows,,Argus Media,Independent (General Atlantic minority + management; Hg exited 2024-01),4,https://www.argusmedia.com/,wiki/vendors/argus-media.md
 macro-commodities-weather,Commodity Price Reporting & Physical Flows,,Energy Aspects,Independent; reported acq. of Kayrros 2026-03 (unverified),4,https://www.energyaspects.com/,wiki/vendors/energy-aspects.md
 macro-commodities-weather,Commodity Price Reporting & Physical Flows,,Enverus,"Blackstone agreed to acquire (2025-08, $6B+); close unconfirmed",4,https://www.enverus.com/,wiki/vendors/enverus.md
+macro-commodities-weather,Commodity Price Reporting & Physical Flows,,ICIS,Product of RELX (LSE: REL),4,https://www.icis.com/,wiki/vendors/icis.md
 macro-commodities-weather,Commodity Price Reporting & Physical Flows,,Kpler,Independent (Insight Partners; Sixth Street $1.5B+ investment 2026-11),4,https://www.kpler.com/,wiki/vendors/kpler.md
 macro-commodities-weather,Commodity Price Reporting & Physical Flows,,OPIS,"Product of News Corp (Nasdaq: NWSA); acq. from IHS Markit 2022, $1.15B",4,https://www.opisnet.com/,wiki/vendors/opis.md
-macro-commodities-weather,Commodity Price Reporting & Physical Flows,,Wood Mackenzie,"PE-backed (Veritas Capital, from Verisk 2023)",4,https://www.woodmac.com/,wiki/vendors/wood-mackenzie.md
 macro-commodities-weather,Commodity Price Reporting & Physical Flows,,Fastmarkets,PE-backed (Astorg); demerged from Delinian,3,https://www.fastmarkets.com/,wiki/vendors/fastmarkets.md
-macro-commodities-weather,Commodity Price Reporting & Physical Flows,,ICIS,Product of RELX (LSE: REL),3,https://www.icis.com/,wiki/vendors/icis.md
 macro-commodities-weather,Commodity Price Reporting & Physical Flows,,Rystad Energy,"Independent (Marlin Equity minority, 2026)",3,https://www.rystadenergy.com/,wiki/vendors/rystad-energy.md
 macro-commodities-weather,Commodity Price Reporting & Physical Flows,,Vortexa,Independent,3,https://www.vortexa.com/,wiki/vendors/vortexa.md
+macro-commodities-weather,Commodity Price Reporting & Physical Flows,,Wood Mackenzie,"PE-backed (Veritas Capital, from Verisk 2023)",3,https://www.woodmac.com/,wiki/vendors/wood-mackenzie.md
 macro-commodities-weather,Weather Data,,Atmospheric G2,Independent,3,https://atmosphericg2.com/,wiki/vendors/atmospheric-g2.md
-macro-commodities-weather,Weather Data,,Commodity Weather Group,Independent (ownership unverified),3,https://www.commodityweather.com/,wiki/vendors/commodity-weather-group.md
+macro-commodities-weather,Weather Data,,Commodity Weather Group,Independent (ownership unverified),3,https://commoditywx.com/,wiki/vendors/commodity-weather-group.md
 macro-commodities-weather,Weather Data,,DTN,Owned by TBG (private); current ownership unverified,3,https://www.dtn.com/,wiki/vendors/dtn.md
+macro-commodities-weather,Weather Data,,Speedwell Climate (Xweather),Acq. by Vaisala (2024-09); now under Xweather,3,https://www.xweather.com/weather-risk,wiki/vendors/speedwell-climate.md
 macro-commodities-weather,Weather Data,,The Weather Company,"PE-backed (Francisco Partners, from IBM 2024-02)",3,https://www.weathercompany.com/,wiki/vendors/the-weather-company.md
-macro-commodities-weather,Weather Data,,Speedwell Climate (Xweather),Acq. by Vaisala (2024-09); now under Xweather,2,https://www.xweather.com/weather-risk,wiki/vendors/speedwell-climate.md
 research-content,Transcripts & Research Search,,AlphaSense,Independent,5,https://www.alpha-sense.com/,wiki/vendors/alphasense.md
-research-content,Transcripts & Research Search,,FactSet CallStreet (transcripts),Product of FactSet (NYSE: FDS),4,https://www.factset.com,wiki/vendors/factset-callstreet.md
 research-content,Transcripts & Research Search,,LSEG StreetEvents (transcripts),Product of LSEG (LSE: LSEG),4,https://www.lseg.com,wiki/vendors/lseg-streetevents.md
+research-content,Transcripts & Research Search,,Quartr,Independent,4,https://quartr.com,wiki/vendors/quartr.md
 research-content,Transcripts & Research Search,,Aiera,"Acq. by BlueMatrix (2026-11-12, terms undisclosed)",3,https://aiera.com/,wiki/vendors/aiera.md
-research-content,Transcripts & Research Search,,Quartr,Independent,3,https://quartr.com,wiki/vendors/quartr.md
+research-content,Transcripts & Research Search,,FactSet CallStreet (transcripts),Product of FactSet (NYSE: FDS),3,https://www.factset.com,wiki/vendors/factset-callstreet.md
 research-content,Transcripts & Research Search,,Serafis,Independent,2,https://www.serafis.ai,wiki/vendors/serafis.md
 research-content,Transcripts & Research Search,,Transcripts Platform Aeronaut,Independent,2,https://transcripts.platformaeronaut.com,wiki/vendors/transcripts-platform-aeronaut.md
 research-content,Sell-Side Research Aggregation & Research Management,,BlueMatrix (direct broker research feeds),"PE-backed (Thoma Bravo); acq. Street Context 2025-01, FactSet RMS 2025-09, Aiera 2026-11",4,https://www.bluematrix.com,wiki/vendors/bluematrix.md
 research-content,Sell-Side Research Aggregation & Research Management,,Bipsync,"Independent (Hudson Street Ventures-backed, 2022-01)",3,https://bipsync.com,wiki/vendors/bipsync.md
-research-content,Sell-Side Research Aggregation & Research Management,,ResearchPool,Acq. by Castine (2024-12),3,https://www.researchpool.com,wiki/vendors/researchpool.md
 research-content,Sell-Side Research Aggregation & Research Management,,Smartkarma,Independent,3,https://www.smartkarma.com,wiki/vendors/smartkarma.md
 research-content,Sell-Side Research Aggregation & Research Management,,Substantive Research,Acq. by Euronext (2024-09); folded into Commcise,3,https://www.substantiveresearch.com,wiki/vendors/substantive-research.md
 research-content,Sell-Side Research Aggregation & Research Management,,Dotadda,Independent,2,https://www.dotadda.io/,wiki/vendors/dotadda.md
 research-content,Sell-Side Research Aggregation & Research Management,,Integrity Research Associates,Independent (unverified),2,https://www.integrity-research.com,wiki/vendors/integrity-research-associates.md
 research-content,Sell-Side Research Aggregation & Research Management,,ONEaccess (Visible Alpha / S&P),Acq. by Visible Alpha (2017-01); now S&P Global; brand status unverified,2,https://visiblealpha.com,wiki/vendors/oneaccess.md
+research-content,Sell-Side Research Aggregation & Research Management,,ResearchPool,Acq. by Castine (2024-12),2,https://www.researchpool.com,wiki/vendors/researchpool.md
 research-content,Sell-Side Research Aggregation & Research Management,,RSRCHXchange (Liquidnet / TP ICAP),Acq. by Liquidnet (2019-05); Liquidnet acq. by TP ICAP (2021-03),2,https://www.liquidnet.com,wiki/vendors/rsrchxchange.md
-research-content,Sell-Side Research Aggregation & Research Management,,Street Contxt,Acq. by BlueMatrix (2025-01),2,https://www.bluematrix.com/blog/bluematrix-announces-strategic-acquisition-of-street-context,wiki/vendors/street-contxt.md
-research-content,Expert Networks & Expert-Call Transcripts,,GLG (Gerson Lehrman Group),Independent (private),5,https://glginsights.com/,wiki/vendors/glg.md
+research-content,Sell-Side Research Aggregation & Research Management,,Street Contxt,Acq. by BlueMatrix (2025-01),2,https://www.streetcontext.com,wiki/vendors/street-contxt.md
+research-content,Expert Networks & Expert-Call Transcripts,,GLG (Gerson Lehrman Group),Independent (private),5,https://glg.com/,wiki/vendors/glg.md
 research-content,Expert Networks & Expert-Call Transcripts,,AlphaSights,Independent (private),4,https://www.alphasights.com/,wiki/vendors/alphasights.md
+research-content,Expert Networks & Expert-Call Transcripts,,Coleman Research,Acq. by VisasQ (TSE: 4490) (2021-10),4,https://www.colemanrg.com/,wiki/vendors/coleman-research.md
 research-content,Expert Networks & Expert-Call Transcripts,,Guidepoint,Independent (private); ownership unverified,4,https://www.guidepoint.com/,wiki/vendors/guidepoint.md
 research-content,Expert Networks & Expert-Call Transcripts,,Tegus (AlphaSense),Acq. by AlphaSense (2024-07),4,https://www.tegus.com/,wiki/vendors/tegus.md
 research-content,Expert Networks & Expert-Call Transcripts,,Third Bridge (Forum),"PE-backed (Astorg minority, 2021-01; founders majority)",4,https://www.thirdbridge.com/,wiki/vendors/third-bridge.md
 research-content,Expert Networks & Expert-Call Transcripts,,Arbolus,Independent (VC-backed),3,https://www.arbolus.com/,wiki/vendors/arbolus.md
 research-content,Expert Networks & Expert-Call Transcripts,,Atheneum,"PE-backed (Guidepost Growth, 2021-08)",3,https://www.atheneum.ai/,wiki/vendors/atheneum.md
-research-content,Expert Networks & Expert-Call Transcripts,,Coleman Research,Acq. by VisasQ (TSE: 4490) (2021-10),3,https://www.colemanrg.com/,wiki/vendors/coleman-research.md
+research-content,Expert Networks & Expert-Call Transcripts,,Capvision,Independent (private); unverified,3,https://www.capvision.com/,wiki/vendors/capvision.md
 research-content,Expert Networks & Expert-Call Transcripts,,Dialectica,Independent (private); unverified,3,https://www.dialectica.io/,wiki/vendors/dialectica.md
-research-content,Expert Networks & Expert-Call Transcripts,,NewtonX,Independent (private),3,https://www.newtonx.com/,wiki/vendors/newtonx.md
-research-content,Expert Networks & Expert-Call Transcripts,,proSapient,Independent (private); unverified,3,https://www.prosapient.com/,wiki/vendors/prosapient.md
 research-content,Expert Networks & Expert-Call Transcripts,,Qualitate,Independent,3,https://qualitate.io/,wiki/vendors/qualitate.md
 research-content,Expert Networks & Expert-Call Transcripts,,Stream by AlphaSense,"Product of AlphaSense (acq. from Mosaic Research, 2021-10)",3,https://www.alpha-sense.com/,wiki/vendors/stream-by-alphasense.md
-research-content,Expert Networks & Expert-Call Transcripts,,Capvision,Independent (private); unverified,2,https://www.capvision.com/,wiki/vendors/capvision.md
 research-content,Expert Networks & Expert-Call Transcripts,,Inex One,Independent (private),2,https://inex.one/,wiki/vendors/inex-one.md
+research-content,Expert Networks & Expert-Call Transcripts,,NewtonX,Independent (private),2,https://www.newtonx.com/,wiki/vendors/newtonx.md
 research-content,Expert Networks & Expert-Call Transcripts,,Office Hours,Independent (private); unverified,2,https://www.officehours.com/,wiki/vendors/office-hours.md
+research-content,Expert Networks & Expert-Call Transcripts,,proSapient,Independent (private); unverified,2,https://www.prosapient.com/,wiki/vendors/prosapient.md
 research-content,Expert Networks & Expert-Call Transcripts,,Synquery,Independent,2,https://www.synquery.ai/,wiki/vendors/synquery.md
 research-content,Expert Networks & Expert-Call Transcripts,,Techspert,Independent (private); unverified,2,https://www.techspert.io/,wiki/vendors/techspert.md
-news-altdata,News & Sentiment Feeds,,Bloomberg Event-Driven Feeds,Product of Bloomberg L.P. (private),5,https://www.bloomberg.com/professional/,wiki/vendors/bloomberg-event-driven-feeds.md
-news-altdata,News & Sentiment Feeds,,Dow Jones Newswires / Factiva,Product of News Corp (Nasdaq: NWSA),5,https://www.dowjones.com/,wiki/vendors/dow-jones-newswires.md
-news-altdata,News & Sentiment Feeds,,FactSet StreetAccount,Product of FactSet (NYSE: FDS),5,https://www.factset.com/,wiki/vendors/factset-streetaccount.md
-news-altdata,News & Sentiment Feeds,,Reuters News via LSEG (Machine Readable News),Product of LSEG (LSE: LSEG),5,https://www.lseg.com/,wiki/vendors/reuters-news-via-lseg.md
-news-altdata,News & Sentiment Feeds,,Benzinga APIs,PE-backed (Beringer Capital majority),4,https://www.benzinga.com/apis,wiki/vendors/benzinga-apis.md
-news-altdata,News & Sentiment Feeds,,Dataminr,Independent (private),4,https://www.dataminr.com/,wiki/vendors/dataminr.md
+news-altdata,News & Sentiment Feeds,,Bloomberg Event-Driven Feeds,Product of Bloomberg L.P. (private),4,https://professional.bloomberg.com/products/data/enterprise-catalog/event-driven-feeds,wiki/vendors/bloomberg-event-driven-feeds.md
+news-altdata,News & Sentiment Feeds,,Dow Jones Newswires / Factiva,Product of News Corp (Nasdaq: NWSA),4,https://www.dowjones.com/,wiki/vendors/dow-jones-newswires.md
+news-altdata,News & Sentiment Feeds,,FactSet StreetAccount,Product of FactSet (NYSE: FDS),4,https://www.factset.com/,wiki/vendors/factset-streetaccount.md
+news-altdata,News & Sentiment Feeds,,RavenPack (BigData.com),Independent,4,https://www.ravenpack.com/,wiki/vendors/ravenpack.md
+news-altdata,News & Sentiment Feeds,,Reuters News via LSEG (Machine Readable News),Product of LSEG (LSE: LSEG),4,https://www.lseg.com/,wiki/vendors/reuters-news-via-lseg.md
 news-altdata,News & Sentiment Feeds,,Alexandria Technology,Independent (private),3,https://www.alexandriatechnology.com/,wiki/vendors/alexandria-technology.md
 news-altdata,News & Sentiment Feeds,,Amenity Analytics (Symphony),"Acquired by Symphony (2022-11-29, per Traders Magazine)",3,https://symphony.com/amenity-analytics/,wiki/vendors/amenity-analytics.md
-news-altdata,News & Sentiment Feeds,,Brain (Brain Sentiment Indicator),"Independent (Milan, Italy)",3,https://braincompany.co/,wiki/vendors/brain.md
+news-altdata,News & Sentiment Feeds,,Benzinga APIs,PE-backed (Beringer Capital majority),3,https://www.benzinga.com/apis,wiki/vendors/benzinga-apis.md
+news-altdata,News & Sentiment Feeds,,Dataminr,Independent (private),3,https://www.dataminr.com/,wiki/vendors/dataminr.md
+news-altdata,News & Sentiment Feeds,,Event Registry / NewsAPI.ai,Independent; unverified,3,https://newsapi.ai/,wiki/vendors/event-registry.md
 news-altdata,News & Sentiment Feeds,,MT Newswires,Independent (private); unverified,3,https://www.mtnewswires.com/,wiki/vendors/mt-newswires.md
-news-altdata,News & Sentiment Feeds,,RavenPack (BigData.com),Independent,3,https://www.ravenpack.com/,wiki/vendors/ravenpack.md
 news-altdata,News & Sentiment Feeds,,The Fly,Independent; unverified,3,https://thefly.com/,wiki/vendors/the-fly.md
 news-altdata,News & Sentiment Feeds,,Accern,Acq. by Wand AI (2025-02),2,https://www.accern.com/,wiki/vendors/accern.md
-news-altdata,News & Sentiment Feeds,,Event Registry / NewsAPI.ai,Independent; unverified,2,https://newsapi.ai/,wiki/vendors/event-registry.md
+news-altdata,News & Sentiment Feeds,,Brain (Brain Sentiment Indicator),"Independent (Milan, Italy)",2,https://braincompany.co/,wiki/vendors/brain.md
 news-altdata,News & Sentiment Feeds,,Marketaux,Independent; unverified,2,https://www.marketaux.com/,wiki/vendors/marketaux.md
 news-altdata,News & Sentiment Feeds,,NewsAPI.org,Independent; unverified,2,https://newsapi.org/,wiki/vendors/newsapi-org.md
 news-altdata,News & Sentiment Feeds,,Webz.io,Independent; unverified,2,https://webz.io/,wiki/vendors/webz-io.md
+news-altdata,Alternative Data,,YipitData,Independent,4,https://www.yipitdata.com/,wiki/vendors/yipitdata.md
 news-altdata,Alternative Data,,Exabel,Acquired by BattleFin Group (2024-12),3,https://www.exabel.com/,wiki/vendors/exabel.md
 news-altdata,Alternative Data,,M Science,"Subsidiary of Jefferies Financial Group Inc. (NYSE: JEF); acquired as ITG Investment Research (formerly Majestic Research) by Leucadia National Corp., May 2016, and rebranded M Science",3,https://www.mscience.com/,wiki/vendors/m-science.md
 news-altdata,Alternative Data,,Neudata,Independent,3,https://neudata.co/,wiki/vendors/neudata.md
 news-altdata,Alternative Data,,SafeGraph,Independent,3,https://www.safegraph.com/,wiki/vendors/safegraph.md
 news-altdata,Alternative Data,,Thinknum,Independent,3,https://www.thinknum.com/,wiki/vendors/thinknum.md
-news-altdata,Alternative Data,,YipitData,Independent,3,https://www.yipitdata.com/,wiki/vendors/yipitdata.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,Hebbia,Independent,4,https://www.hebbia.com/,wiki/vendors/hebbia.md
-ai-research-tools,Research / Q&A / Chat-Over-Docs,,Rogo,Independent,4,https://www.rogo.ai,wiki/vendors/rogo.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,Hudson Labs,Independent,3,https://www.hudson-labs.com/,wiki/vendors/hudson-labs.md
+ai-research-tools,Research / Q&A / Chat-Over-Docs,,Implied,Independent,3,https://implied.com,wiki/vendors/implied.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,Kensho,"Acquired by S&P Global (2018-03), operates as S&P Global's in-house AI unit",3,https://kensho.com,wiki/vendors/kensho.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,Kepler,Independent,3,https://kepler.ai,wiki/vendors/kepler.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,LinqAlpha,Independent,3,https://www.linqalpha.com,wiki/vendors/linqalpha.md
-ai-research-tools,Research / Q&A / Chat-Over-Docs,,Multiplier,Independent,3,https://www.multiplier.ai/,wiki/vendors/multiplier.md
-ai-research-tools,Research / Q&A / Chat-Over-Docs,,Pascal AI Labs,Independent,3,https://www.pascalailabs.com,wiki/vendors/pascal-ai-labs.md
-ai-research-tools,Research / Q&A / Chat-Over-Docs,,Pinegap,Independent,3,https://pinegap.ai,wiki/vendors/pinegap.md
-ai-research-tools,Research / Q&A / Chat-Over-Docs,,Sibli,Independent,3,https://sibli.ai,wiki/vendors/sibli.md
-ai-research-tools,Research / Q&A / Chat-Over-Docs,,Vantager (MSCI),"Survey write-in (no wiki page). Acq. by MSCI (2026-03-02, terms undisclosed)",3,https://www.msci.com/data-and-analytics/private-asset-solutions/ai-for-private-markets,wiki/vendors/vantager.md
+ai-research-tools,Research / Q&A / Chat-Over-Docs,,Rogo,Independent,3,https://rogo.com,wiki/vendors/rogo.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,CapRelay,Independent,2,https://www.caprelay.com/,wiki/vendors/caprelay.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,Compound,Independent,2,https://getcompound.ai/,wiki/vendors/compound.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,Finbar,Independent,2,https://finbar.com/,wiki/vendors/finbar.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,Fira,Independent,2,https://firaresearch.com/,wiki/vendors/fira.md
-ai-research-tools,Research / Q&A / Chat-Over-Docs,,Implied,Independent,2,https://implied.com,wiki/vendors/implied.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,Invesst,Independent,2,https://www.invesst.ai,wiki/vendors/invesst.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,Kshana,Independent,2,https://www.kshana.ai/,wiki/vendors/kshana.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,Machine Analyst,Independent,2,https://www.machineanalyst.com/,wiki/vendors/machine-analyst.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,Marvin Labs,Independent,2,https://www.marvin-labs.com,wiki/vendors/marvin-labs.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,Matterfact,Independent,2,https://www.matterfact.com/,wiki/vendors/matterfact.md
+ai-research-tools,Research / Q&A / Chat-Over-Docs,,Multiplier,Independent,2,https://www.multiplier.ai/,wiki/vendors/multiplier.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,Onwish,Independent,2,https://onwish.ai,wiki/vendors/onwish.md
+ai-research-tools,Research / Q&A / Chat-Over-Docs,,Pascal AI Labs,Independent,2,https://www.pascalailabs.com,wiki/vendors/pascal-ai-labs.md
+ai-research-tools,Research / Q&A / Chat-Over-Docs,,Pinegap,Independent,2,https://pinegap.ai,wiki/vendors/pinegap.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,Primer,Independent,2,https://www.primerapp.com/,wiki/vendors/primer.md
+ai-research-tools,Research / Q&A / Chat-Over-Docs,,Sibli,Independent,2,https://sibli.ai,wiki/vendors/sibli.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,StockInsights AI,Independent,2,https://www.stockinsights.ai/,wiki/vendors/stockinsights-ai.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,Tenzing Memo,Independent,2,https://tenzingmemo.com,wiki/vendors/tenzing-memo.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,Tornado AI,Independent,2,https://tornado.com/,wiki/vendors/tornado-ai.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,Trata,Independent,2,https://www.trata.com,wiki/vendors/trata.md
+ai-research-tools,Research / Q&A / Chat-Over-Docs,,Vantager (MSCI),"Survey write-in (no wiki page). Acq. by MSCI (2026-03-02, terms undisclosed)",2,https://www.msci.com/data-and-analytics/private-asset-solutions/ai-for-private-markets,wiki/vendors/vantager.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,Plux,"Acquired by Rogo (2026, exact date unverified)",1,https://plux.ai/,wiki/vendors/plux.md
 ai-research-tools,Research / Q&A / Chat-Over-Docs,,ValuWiki,Independent,1,https://www.valuwiki.com,wiki/vendors/valuwiki.md
-ai-research-tools,Investment-Management Agent Platforms,,Canary Data,Independent,4,https://canarydata.ai/,wiki/vendors/canary-data.md
 ai-research-tools,Investment-Management Agent Platforms,,Auquan,Independent,3,https://www.auquan.com/,wiki/vendors/auquan.md
 ai-research-tools,Investment-Management Agent Platforms,,BlueFlame AI,Acq. by Datasite (2025-07),3,https://www.blueflame.ai/,wiki/vendors/blueflame-ai.md
+ai-research-tools,Investment-Management Agent Platforms,,Canary Data,Independent,3,https://canarydata.ai/,wiki/vendors/canary-data.md
 ai-research-tools,Investment-Management Agent Platforms,,Farsight AI,Independent,3,https://www.farsight-ai.com/,wiki/vendors/farsight-ai.md
 ai-research-tools,Investment-Management Agent Platforms,,Finster AI,Independent,3,https://www.finster.ai/,wiki/vendors/finster-ai.md
 ai-research-tools,Investment-Management Agent Platforms,,Menos AI,Independent,3,https://menosai.com,wiki/vendors/menos-ai.md
 ai-research-tools,Investment-Management Agent Platforms,,Portrait Analytics,Independent,3,https://www.portraitresearch.com/,wiki/vendors/portrait-analytics.md
 ai-research-tools,Investment-Management Agent Platforms,,Samaya AI,Independent,3,https://www.samaya.ai/,wiki/vendors/samaya-ai.md
-ai-research-tools,Investment-Management Agent Platforms,,Wokelo,Independent,3,https://www.wokelo.ai/,wiki/vendors/wokelo.md
 ai-research-tools,Investment-Management Agent Platforms,,Bynd,Independent,2,https://www.bynd.ai/,wiki/vendors/bynd.md
 ai-research-tools,Investment-Management Agent Platforms,,Clifton AI,Independent,2,https://cliftonai.com/,wiki/vendors/clifton-ai.md
 ai-research-tools,Investment-Management Agent Platforms,,Deep Insight Labs,Independent,2,https://deepinsightlabs.ai/,wiki/vendors/deep-insight-labs.md
 ai-research-tools,Investment-Management Agent Platforms,,DeepVest,Independent,2,https://www.deepvest.ai/,wiki/vendors/deepvest.md
-ai-research-tools,Due Diligence & Data-Room Agents,,Carta,Survey write-in (no wiki page). Independent (private),4,https://carta.com,wiki/vendors/carta.md
+ai-research-tools,Investment-Management Agent Platforms,,Wokelo,Independent,2,https://www.wokelo.ai/,wiki/vendors/wokelo.md
 ai-research-tools,Due Diligence & Data-Room Agents,,Anduin,Survey write-in (no wiki page). Independent,3,https://www.anduintransact.com,wiki/vendors/anduin.md
-ai-research-tools,Due Diligence & Data-Room Agents,,Keye,Independent,3,https://www.keye.co/,wiki/vendors/keye.md
+ai-research-tools,Due Diligence & Data-Room Agents,,Ansarada,"Acquired by Datasite (CapVest-backed); scheme announced 2024-02-13, completed 2024-08-28, ~A$236-240M. Ansarada brand retained; ESG/GRC/Board businesses carved out to co-founder Sam Riley.",3,https://www.ansarada.com/,wiki/vendors/ansarada.md
+ai-research-tools,Due Diligence & Data-Room Agents,,Datasite,"Portfolio company of CapVest Partners (agreement 2020-10, deal closed 2021)",3,https://www.datasite.com/,wiki/vendors/datasite.md
 ai-research-tools,Due Diligence & Data-Room Agents,,Toltiq,Independent,3,https://toltiq.com/,wiki/vendors/toltiq.md
-ai-research-tools,Due Diligence & Data-Room Agents,,Ansarada,"Acquired by Datasite (CapVest-backed); scheme announced 2024-02-13, completed 2024-08-28, ~A$236-240M. Ansarada brand retained; ESG/GRC/Board businesses carved out to co-founder Sam Riley.",2,https://www.ansarada.com/,wiki/vendors/ansarada.md
-ai-research-tools,Due Diligence & Data-Room Agents,,Datasite,"Portfolio company of CapVest Partners (agreement 2020-10, deal closed 2021)",2,https://www.datasite.com/,wiki/vendors/datasite.md
+ai-research-tools,Due Diligence & Data-Room Agents,,Carta,Survey write-in (no wiki page). Independent (private),2,https://carta.com,wiki/vendors/carta.md
 ai-research-tools,Due Diligence & Data-Room Agents,,Finpilot,Independent,2,https://www.finpilot.ai/,wiki/vendors/finpilot.md
+ai-research-tools,Due Diligence & Data-Room Agents,,Keye,Independent,2,https://www.keye.co/,wiki/vendors/keye.md
 ai-research-tools,Due Diligence & Data-Room Agents,,Rivanna,Acquired by Rogo (date unverified),2,https://www.rivanna.ai/,wiki/vendors/rivanna.md
