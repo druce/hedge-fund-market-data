@@ -7,7 +7,7 @@ reason. Every row of `raw/seeds/survey-market-data.csv` gets a page (curator dec
 | Entry | Seed file | Reason |
 |---|---|---|
 | "crypto-related stuff" (generic) | raw/seeds/marketdata-README.md | Not a named vendor; crypto-native data feeds are not sheet rows. Revisit via wiki-discover if the curator wants a crypto category. |
-| IEX Cloud | raw/seeds/marketdata-README.md | Not a sheet row. Operating status to verify (Phase 7) before this line is finalized. |
+| IEX Cloud | raw/seeds/marketdata-README.md | Not a sheet row, and defunct: IEX Group retired the IEX Cloud data API on 2024-08-31 (announced 2024-05-31); a reported last-minute purchase of its assets by former staff revived no service found in sources ([source](raw/sources/2026-12-11-iex-cloud-shutdown.md)). |
 | Dow Jones Risk & Compliance | Phase 7 parent research (news-corp page), 2026-12-11 | Compliance / KYC tooling — out of scope (CLAUDE.md §Scope). |
 | With Intelligence | Phase 7 parent research (sp-global page), 2026-12-11 | Allocator and fundraising intelligence (investor relations, not front-office research); S&P acquisition (2025-11) also unsourced. |
 | CRISIL | Phase 7 parent research (sp-global page), 2026-12-11 | India-focused ratings/research arm of S&P; thin hedge-fund front-office relevance and ownership share unsourced. Revisit on request. |

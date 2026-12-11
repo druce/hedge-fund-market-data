@@ -311,13 +311,12 @@ Each item is detailed on the named page's `## Flags`; this list tracks only what
   Kpler–Sixth Street minority (completed 2026-11-20), Energy Aspects *acquired* Kayrros (closed
   2026-05-21), Vantager→MSCI (2026-03-02), Plux→Rogo (2026-03-23), S3 on Bloomberg Data License
   (2025-09-16), S&P product URLs (CDS, loan, evaluated bond pricing pages found), SolveBlock = SOLVE.
-- 37 seed Flag/Note cells said "unverified": each became a page Flag; pages now carry sourced
-  ownership notes, but the CSV `Flag / Note` cells are curated and not yet refreshed (Phase 9).
+- 37 seed Flag/Note cells said "unverified": each became a page Flag. The CSV `Flag / Note`
+  column was rewritten from page `status` + `ownership_note` on 2026-12-11 (still curated after that).
 - `research-qa` (29) stays over the < 20 guideline as one category by curator choice; review
   subcategory balance (Phase 7 proposals in log.md).
-- `raw/seeds/marketdata-README.md`: **IEX Cloud** (not on the sheet) still needs a status check
-  before its out-of-scope.md line is final. Stocksera's site now redirects to a for-sale page
-  (page rated 1).
+- `raw/seeds/marketdata-README.md`: **IEX Cloud** resolved 2026-12-11 (shut down 2024-08-31;
+  out-of-scope.md line final). Stocksera's site now redirects to a for-sale page (page rated 1).
 ---
 
 ## Lessons inherited from the sibling aisurvey wiki (descriptive)
