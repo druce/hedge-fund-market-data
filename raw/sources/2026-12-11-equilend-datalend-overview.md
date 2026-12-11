@@ -1,0 +1,10 @@
+URL: https://www.aap.com.au/aapreleases/cision20250102ae88057 ; https://equilend.com/ ; https://www.waterstechnology.com/management-strategy/2233440/equilend-launches-datalend-securities-finance-data-division ; https://equilend.com/press-releases/introducing-new-global-securities-finance-data-provider-datalend/
+Retrieved: 2026-12-11
+Good for: what DataLend is, launch history, scale figures, EquiLend client base
+
+- EquiLend press release (2025-01-02, via AAP/Cision): global securities lending revenue for lenders fell to $9.64B in 2024 (-10.3% from $10.74B in 2023), "according to DataLend, the market data service of fintech EquiLend". Equity lending -13%; sovereign debt revenue +8%; corporate debt -21%.
+- Search summary of the same release: DataLend tracks daily movements across 200,000+ securities, $35T lendable and $2.6T on loan (EquiLend's own figures; later EquiLend blurbs cite $50T and $3.8T, 222,000+ securities; differing dates/scope).
+- equilend.com home page (2026-12-11): lists DataLend under "Data & Insights"; "$52T+ in lendable data"; 250+ client firms (agent lenders, retail brokers, prime brokers, asset managers, hedge funds, wealth managers, corporates); integration layer described as APIs, adapters and MCPs (not specific to DataLend). DataLend page itself carries no description.
+- EquiLend press release dated 2012-06-20: announced DataLend as a new market data provider for global securities finance; beta testing, go-live expected later that year. CEO Brian Lamb quoted.
+- WatersTechnology, 2013-01-02: DataLend datafeed and UI first developed late 2011; EquiLend shareholders are ten financial institutions; data from the largest players in securities finance. Offers data dashboard, security search, daily inventory report, daily variance by organization, aggregate security list, beneficial owner reporting, and DataTrack watchlists of "on-loan" metrics. No customers named.
+- A third-party profile (search result, not opened) says DataLend requires clients to contribute their own transaction data (give-to-get); not confirmed in a primary source.

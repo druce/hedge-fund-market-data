@@ -1,0 +1,7 @@
+URL: https://equilend.com/insight/press-releases/equilend-acquires-finadium-expanding-presence-in-securities-finance-research-consulting/ ; https://www.privateequityinternational.com/wcas-acquires-fintech-firm-equilend
+Retrieved: 2026-12-11
+Good for: EquiLend ownership (WCAS) and the Finadium acquisition
+
+- EquiLend press release, 2026-05-12 (New York): EquiLend "has acquired" Finadium, a research and consultancy firm for securities finance, repo, collateral and capital markets infrastructure. Finadium operates as an independent subsidiary with editorially independent research; Josh Galper continues to lead it. Price not disclosed. Release uses completed language ("has acquired"); no closing conditions stated on the page. Boilerplate: EquiLend offers Trading, Workflow Automation, Data & Insights and Digital Solutions for securities finance; over $55T notional transacted on its platform. The page does not name EquiLend's owners.
+- Private Equity International / PE Hub, 2024-01-19: Welsh, Carson, Anderson & Stowe (WCAS) acquired EquiLend; stake size not stated; no financial terms disclosed; WCAS also investing an additional $200M to fund growth initiatives and acquisitions.
+- Search results (not opened) list a Reed Smith note on representing EquiLend in the Finadium deal, and one outlet describing the deal as subject to regulatory approvals; closing status is contested across secondary sources, the EquiLend release reads as completed.

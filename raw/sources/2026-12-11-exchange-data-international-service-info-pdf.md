@@ -1,0 +1,6 @@
+URL: https://www.sifma.org/wp-content/uploads/2019/09/EDI-Company-Service-Information-v14.9.pdf
+Retrieved: 2026-12-11
+Good for: delivery formats, product list, PIT field, ISO 9001, offices (document dated 2019-08-22; treat as dated).
+
+EDI "General Company Overview" v14.9 (PDF created 2019-08-22): "more than 20 years of experience"; products Worldwide Corporate Actions, Worldwide Fixed Income, Security Reference File, Worldwide End-of-Day Prices; recently added economic data (African Economic Data, Economic Indicator Service, Global Economic Data). ISO 9001 certified. "Headquartered in United Kingdom, we have staff in Canada, India, Morocco, South Africa and United States." Security Reference File field list includes "Point In Time (PIT)". Other services: Woodseer dividend forecasting, US Bankruptcy Data (partnership; available via FTP, API, flat files), Fixed Income evaluated pricing, FX feed, derivatives reference and short interest.
+Data Delivery section: formats tab separated, fixed width, XML, CSV, ISO 15022 MT 564 & 568, email notifications. Files available to subscribers at end of each business day or 3 times a day through FTP (ftp.exchange-data.net primary, ftp.exchange-data.com backup); end-of-day prices released as official closes are published; full refresh on request; web interface with per-client login and daily emails.

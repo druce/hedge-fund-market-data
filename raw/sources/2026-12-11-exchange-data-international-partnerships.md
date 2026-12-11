@@ -1,0 +1,8 @@
+URL: https://www.prnewswire.com/news-releases/code-willing-partners-with-edi-to-revolutionize-data-workflows-for-hedge-funds-and-asset-managers-302355440.html ; https://financefeeds.com/exchange-data-international-adds-market-data-suite-to-snowflake-marketplace/ ; https://www.cbinsights.com/company/exchange-data-international (via search snippet only)
+Retrieved: 2026-12-11
+Good for: buy-side-facing partnerships, Snowflake Marketplace listing, CEO name, ownership contradiction.
+
+Code Willing press release (PR Newswire, 2025-01-21): Code Willing and EDI partner to launch Code Willing's CWIQ platform; EDI reference, corporate actions and pricing data mapped into CWIQ as a front-office security master for hedge funds and asset managers (Code Willing's audience; no EDI customer named). Quote from Jonathan Bloch, CEO of EDI. No ownership statement.
+FinanceFeeds (2025-01-29): EDI added 21 data products to Snowflake Marketplace (datasets not individually named in the article); quotes Bloch and Snowflake's Kieran Kennedy.
+Other search-result headlines (not opened): EDI integration with Athena OMS from United Fintech (2025-03-27); "Best Corporate Actions Data Provider USA 2025" award (unsourced snippet).
+Ownership: a search snippet attributed to CB Insights lists EDI's stage as "Acquired" (by Information Publishing, January 1995), and UK aggregator Endole lists Information Publishing Plc as a person with significant control. CB Insights returned 403 and was not opened. EDI's own materials describe it as an independent company founded 1994 by Jonathan Bloch (founder detail from search snippet of a-teaminsight interview, not opened).

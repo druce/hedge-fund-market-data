@@ -1,0 +1,8 @@
+URL: https://www.openfigi.com/about ; https://www.openfigi.com/api ; https://www.openfigi.com/api/documentation
+Retrieved: 2026-12-11
+Good for: what FIGI/OpenFIGI is, Bloomberg and OMG roles, licence, API free tier, rate limits, endpoints.
+
+(Extracted via fetch summaries.)
+- /about: OpenFIGI is the website for the Financial Instrument Global Identifier (FIGI), "an established global standard". Bloomberg is named as Registration Authority; the Object Management Group (OMG), an international nonprofit, as the standards body. FIGI is a 12-character alphanumeric randomly generated ID linked to instrument metadata; once assigned it does not change; retired IDs are never reused. "The MIT Open Source declaration is embedded in the standard." Coverage: hundreds of millions of active and inactive instruments, all global asset classes, including loans, cryptocurrencies, exchange pairs, futures, options. Cost not stated on page.
+- /api: mapping API (third-party identifiers to FIGI) and search API; "The API is free to use without daily, weekly or monthly limitations." A free API key from the sign-up page raises limits; examples in the OpenFIGI/api-examples GitHub repo.
+- /api/documentation: base api.openfigi.com; key sent in X-OPENFIGI-APIKEY header. Limits per 60 seconds, per key or per IP without a key: mapping 25 req/min without key vs 250 with; 10 jobs per mapping request without key vs 100 with; search/filter 5 req/min without vs 20 with. Mapping 15,000 results per job; search/filter max 15,000 results, 100 per page. Endpoints v3: POST /v3/mapping, GET /v3/mapping/values/:key, POST /v3/search, POST /v3/filter, GET /schema (OpenAPI). Terms of Service text not on the page (linked only; not read).

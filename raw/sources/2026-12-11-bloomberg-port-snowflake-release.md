@@ -1,0 +1,5 @@
+URL: https://www.prnewswire.com/news-releases/bloomberg-announces-port-enterprise-data-delivery-to-snowflake-with-data-license-plus-dl-302321571.html
+Retrieved: 2026-12-11
+Good for: PORT Enterprise delivery to Snowflake via Data License Plus; client count (600+ as of 2024-12); Bloomberg's PORT leadership.
+
+Bloomberg L.P. release, 2024-12-04 (New York). PORT Enterprise clients can receive their portfolio analytics data in Snowflake through the existing integration between Data License Plus (DL+) and the Snowflake AI Data Cloud, as part of regularly scheduled overnight reporting. Clients can combine other Bloomberg datasets (pricing, reference, ESG) with portfolio analytics in Snowflake. The offering is for mutual clients of PORT Enterprise and Snowflake. "PORT Enterprise has more than 600 clients." Quote from Josef Kirkland, Global Head Portfolio & Risk Analytics: DL+ delivery of PORT Enterprise datasets to Snowflake "enables our customers to benefit from modeled data". (Close paraphrase of a fetch summary; full text not reproduced.)
