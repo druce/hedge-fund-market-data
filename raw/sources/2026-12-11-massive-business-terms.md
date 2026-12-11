@@ -1,0 +1,7 @@
+URL: https://massive.com/legal/businesses-terms-of-service (index: https://massive.com/legal/terms)
+Retrieved: 2026-12-11
+Good for: redistribution, display/non-display, derived data, AI use terms
+
+Terms index: three documents (Website ToS; Individuals ToS for "personal, individual, and non-business use"; Businesses ToS for "individual, business, or commercial use" of Business Use products).
+
+Businesses ToS (fetched summary): licence is for internal business purposes, display to Authorized/Edge Users, and creating derivatives (s2.2). No redistribution, sublicensing or resale (s6.1(d)); no building a feed/API that substitutes for Massive (s6.1(e)); display may not be a data feed, file or systematic machine-readable delivery. Derived works, analyses and models may be used and distributed for lawful business purposes provided they do not contain Information (s2.2(c)). May not create indices, benchmarks, NAVs, investment products or strategies unless licensed (s6.1(f)). AI: may not use Information to "train, fine-tune, or distill" any ML/AI model unless an Order Form expressly permits it, and may not let an AI tool use it for its own purposes (s6.1(j)); Information given to AI tools stays subject to the Agreement (s2.6); customer responsible for purchases by AI agents using its credentials (s3(b)). Third-party data (exchanges, Benzinga, etc.) may not be further disseminated except as providers authorise (s2.5).

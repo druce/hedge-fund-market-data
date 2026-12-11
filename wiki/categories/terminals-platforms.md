@@ -15,18 +15,18 @@ Desktop terminals and enterprise data platforms that bundle prices, fundamentals
 
 | Vendor | One-liner | Status | Direct? | Via | Rating |
 |---|---|---|---|---|---|
-| [Bloomberg Terminal](../vendors/bloomberg-terminal.md) | unverified | unverified | unverified | — | 5 |
-| [FactSet](../vendors/factset.md) | unverified | unverified | unverified | — | 5 |
-| [ICE Data Services](../vendors/ice-data-services.md) | unverified | unverified | unverified | — | 5 |
-| [LSEG Workspace](../vendors/lseg-workspace.md) | unverified | unverified | unverified | — | 5 |
-| [S&P Capital IQ Pro](../vendors/sp-capital-iq-pro.md) | unverified | unverified | unverified | — | 5 |
-| [Morningstar Direct](../vendors/morningstar-direct.md) | unverified | unverified | unverified | — | 4 |
-| [Nasdaq Data Link](../vendors/nasdaq-data-link.md) | unverified | unverified | unverified | — | 4 |
-| [Preqin](../vendors/preqin.md) | unverified | unverified | unverified | — | 4 |
-| [Koyfin](../vendors/koyfin.md) | unverified | unverified | unverified | — | 3 |
-| [OpenBB](../vendors/openbb.md) | unverified | unverified | unverified | — | 3 |
-| [YCharts](../vendors/ycharts.md) | unverified | unverified | unverified | — | 3 |
-| [TIKR](../vendors/tikr.md) | unverified | unverified | unverified | — | 2 |
+| [Bloomberg Terminal](../vendors/bloomberg-terminal.md) | Desktop financial workstation combining market data, news, research, analytics, messaging and execution for… | subsidiary | true | — | 5 |
+| [FactSet](../vendors/factset.md) | Multi-asset financial data and analytics platform, sold as a desktop/mobile workstation, portfolio analytics,… | public | true | [Snowflake Marketplace](../vendors/snowflake-marketplace.md) | 5 |
+| [ICE Data Services](../vendors/ice-data-services.md) | Enterprise market-data, evaluated-pricing, indices and reference-data business of Intercontinental Exchange,… | subsidiary | unverified | — | 5 |
+| [LSEG Workspace](../vendors/lseg-workspace.md) | Desktop, web and mobile financial-data terminal from LSEG that replaced the Refinitiv Eikon product | subsidiary | true | — | 5 |
+| [Morningstar Direct](../vendors/morningstar-direct.md) | Fund, ETF and manager research and analytics platform from Morningstar, used by asset managers and allocators… | subsidiary | true | — | 4 |
+| [Nasdaq Data Link](../vendors/nasdaq-data-link.md) | Data marketplace and delivery platform from Nasdaq for financial, economic and alternative datasets, built on… | subsidiary | true | — | 4 |
+| [Preqin](../vendors/preqin.md) | Private-markets data and research platform covering private equity, venture capital, private credit, real… | acquired | true | — | 4 |
+| [S&P Capital IQ Pro](../vendors/sp-capital-iq-pro.md) | Desktop research platform and data front end from S&P Global Market Intelligence, combining company… | subsidiary | unverified | — | 4 |
+| [Koyfin](../vendors/koyfin.md) | Browser-based investment research and charting platform for equities, ETFs and macro data, sold by tiered… | independent | unverified | — | 3 |
+| [OpenBB](../vendors/openbb.md) | Open-source financial data-integration layer plus a commercial analyst workspace and AI agents, aimed at… | independent | true | — | 3 |
+| [YCharts](../vendors/ycharts.md) | Cloud investment research, charting and client-proposal platform aimed at RIAs, wealth managers,… | pe-owned | true | — | 3 |
+| [TIKR](../vendors/tikr.md) | Browser-based stock research platform (TIKR Terminal) for screening, financials, estimates, transcripts and… | independent | unverified | — | 2 |
 
 ## Aggregator vs direct
 

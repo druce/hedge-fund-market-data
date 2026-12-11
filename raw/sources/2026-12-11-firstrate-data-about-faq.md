@@ -1,0 +1,7 @@
+URL: https://firstratedata.com/about/firstrate-data ; https://firstratedata.com/about/faq
+Retrieved: 2026-12-11
+Good for: company facts, funding, pricing model, updates, data sources, API
+
+About page: "founded in Chicago in 2017 by two traders". Since Covid "100% remote team", staff split between US and Europe. Self-funded until early 2023, then "a small institutional financing round from a family office and a seed-stage venture fund" (amount not stated). No customers named. "we do not provide any live or streaming data"; "we update all datasets at the end of each trading day." Bundle listings: Stocks Complete 10,000+ tickers; ETF Complete 5000+; Historical Options Data Bundle 5800+; US Indices 115; FX Majors 70 crosses; Futures Most Active 130; Crypto Most Active 50.
+
+FAQ: purchases are one-time payments including full history to date and one month of free daily updates. Optional update subscriptions about $99 per year per ticker, or $59 to $119 per month per bundle. Prices fixed, no discounts. Updates after each trading day, usually by about 11:30pm US Eastern; options a few hours later; crypto daily. Data comes directly from exchanges where possible, enterprise data vendors for delisted tickers; options from the CBOE feed; FX aggregated from four major money-center banks. Stocks/ETFs: unadjusted, split-only, split+dividend adjusted files. Futures: ratio- and absolute-adjusted continuous series. API available for bundles only, no rate limits stated. License perpetual.

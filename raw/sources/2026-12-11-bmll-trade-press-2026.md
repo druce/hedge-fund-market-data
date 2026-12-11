@@ -1,0 +1,7 @@
+URL: https://www.financemagnates.com/executives/moves/bmll-adds-nine-hires-in-commercial-and-engineering-push-under-nordic-capital/ ; https://www.financemagnates.com/institutional-forex/bmll-plugs-historical-order-book-data-into-databricks-as-delivery-channels-multiply/
+Retrieved: 2026-12-11
+Good for: post-deal ownership wording, delivery channels, hedge-fund sales push (Finance Magnates, April 2026)
+
+2026-04-21: Nordic Capital "acquired it last October"; calls it BMLL's "new private equity owner"; no separate closing date. Nine hires incl. Mo Badlani, US senior sales director for hedge funds (from Lightkeeper), Nick Haydon senior sales director enterprise (from LSEG). Earlier 2026: APAC sales head (Jan), US listed derivatives sales (Feb). Quant teams at banks, asset managers and hedge funds want standardised historical datasets for AI and strategy testing. No customers named. Delivery: Snowflake Marketplace, AWS S3, Databricks, API, SFTP. Partnerships with Tradefeedr and Features Analytics.
+
+2026-04-15: BMLL datasets can be loaded into customers' Databricks environments; BMLL built marketplace notebooks for evaluation; uses: TCA, surveillance, execution analysis, backtesting, strategy development. Pricing not disclosed; initial users include large investment managers, unnamed. Other channels: Snowflake Marketplace (early 2024, three datasets, "first phase"), kdb+ via a 2024 INQDATA partnership, API, SFTP, S3. Level 3/2/1 data, 100+ venues, equities, ETFs, futures, US equity options.

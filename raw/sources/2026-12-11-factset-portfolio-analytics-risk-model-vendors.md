@@ -1,0 +1,6 @@
+URL: https://insight.factset.com/choosing-a-risk-model (FactSet Insight, dated 2012-10-03); plus search-result summary of FactSet multi-asset-class risk brochure (go.factset.com brochure URLs returned 404 or unreadable; brochure content is search-summary only, unverified)
+Retrieved: 2026-12-11
+Good for: which third-party risk model vendors were offered on FactSet (2012); FactSet proprietary multi-asset model (leads)
+
+- FactSet Insight 2012-10-03: the platform offered five equity risk-model vendors: R-Squared, Northfield, SUNGARD-APT, Axioma, MSCI-Barra, with hundreds of models, statistical or parametric. Multi-asset class risk estimation available from R-Squared/FactSet, Barra, APT and Northfield. Author: "there is no 'right' model". Article is 14 years old; current lineup not confirmed by this source.
+- Search summary only (unverified): FactSet brochure says equity portfolios can be analysed with Axioma, Barra and Northfield models; a proprietary multi-asset class risk model suite covers equity, fixed income, currency and commodity; Monte Carlo model covers over 50,000 global equities and includes hedge funds, private equity and real estate where holdings transparency allows; forecast horizons from one day to two months.

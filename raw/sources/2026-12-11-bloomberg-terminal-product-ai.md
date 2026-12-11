@@ -1,0 +1,7 @@
+URL: https://professional.bloomberg.com/products/bloomberg-terminal/ ; https://professional.bloomberg.com/products/bloomberg-terminal/ai/
+Retrieved: 2026-12-11
+Good for: Bloomberg's own description of what the Terminal contains and its AI features (ASKB, Enterprise MCP).
+
+Terminal page: coverage spans "markets, industries, companies & securities across all asset classes"; proprietary and third-party research; portfolio and risk analytics; news; Instant Bloomberg (IB) messaging on desktop and mobile; "integrated execution & order management solutions" with pre- and post-trade analytics. ASKB is "a conversational AI interface that complements your existing Terminal workflows." The page links to an "API Library"; it does not state pricing or mention an Excel add-in.
+
+AI page: "securely connects content from across the Terminal with your firm's own sources." Earnings analysis with "AI-generated bullish and bearish takeaways"; "AI-powered summaries on stories from more than 30,000 sources"; BQuant Assistant, a "domain-grounded conversational coding agent" for BQuant Desktop and Enterprise; Enterprise MCP connects a firm's enterprise AI applications to Bloomberg data through "a standardized MCP interface." Draws on "hundreds of millions of documents" incl. transcripts, sell-side research, news. Firm-specific inputs can include proprietary research, internal documents and IB chat market color. Responses carry attribution and links. The page contains no statement on whether client data is used to train models or on LLM-use licence terms.

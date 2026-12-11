@@ -1,0 +1,7 @@
+URL: https://www.tickdata.com/ (and https://tickdata.com/product/us-equities)
+Retrieved: 2026-12-11
+Good for: products, coverage, history start dates, delivery, ownership line
+
+Homepage: Tick Data provides "clean, research-ready, global historical intraday data": quote and trade history from markets across the Americas, Europe, Africa, Asia and Australia. Asset classes listed: equities, futures, options, forex, cash indices. Delivery: TickWrite 7 (software on Windows or Linux, local or cloud), TickWrite Web (browser), TickAPI (data-on-demand web service built on TickWrite), Deep History Data (files delivered locally or in the cloud). TickWrite offered "for over 20 years". Audience named: traders, analysts, academic researchers; no clients listed. Tick Data is a subsidiary of OneMarketData, LLC, which created OneTick. Tick Data, LLC, Hoboken NJ.
+
+US equities product page: all US equities on NYSE, AMEX, NASDAQ and other CTA participants, including inactive symbols (avoids survivorship bias). Tick-by-tick Level I quotes and trades from 1993-01-01; tick-by-tick NBBO quotes and one-minute quote bars from 2004-01-01. Microsecond timestamps since 2015-09-01 (milliseconds before); nanoseconds for NASDAQ issues since 2016-10-24. Optional adjustment for splits, dividends, spin-offs; Ticker Mapping links symbols across changes. Delivery: zipped comma-delimited ASCII files, one per company per day; daily update subscription. Pricing not published on the pages fetched.

@@ -1,0 +1,7 @@
+URL: https://dxfeed.com/market-data/ (and https://dxfeed.com/)
+Retrieved: 2026-12-11
+Good for: products, asset classes, coverage, delivery/API options, pricing approach
+
+dxFeed home page: "dxFeed delivers financial market data and services to buy- and sell-side institutions in the global financial industry." Products: market data, reference data (fundamentals, corporate actions, trading schedules), data analytics (options analytics, Greeks and implied volatility, market indicators). Home-page logos: TD, TastyTrade, Peak6, Extrade, Benzinga. Footer: "Devexperts and dxFeed belong to dxFeed Solutions IE Limited or its affiliates."
+
+Market Data page: data services = real-time and delayed, historical (Historical Data Services, Historical Data Lake, Market Replay), aggregated data, ORCS multidimensional aggregation, news feed. Asset classes: equities & ETFs, futures, options, indices, fixed income, forex, cryptocurrencies, spot. Coverage: US, Canada, EU, Turkey, APAC, Brazil, Australia, global. Described as "a fully managed ticker plant, sourcing and storing direct market data feeds"; streaming tick-by-tick consolidated data with "very low latency" (no figures). APIs: Java, C and .NET, JavaScript and REST, Python, FIX; dxLink as infrastructure-as-a-service. Also solutions (index management, SummerFox AI market intelligence, SEC Rule 6c-11 solution) and apps (Radar, Options Scanner, dxScript). No prices listed: "Buy data", "Contact Sales", "Demo".

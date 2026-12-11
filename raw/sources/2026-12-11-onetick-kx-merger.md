@@ -1,0 +1,6 @@
+URL: https://www.onetick.com/kx-and-onetick-merge-to-unite-capital-markets-data-analytics-ai-and-surveillance-on-one-platform
+Retrieved: 2026-12-11
+Good for: KX–OneMarketData merger (dated 2025-09-15), leadership, TA Associates context, Tick Data lineage, named customer quote.
+
+Press release datelined New York, 2025-09-15. KX "has merged" with OneMarketData, LLC, owner of OneTick. Combined company led by KX CEO Ashok Reddy; OneTick founder Leonid Frants becomes Strategic Advisor for the transition. Hythem El-Nazer, Co-Managing Partner of TA and KX Board Chairman, refers to "TA's acquisition of KX in July" (2025). Citadel Securities CTO Josh Woods is quoted in support. OneTick described as time-series data management, real-time event processing, out-of-the-box front-office analytics, surveillance and regulatory solutions. Combined offering: one platform for capital markets data, analytics, AI and surveillance. No separate closing date or conditions given; release says "has merged". OneMarketData's historical intraday equities, futures and reference data come from Tick Data, LLC, acquired in 2015.
+Corroboration in search results: Business Wire (20250915723209), TA Associates site, a-teaminsight, Fintech Times carry the same announcement.

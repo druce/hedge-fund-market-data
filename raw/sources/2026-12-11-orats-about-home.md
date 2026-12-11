@@ -1,0 +1,6 @@
+URL: https://orats.com/ and https://orats.com/about
+Retrieved: 2026-12-11
+Good for: founding, history, founder, customer claims, products
+
+About page: Option Research & Technology Services formed 2001; Matt Amberson (Founder & Principal) started as a CBOE market maker in 1993. Timeline: 2001 SMV (Smoothed Market Values) designed; 2005 core SMV data offered as product; 2010 data APIs and client backtesting; 2017 Wheel backtesting platform; 2019 SMV enhanced with forward vols/skew; 2022 Dashboard; 2023 broker integrations and backtest finder. HQ and ownership not stated. Company says it has served "thousands of retail traders, hedge funds, and institutional clients" since 2001. No client organizations named.
+Homepage: about 6,000 US symbols, history to 2007. Trading Tools $99/month (Intraday Backtester with 1-minute data from Oct 2020, AI agent Otto, optimizer, scanners). Data API from $199/month. Near-EOD historical file (snapshot 14 minutes before close) since 2007, $599 one-time; 1-minute intraday history since August 2020; hard-drive delivery of intraday history. Broker integrations: Interactive Brokers, Tradier, TradeStation. Claims "trusted by thousands of advanced options traders, hedge funds, and institutions"; no hedge fund named.

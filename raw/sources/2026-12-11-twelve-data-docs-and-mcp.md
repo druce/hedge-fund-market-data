@@ -1,0 +1,11 @@
+URL: https://twelvedata.com/docs ; https://twelvedata.com/llms.txt ; https://twelvedata.com/about ; https://pypi.org/project/mcp-server-twelve-data/
+Retrieved: 2026-12-11
+Good for: delivery, coverage, fundamentals endpoints, company entity, MCP server, historical depth statements.
+
+Docs page: REST API ("One REST API" across asset classes); WebSocket streaming of real-time prices; official SDKs for Python, Node.js, Go, Java, R; MCP server plus integrations for ChatGPT, OpenClaw, NEAR Agent. CSV/Excel/Sheets not mentioned. Endpoints: profile, statistics, income statement/balance sheet/cash flow, dividends, splits, earnings (and calendars), IPO calendar, earnings/revenue estimates, EPS trend/revisions, recommendations, price targets, insider transactions, institutional and fund holders, EDGAR filings, reference catalogs (stocks, forex, crypto, ETFs, funds, commodities, fixed income), symbol search, exchanges and schedules. No latency figures, no point-in-time statement, no depth figures (an "Earliest timestamp" endpoint exists), no named upstream data providers. Docs claim "250+ exchanges in 50+ countries".
+
+llms.txt: legal entity "Twelve Data Pte. Ltd., Singapore" (About page). "Coverage spans 500K+ instruments across 80+ exchanges in 50+ countries." Forex: "140 currencies, 1,300+ pairs, 20+ years of history available on free plans". Stocks: intraday history from 1min to 8h and EOD "back to earliest records". Crypto: "180+ cryptocurrency exchanges". Hosted "Model Context Protocol endpoint (streamable-http)" at mcp.twelvedata.com; open-source MCP server on GitHub; "open World Model Dataset"; LLM-friendly docs under /docs/llms/. No customer count stated.
+
+About page: founding year 2020 per page's Organization schema (foundingDate); HQ, ownership, funding not stated; audience "from individuals to financial institutions"; no named customers. (Third-party Datarade says 2018, Slashdot 2020.)
+
+PyPI mcp-server-twelve-data: author "Twelve Data, PBC" (note: differs from "Pte. Ltd." above); version 0.2.5 released 2025-07-31; "u-tool" natural-language router over the API catalogue; hosted remote at https://mcp.twelvedata.com/mcp via mcp-remote with apikey header and an X-OpenAPI-Key header for an OpenAI key; MIT licence.

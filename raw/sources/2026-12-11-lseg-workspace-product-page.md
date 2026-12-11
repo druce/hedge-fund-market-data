@@ -1,0 +1,5 @@
+URL: https://www.lseg.com/en/data-analytics/products/workspace
+Retrieved: 2026-12-11
+Good for: what Workspace contains, delivery surfaces, AI features, absence of stated pricing/customers
+
+LSEG Workspace "combines trusted financial data, market-moving news, analytics and AI-powered intelligence" in one experience. Content: pricing and market data, company information, estimates, economic data, research; availability depends on entitlements. News: Reuters News plus "10,000 other authoritative sources". Analytics: StarMine and MarketPsych tools and calculators. Delivery: desktop, browser and mobile; Microsoft 365 integration (Teams, Office add-ins); LSEG Messenger and Open Directory; Workspace data inside third-party AI platforms including Claude, ChatGPT and Copilot. AI: Workspace agents for financial-services roles, answers grounded in LSEG data with citations. Pricing model is not stated (page offers request details, free trial, buy online). No customers named; target users listed: wealth advisors, investment bankers, sales and traders, analysts and portfolio managers, academia. Page does not mention MCP, Excel-specific delivery or APIs.

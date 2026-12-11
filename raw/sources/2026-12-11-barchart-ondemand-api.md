@@ -1,0 +1,10 @@
+URL: https://www.barchart.com/solutions/services/ondemand ; https://www.barchart.com/ondemand/api ; https://www.barchart.com/ondemand/faq ; https://www.barchart.com/solutions/blog/market-data-apis-for-price-data
+Retrieved: 2026-12-11
+Good for: OnDemand API delivery, formats, latency tiers, history types, pricing statement, client quotes (fetched via browser; plain HTTP fetch is bot-blocked)
+
+OnDemand APIs page: "Global real-time and historical market data APIs built to power your platforms, apps and enterprise solutions." Hosting: "multiple U.S. data centers through Amazon Web Services"; also "cloud and Equinix-based hosting to meet low-latency needs". "We support GET, POST and SOAP with data in XML, JSON or CSV."
+API categories: Price Data, Cryptocurrency, Profiles and Financial Data, Splits/Dividends/Earnings, Leaderboards and Lists, Charts and Analytics, ETFs, News and Filings, Metadata, Other. Event-Based API (REST and/or Socket.IO) "Contact Us For Access"; client libraries listed: Java, JavaScript, PHP, Python, MATLAB.
+getQuote: "price data, either real-time, delayed or end-of-day, by symbol on stocks, indexes, mutual funds, ETFs, futures, foreign exchange, or cryptocurrencies." getHistory: "Historical data is available as tick, minute bars or end-of-day data." Other endpoints incl. getFuturesOptions, getEquityOptions (intraday or end-of-day options data).
+FAQ: "Intraday data may be delayed by up to 20 minutes as we cache the results" (getFuturesByExchange / getEquitiesByExchange). getHistory records limited to 1000 unless maxRecords set.
+Pricing (blog, 2021-01-04): "Our OnDemand service pricing is based on usage, meaning you only pay for the amount of data you use." Packages "small to enterprise"; "With direct connectivity to the exchanges". No price list published; contact solutions@barchart.com. Market Data APIs page: "we'll create a custom package for you".
+Client quotes on page (testimonials, no fund names): Gate39, Money.net, Simplifi by Quicken, Rapunzl. Case studies listed: TraderVue, Quoreka QIndex, Tradespoon.

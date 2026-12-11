@@ -1,0 +1,6 @@
+URL: https://www.lseg.com/en/solutions/ai-finance-solutions/lseg-mcp
+Retrieved: 2026-12-11
+Good for: LSEG MCP server, entitlement terms, AI-use terms (absence), Workspace scale claim
+
+LSEG MCP delivers "trusted, licensed, AI-ready content, data and analytics directly to AI assistants and agents". Current content: fixed income analytics, securitized instruments analytics, macroeconomic data, company fundamentals, estimates, Reuters News. Planned: equity historical pricing, broader Datastream macro content, ownership data, transcripts. "Your existing LSEG licensed credentials govern access automatically"; no separate sign-up or API key; entitlements respected in each channel. Partner availability "subject to licensing and phased rollout". Platforms listed as of July 2026: Claude, ChatGPT, Copilot (Microsoft 365), Gemini (Google Cloud), Amazon Quick (AWS), Databricks, LSEG Workspace, direct integration. No AI-specific usage terms stated; data use "must respect entitlements and rights". Linked terms are only the privacy statement and website terms.
+Search-summary claims (not opened, unverified): Workspace serves "more than 350,000 users"; LSEG fact sheet describes workflows for hedge funds and asset managers. No named hedge-fund customers found.

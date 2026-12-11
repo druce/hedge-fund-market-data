@@ -1,0 +1,5 @@
+URL: https://www.tradersmagazine.com/xtra/bloomberg-introduces-agentic-ai-to-the-terminal/ ; https://www.thetradenews.com/?p=103868
+Retrieved: 2026-12-11
+Good for: ASKB launch facts (2026-02-23, beta) and absence of named buy-side clients.
+
+Both articles dated 2026-02-23: Bloomberg released ASKB, a conversational AI interface for the Terminal, in beta. A network of AI agents works in parallel across Bloomberg data, news, research and analytics; natural-language Q&A with source attribution; ASKB Workflows (reusable multi-step templates, shareable across teams); BQL code generation for Excel, BQuant Desktop or BQuant Enterprise; support for users' own documents; access via Bloomberg Professional mobile app. CTO Shawn Edwards: "ASKB is a revolutionary new mode of interaction with the Bloomberg Terminal." No named buy-side customers (only unnamed "beta clients"). Neither article mentions MCP or data licensing for AI. A later search summary (not opened) says ASKB became generally available and an April 2026 roadmap planned ASKB links to PORT Desktop and PORT Enterprise.

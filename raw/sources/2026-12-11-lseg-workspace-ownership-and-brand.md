@@ -1,0 +1,7 @@
+URL: https://lseg.com/en/media-centre/press-releases/2021/lseg-all-share-acquisition-refinitiv-transaction-completion-and-admission-trading ; https://www.lseg.com/en/simplifying-the-brand ; https://lseg.com/en/data-analytics/financial-data/pricing-and-market-data/equities-pricing-data
+Retrieved: 2026-12-11
+Good for: Refinitiv acquisition close (primary), Eikon replaced by Workspace, Tick History/API access
+
+1. LSEG press release dated 2021-01-29: LSEG "confirms that its all-share acquisition of Refinitiv (the 'Transaction') has now completed." Thomson Reuters issued a matching release the same day (sale by Thomson Reuters and Blackstone-affiliated funds, per search summary; TR page not opened).
+2. LSEG "simplifying the brand" page: "LSEG completed the acquisition of Refinitiv in 2021"; the Refinitiv brand "has been fully retired"; former offerings now sit under LSEG Data & Analytics, FTSE Russell and LSEG Risk Intelligence; Eikon has been "replaced by LSEG Workspace". The page does not mention Datastream or Tick History.
+3. LSEG equities pricing page: coverage listed as "500+ exchanges, 7 million+ instruments, Tick History, and reference data"; "Data is accessible via Workspace or through dedicated APIs"; delivery types real-time, delayed and end-of-day. Instruments span equities, fixed income, FX, derivatives. Datastream is not mentioned on this page (a search summary attributed "over 40 million instruments or indicators" to an LSEG money-market-index page; not opened, so unverified here).

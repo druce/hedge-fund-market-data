@@ -1,0 +1,6 @@
+URL: https://www.tickdata.com/onemarketdata-acquires-tick-data-inc/ (condensed press release, dated 2015-11-03); closing date from WatersTechnology via search result (https://www.waterstechnology.com/node/2433071)
+Retrieved: 2026-12-11
+Good for: ownership history, customer types
+
+2015-11-03: OneMarketData (OneTick) acquired Tick Data Inc., a Virginia-based provider of historical intraday exchange time series data, for an undisclosed sum. Tick Data becomes a wholly owned subsidiary, keeps its Virginia offices and current management; OneMarketData's first acquisition. Quotes: Leonid Frants (OneMarketData founder) on a shift toward a Services approach for market data; Neal Falkenberry (President, Tick Data) on combined offering for back-testing, algo development, research, compliance. Clients described as large investment banks, asset managers, proprietary traders and universities (back-testing, risk and execution modelling, post-trade analysis, academic research); no named customers.
+Search-result summary of WatersTechnology: deal closed Friday 2015-10-30 (PitchBook also lists 2015-10-30); announcement was 2015-11-03. Tick Data's site says founded 1984, sold to Penson Worldwide in January 2005 (via search result, not opened).
