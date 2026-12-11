@@ -7,29 +7,29 @@ Vendors = listed vendor pages whose primary category this is (0 until pages exis
 
 | Cluster | Category | Vendors | Seed |
 |---|---|---|---|
-| prices-trading | [Market Data Terminals & Enterprise Data Platforms](wiki/categories/terminals-platforms.md) (`terminals-platforms`) | 12 | 12 |
-| prices-trading | [Developer Market-Data APIs](wiki/categories/developer-apis.md) (`developer-apis`) | 15 | 15 |
-| prices-trading | [Real-Time, Tick & Derivatives Data](wiki/categories/realtime-tick-derivatives.md) (`realtime-tick-derivatives`) | 16 | 16 |
-| credit-fixed-income | [Fixed Income Pricing & Trade Data](wiki/categories/fixed-income-pricing.md) (`fixed-income-pricing`) | 9 | 9 |
-| credit-fixed-income | [CDS, Loans & Ratings Data](wiki/categories/cds-loans-ratings.md) (`cds-loans-ratings`) | 8 | 8 |
-| fundamentals-filings | [Fundamentals & Estimates](wiki/categories/fundamentals-estimates.md) (`fundamentals-estimates`) | 12 | 12 |
-| fundamentals-filings | [SEC Filings, Ownership & Regulatory Data](wiki/categories/sec-filings-ownership.md) (`sec-filings-ownership`) | 13 | 13 |
-| reference-index-risk | [Reference Data, Corporate Actions & Entities](wiki/categories/reference-data.md) (`reference-data`) | 5 | 5 |
-| reference-index-risk | [Index Constituent Licensing](wiki/categories/index-constituents.md) (`index-constituents`) | 6 | 6 |
-| reference-index-risk | [Risk & Factor Models](wiki/categories/risk-factor-models.md) (`risk-factor-models`) | 6 | 6 |
-| reference-index-risk | [Securities Lending, Short Interest & Fund Flows](wiki/categories/securities-lending-flows.md) (`securities-lending-flows`) | 8 | 8 |
-| macro-commodities-weather | [Macro & Economic Data](wiki/categories/macro-economic.md) (`macro-economic`) | 8 | 8 |
-| macro-commodities-weather | [Commodity Price Reporting & Physical Flows](wiki/categories/commodities-physical-flows.md) (`commodities-physical-flows`) | 11 | 11 |
-| macro-commodities-weather | [Weather Data](wiki/categories/weather.md) (`weather`) | 5 | 5 |
-| research-content | [Transcripts & Research Search](wiki/categories/transcripts-research-search.md) (`transcripts-research-search`) | 7 | 7 |
-| research-content | [Sell-Side Research Aggregation & Research Management](wiki/categories/sell-side-research.md) (`sell-side-research`) | 10 | 10 |
-| research-content | [Expert Networks & Expert-Call Transcripts](wiki/categories/expert-networks.md) (`expert-networks`) | 18 | 18 |
-| news-altdata | [News & Sentiment Feeds](wiki/categories/news-sentiment.md) (`news-sentiment`) | 17 | 17 |
-| news-altdata | [Alternative Data](wiki/categories/alternative-data.md) (`alternative-data`) | 6 | 6 |
-| ai-research-tools | [Research / Q&A / Chat-Over-Docs](wiki/categories/research-qa.md) (`research-qa`) | 29 | 29 |
-| ai-research-tools | [Investment-Management Agent Platforms](wiki/categories/agent-platforms.md) (`agent-platforms`) | 13 | 13 |
-| ai-research-tools | [Due Diligence & Data-Room Agents](wiki/categories/due-diligence-data-room.md) (`due-diligence-data-room`) | 8 | 8 |
-| **Total** | | **242** | **242** |
+| prices-trading | [Market Data Terminals & Enterprise Data Platforms](wiki/categories/terminals-platforms.md) (`terminals-platforms`) | 0 | 12 |
+| prices-trading | [Developer Market-Data APIs](wiki/categories/developer-apis.md) (`developer-apis`) | 0 | 15 |
+| prices-trading | [Real-Time, Tick & Derivatives Data](wiki/categories/realtime-tick-derivatives.md) (`realtime-tick-derivatives`) | 0 | 16 |
+| credit-fixed-income | [Fixed Income Pricing & Trade Data](wiki/categories/fixed-income-pricing.md) (`fixed-income-pricing`) | 0 | 9 |
+| credit-fixed-income | [CDS, Loans & Ratings Data](wiki/categories/cds-loans-ratings.md) (`cds-loans-ratings`) | 0 | 8 |
+| fundamentals-filings | [Fundamentals & Estimates](wiki/categories/fundamentals-estimates.md) (`fundamentals-estimates`) | 0 | 12 |
+| fundamentals-filings | [SEC Filings, Ownership & Regulatory Data](wiki/categories/sec-filings-ownership.md) (`sec-filings-ownership`) | 0 | 13 |
+| reference-index-risk | [Reference Data, Corporate Actions & Entities](wiki/categories/reference-data.md) (`reference-data`) | 0 | 5 |
+| reference-index-risk | [Index Constituent Licensing](wiki/categories/index-constituents.md) (`index-constituents`) | 0 | 6 |
+| reference-index-risk | [Risk & Factor Models](wiki/categories/risk-factor-models.md) (`risk-factor-models`) | 0 | 6 |
+| reference-index-risk | [Securities Lending, Short Interest & Fund Flows](wiki/categories/securities-lending-flows.md) (`securities-lending-flows`) | 0 | 8 |
+| macro-commodities-weather | [Macro & Economic Data](wiki/categories/macro-economic.md) (`macro-economic`) | 0 | 8 |
+| macro-commodities-weather | [Commodity Price Reporting & Physical Flows](wiki/categories/commodities-physical-flows.md) (`commodities-physical-flows`) | 0 | 11 |
+| macro-commodities-weather | [Weather Data](wiki/categories/weather.md) (`weather`) | 0 | 5 |
+| research-content | [Transcripts & Research Search](wiki/categories/transcripts-research-search.md) (`transcripts-research-search`) | 0 | 7 |
+| research-content | [Sell-Side Research Aggregation & Research Management](wiki/categories/sell-side-research.md) (`sell-side-research`) | 0 | 10 |
+| research-content | [Expert Networks & Expert-Call Transcripts](wiki/categories/expert-networks.md) (`expert-networks`) | 0 | 18 |
+| news-altdata | [News & Sentiment Feeds](wiki/categories/news-sentiment.md) (`news-sentiment`) | 0 | 17 |
+| news-altdata | [Alternative Data](wiki/categories/alternative-data.md) (`alternative-data`) | 0 | 6 |
+| ai-research-tools | [Research / Q&A / Chat-Over-Docs](wiki/categories/research-qa.md) (`research-qa`) | 0 | 29 |
+| ai-research-tools | [Investment-Management Agent Platforms](wiki/categories/agent-platforms.md) (`agent-platforms`) | 0 | 13 |
+| ai-research-tools | [Due Diligence & Data-Room Agents](wiki/categories/due-diligence-data-room.md) (`due-diligence-data-room`) | 0 | 8 |
+| **Total** | | **0** | **242** |
 
 ## Prices & Trading Data (`prices-trading`)
 
