@@ -1,0 +1,8 @@
+URL: https://www.waterstechnology.com/awards-rankings/7951814/most-innovative-market-data-project-tradeweb (sponsored content; launch release: businesswire.com/news/home/20220406005233, returned 403)
+Retrieved: 2026-12-11
+Good for: muni Ai-Price coverage, API delivery, point-in-time plans, named executive. Also a web-search summary of Tradeweb's pages listing delivery channels.
+
+- Launch announced early April 2022 (muni Ai-Price). Prices "approximately one million municipal bonds at or near traded prices"; "Tradeweb currently prices 98% of the US municipal bond market"; plans "100% coverage". (Search summary of the Tradeweb release cited roughly 880,000 bonds: the counts differ between sources.)
+- "Tradeweb currently supports intraday pricing via an application programming interface (API)"; an email tool lets clients send CUSIPs and "receive instantaneous responses with current pricing". "it is working to expand the API to also include historical point-in-time data."
+- "Tradeweb undertakes monthly comparisons of its modeled prices versus actual next-day trade prices" (validation, not refresh rate). No clients named. Lisa Schirf, managing director, global head of Data & Analytics, quoted. Sponsored content; accuracy claims unverified.
+- Per search-result summary of Tradeweb's securities-pricing page (page itself 403 to fetcher): access routes listed as API, Excel feeds, Amazon Web Services, Tradeweb platform and InSite portal, LSEG Data Distribution Partnership, and third-party distributors; Ai-Price available for U.S. Credit and Municipals; "more than 1,900 investment firms and bond dealers" rely on Tradeweb market data. LSEG sells a separate "Tradeweb Marks" dataset; no evidence found that Ai-Price is part of it, or on Bloomberg.

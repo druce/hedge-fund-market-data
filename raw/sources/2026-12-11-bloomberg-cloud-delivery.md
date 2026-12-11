@@ -1,0 +1,11 @@
+URL: https://www.marketsmedia.com/bloomberg-data-license-content-available-on-google-cloud/ ; https://aws.amazon.com/financial-services/partner-solutions/bloomberg-b-pipe ; https://learn.microsoft.com/en-us/power-query/connectors/bloombergdataandanalytics ; search summaries of Bloomberg press releases (not opened, HTTP 403)
+Retrieved: 2026-12-11
+Good for: Data License / B-PIPE cloud delivery channels; limits on what is confirmed.
+
+Markets Media (2022-10-18): Bloomberg said "its Data License content is now available on Google Cloud". Data License covers reference, pricing, regulatory, research, corporate actions and ESG data, over 50 million securities and 30,000 data fields, with historical data. Customers can use Pub/Sub notifications, Cloud Functions, BigQuery, Vertex AI, Dataproc, Spark. Builds on existing Google Cloud relationship and B-PIPE.
+
+AWS partner page: "Real-time market data from Bloomberg can be accessed quickly and efficiently through AWS PrivateLink." (B-PIPE was not named on the page text opened.)
+
+Microsoft Learn (updated 2026-10-09): Power BI / Power Query connector "owned and provided by Bloomberg"; requires a subscription to the relevant Bloomberg product, a Bloomberg Anywhere license and a B-Unit app or device; supports BQL and SQL.
+
+Search summaries of Bloomberg press pages (headlines seen: "Bloomberg announces PORT Enterprise data delivery to Snowflake with Data License Plus (DL+)"; "Bloomberg simplifies data management with new Snowflake native app in the Data Cloud"; Azure and AWS cloud announcements; text not opened): DL+ runs as a Snowflake Native App; a December 2024 release extended it to PORT Enterprise; Data License scope cited as over 70 million securities and 40,000 fields (2023 Snowflake release cited 50 million); B-PIPE on AWS PrivateLink cited as 35 million instruments from 330+ exchanges and 5,000+ contributors; PORT Enterprise has "more than 600 clients". Also per a search summary of Bloomberg's 2022 SEC comment letter (PDF not readable): BVAL is available via the Terminal or as an enterprise feed, and to Data License subscribers at additional cost priced by number of securities; a newer Bloomberg page says BVAL can be delivered via SFTP, REST API or a cloud environment. No Snowflake Marketplace listing was found.

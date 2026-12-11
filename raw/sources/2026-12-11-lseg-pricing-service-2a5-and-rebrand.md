@@ -1,0 +1,9 @@
+URL: https://www.lseg.com/en/insights/data-analytics/ai-to-sec-rule-2a-5-how-evaluated-pricing-being-redefined
+Retrieved: 2026-12-11
+Good for: SEC Rule 2a-5 documentation, buy-side customer type, Refinitiv rebrand, older coverage figure
+
+1. LSEG Insights, "From AI to SEC Rule 2A-5: How evaluated pricing is being redefined", Cristina Rosales (Director of Pricing), published 2025-06-19. Valuation committees at investment advisers "are increasingly the bodies that are meeting with evaluated pricing vendors." Existing customers receive a quarterly 2A-5 packet via the Pricing Service distribution list; it "contains pricing methodologies, frequently asked questions, and back testing results." Article refers to the "3rd Annual LSEG Pricing Forum" in New York (no date). No coverage numbers, no named customers; LSEG's own use of AI in pricing is not described.
+
+2. LSEG factsheet "LSEG Pricing Service" (search-result summary, 2026-12-11; URL https://www.lseg.com/content/dam/data-analytics/en_us/documents/fact-sheets/lseg-pricing-service-2a-5-factsheet.pdf; PDF not readable by fetch): describes an independent, global evaluated pricing source covering "over 2.7 million" fixed income securities, derivatives and bank loans, aimed at asset managers, custodian banks, mutual funds, investment banks, accounting firms and financial research providers. Older than the "over 3 million" web page figure; date unverified.
+
+3. LSEG rebrand, https://www.lseg.com/en/simplifying-the-brand : the Refinitiv brand is retired; products delivered by LSEG Data & Analytics, FTSE Russell or LSEG Risk Intelligence. LSEG developer migration notes (https://developers.lseg.com/en/article-catalog/article/DSS_and_TH_migration, Jan 2026) map the old "TRPS" field naming to "Evaluated Pricing" naming, i.e. the service was previously Thomson Reuters/Refinitiv Pricing Service.
