@@ -22,14 +22,14 @@ Vendors = listed vendor pages whose primary category this is (0 until pages exis
 | macro-commodities-weather | [Commodity Price Reporting & Physical Flows](wiki/categories/commodities-physical-flows.md) (`commodities-physical-flows`) | 11 | 11 |
 | macro-commodities-weather | [Weather Data](wiki/categories/weather.md) (`weather`) | 5 | 5 |
 | research-content | [Transcripts & Research Search](wiki/categories/transcripts-research-search.md) (`transcripts-research-search`) | 7 | 7 |
-| research-content | [Sell-Side Research Aggregation & Research Management](wiki/categories/sell-side-research.md) (`sell-side-research`) | 0 | 10 |
+| research-content | [Sell-Side Research Aggregation & Research Management](wiki/categories/sell-side-research.md) (`sell-side-research`) | 10 | 10 |
 | research-content | [Expert Networks & Expert-Call Transcripts](wiki/categories/expert-networks.md) (`expert-networks`) | 0 | 18 |
 | news-altdata | [News & Sentiment Feeds](wiki/categories/news-sentiment.md) (`news-sentiment`) | 0 | 17 |
 | news-altdata | [Alternative Data](wiki/categories/alternative-data.md) (`alternative-data`) | 0 | 6 |
 | ai-research-tools | [Research / Q&A / Chat-Over-Docs](wiki/categories/research-qa.md) (`research-qa`) | 0 | 29 |
 | ai-research-tools | [Investment-Management Agent Platforms](wiki/categories/agent-platforms.md) (`agent-platforms`) | 0 | 13 |
 | ai-research-tools | [Due Diligence & Data-Room Agents](wiki/categories/due-diligence-data-room.md) (`due-diligence-data-room`) | 0 | 8 |
-| **Total** | | **141** | **242** |
+| **Total** | | **151** | **242** |
 
 ## Prices & Trading Data (`prices-trading`)
 
