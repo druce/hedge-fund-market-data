@@ -29,3 +29,4 @@ Append-only chronicle, one line per operation (format: CLAUDE.md §Log).
 - 2026-12-11 14:45 [scaffold] cds-loans-ratings: category page + 8 row pages
 - 2026-12-11 14:45 [scaffold] fundamentals-estimates: category page + 12 row pages
 - 2026-12-11 14:45 [scaffold] sec-filings-ownership: category page + 13 row pages
+- 2026-12-11 14:45 [scaffold] reference-data: category page + 5 row pages
