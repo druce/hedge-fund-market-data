@@ -1,0 +1,96 @@
+category,slug,proposed_subcategory,reason
+developer-apis,alpaca-market-data-api,broker-fx-apis,"Market data API from a brokerage-infrastructure company, attached to brokerage accounts."
+developer-apis,oanda-exchange-rates-api,broker-fx-apis,FX rates API from the OANDA FX broker group.
+developer-apis,alpha-vantage,multi-asset-rest-apis,"REST API and add-ons covering stocks, options, FX, crypto and commodities."
+developer-apis,eodhd,multi-asset-rest-apis,Low-cost multi-asset REST API; page itself proposes multi-asset REST.
+developer-apis,financial-modeling-prep,multi-asset-rest-apis,"Self-serve REST API for prices, fundamentals, transcripts and 13F data."
+developer-apis,finnhub,multi-asset-rest-apis,"REST and websocket API for equities, FX, crypto, bonds and fundamentals."
+developer-apis,intrinio,multi-asset-rest-apis,"Developer platform for equities, options, ETFs, fundamentals and estimates."
+developer-apis,marketstack,multi-asset-rest-apis,Self-serve REST API for stock prices; page places it among multi-asset REST APIs.
+developer-apis,massive,multi-asset-rest-apis,"REST and WebSocket API across stocks, options, indices, FX and futures."
+developer-apis,tiingo,multi-asset-rest-apis,"REST and websocket API for equities, funds, FX and crypto with an IEX feed."
+developer-apis,twelve-data,multi-asset-rest-apis,"REST and WebSocket API for stocks, FX, crypto, ETFs and funds."
+developer-apis,valyu,multi-asset-rest-apis,"Usage-priced REST API covering stock prices and filings; closest fit, though possibly mis-categorised."
+developer-apis,xignite,multi-asset-rest-apis,"Multi-asset API catalog (500+ endpoints), now a QUODD unit."
+developer-apis,stocksera,unofficial-scraped,"Re-sourced Reddit, Twitter and Yahoo data from a hobbyist project with no data licence."
+developer-apis,yahoo-finance,unofficial-scraped,No official API; data reached via the unaffiliated yfinance library calling public endpoints.
+realtime-tick-derivatives,cboe-datashop,exchange-direct-historical,"Cboe's own data store for historical options, equity and VIX data, sold by the exchange family."
+realtime-tick-derivatives,cme-datamine,exchange-direct-historical,"CME Group's own historical futures and options data, with history back to 1982."
+realtime-tick-derivatives,nyse-taq,exchange-direct-historical,NYSE/ICE consolidated-tape trade-and-quote history sold by the exchange operator.
+realtime-tick-derivatives,algoseek,normalized-feeds-tick-platforms,"Historical and real-time US tick data across equities, options and futures from one vendor."
+realtime-tick-derivatives,barchart,normalized-feeds-tick-platforms,"Consolidated streaming feeds and APIs built from direct exchange feeds, plus Market Replay archives."
+realtime-tick-derivatives,bmll,normalized-feeds-tick-platforms,"Normalized Level 1/2/3 order-book history across 100+ venues, delivered by API and cloud."
+realtime-tick-derivatives,databento,normalized-feeds-tick-platforms,Normalized real-time and historical multi-venue tick data (the page's own proposal).
+realtime-tick-derivatives,dxfeed,normalized-feeds-tick-platforms,Normalized real-time and delayed multi-asset feed vendor.
+realtime-tick-derivatives,exegy,normalized-feeds-tick-platforms,Ticker-plant and feed-handler infrastructure that normalizes direct feeds; the closest fit of the three.
+realtime-tick-derivatives,firstrate-data,normalized-feeds-tick-platforms,Low-cost historical intraday and tick files; no better fit among the three subcategories.
+realtime-tick-derivatives,kibot,normalized-feeds-tick-platforms,Low-cost downloadable tick and minute-bar history files; no better fit.
+realtime-tick-derivatives,onetick,normalized-feeds-tick-platforms,Tick-database platform plus cloud historical tick service.
+realtime-tick-derivatives,tick-data,normalized-feeds-tick-platforms,Cleaned historical tick and bar vendor and a sister product of OneTick.
+realtime-tick-derivatives,optionmetrics,options-analytics,IvyDB historical options database with implied volatilities and Greeks.
+realtime-tick-derivatives,orats,options-analytics,Smoothed implied-volatility surfaces and options analytics (the page's own proposal).
+realtime-tick-derivatives,unusual-whales-api,options-analytics,"Options flow, NBBO quotes, dark pool and dealer-positioning (GEX) signals."
+expert-networks,alphasights,call-brokering-networks,Call-brokering network; no library or feed sourced.
+expert-networks,arbolus,call-brokering-networks,"Expert network with calls and async interviews, plus a data library; borderline with libraries."
+expert-networks,atheneum,call-brokering-networks,Project-based call brokering; its page proposes this subcategory.
+expert-networks,capvision,call-brokering-networks,China-focused call-brokering network.
+expert-networks,coleman-research,call-brokering-networks,Page calls it a call-brokering expert network.
+expert-networks,dialectica,call-brokering-networks,Call-brokering network that also sells surveys and reports.
+expert-networks,glg,call-brokering-networks,Large call-brokering network; transcripts and feed are secondary to brokered calls.
+expert-networks,guidepoint,call-brokering-networks,Call-brokering network with a library and MCP as an add-on.
+expert-networks,inex-one,call-brokering-networks,Marketplace that briefs many call-brokering networks; no own transcript library.
+expert-networks,newtonx,call-brokering-networks,Expert and B2B research firm sold as project work; no library.
+expert-networks,office-hours,call-brokering-networks,Marketplace that books paid expert calls.
+expert-networks,prosapient,call-brokering-networks,Service-led network; a transcript library is disputed between sources and not currently offered per a directory.
+expert-networks,qualitate,call-brokering-networks,Runs expert interviews with an AI moderator; service is interviews rather than a licensed library.
+expert-networks,synquery,call-brokering-networks,Sources experts and runs AI-led interviews; no licensed dataset.
+expert-networks,techspert,call-brokering-networks,Healthcare expert network offering calls and managed research.
+expert-networks,third-bridge,call-brokering-networks,Call-brokering network whose Library is a large standalone product; primary business is calls.
+expert-networks,stream-by-alphasense,expert-transcript-libraries,"Page says it is a library of recorded and transcribed expert calls, not a broker."
+expert-networks,tegus,expert-transcript-libraries,"Page says it is an expert-transcript library, not a call-brokering network; its page proposes this subcategory."
+news-sentiment,bloomberg-event-driven-feeds,institutional-newswires,Bloomberg-run machine-readable real-time news and event feeds.
+news-sentiment,dataminr,institutional-newswires,"Real-time event-detection alert feed; closest to a wire product, but not NLP scoring."
+news-sentiment,dow-jones-newswires,institutional-newswires,Source-of-record newswire from News Corp's Dow Jones.
+news-sentiment,factset-streetaccount,institutional-newswires,FactSet-owned institutional real-time news service.
+news-sentiment,mt-newswires,institutional-newswires,"Real-time financial wire carried on Bloomberg, FactSet and other terminals."
+news-sentiment,reuters-news-via-lseg,institutional-newswires,Reuters machine-readable news sold by LSEG for algo and event trading.
+news-sentiment,the-fly,institutional-newswires,Real-time equity newswire redistributed by data vendors.
+news-sentiment,benzinga-apis,low-cost-news-apis,Retail and fintech-weighted news API with a free tier; the page calls it a low-cost secondary source.
+news-sentiment,event-registry,low-cost-news-apis,Self-serve news-analytics API with a public token price list.
+news-sentiment,marketaux,low-cost-news-apis,Entity-tagged news and sentiment API at $29-$199/month.
+news-sentiment,newsapi-org,low-cost-news-apis,Developer news-metadata REST API with public pricing.
+news-sentiment,webz-io,low-cost-news-apis,Pay-as-you-go web and news data API with a free plan.
+news-sentiment,accern,nlp-sentiment-analytics,News sentiment and impact analytics vendor.
+news-sentiment,alexandria-technology,nlp-sentiment-analytics,NLP sentiment and event data from earnings calls and news.
+news-sentiment,amenity-analytics,nlp-sentiment-analytics,"NLP scoring of transcripts, news and filings; now part of Symphony."
+news-sentiment,brain,nlp-sentiment-analytics,NLP news sentiment indicators and ML signals.
+news-sentiment,ravenpack,nlp-sentiment-analytics,News-analytics and sentiment data turned into structured signals.
+research-qa,hebbia,enterprise-doc-analysis,"Matrix grid runs questions across many documents for investors, bankers and lawyers."
+research-qa,rogo,enterprise-doc-analysis,"Enterprise agent suite integrating SharePoint, CRM and market-data platforms; sell-side origin."
+research-qa,tornado-ai,enterprise-doc-analysis,"AI document-analysis and Digital Analyst platform for financial institutions, PE and banks."
+research-qa,vantager,enterprise-doc-analysis,Reads general partners' data-room documents; document analysis (page notes it may fit due-diligence-data-room better).
+research-qa,compound,model-integrated-research,"Page says it competes in the Excel/model-integrated space; Excel add-in, models and decks."
+research-qa,finbar,model-integrated-research,Excel add-in and agents focused on model updates and data collection.
+research-qa,pascal-ai-labs,model-integrated-research,Excel add-in plus 118+ analyst workflows via MCP and API.
+research-qa,kensho,other,"LLM-ready API and MCP data channel for S&P Global data, not a standalone copilot."
+research-qa,plux,other,Absorbed into Rogo with no standalone product evidenced; fits none of the three.
+research-qa,sibli,other,Ingests institutions' own forecasts and Excel models; a forecast-management tool rather than document or equity Q&A. It could instead go under model-integrated-research.
+research-qa,trata,other,Library of anonymised hedge-fund conversation transcripts; page says it may belong in expert-networks.
+research-qa,caprelay,public-equity-ai-analysts,AI company research pages and SEC filing text via MCP; page places it in public-equity AI analysts.
+research-qa,fira,public-equity-ai-analysts,Page places it in public-equity AI analysts; filings and transcripts via MCP.
+research-qa,hudson-labs,public-equity-ai-analysts,AI analyst answering from SEC filings and transcripts for US public companies.
+research-qa,implied,public-equity-ai-analysts,"Page itself proposes public-equity AI analysts; memos, models and dashboards for public-markets investors."
+research-qa,invesst,public-equity-ai-analysts,Agentic investment-research search; page places it in public-equity AI analysts.
+research-qa,kepler,public-equity-ai-analysts,"Citation-level answers over SEC filings, transcripts and market data."
+research-qa,kshana,public-equity-ai-analysts,AI equity-analyst platform for buy-side teams covering global stocks.
+research-qa,linqalpha,public-equity-ai-analysts,Multi-agent research platform for institutional investors over public companies.
+research-qa,machine-analyst,public-equity-ai-analysts,AI equity research and models; page places it among public-equity AI analysts.
+research-qa,marvin-labs,public-equity-ai-analysts,"Copilot answering over company filings, earnings calls and press releases."
+research-qa,matterfact,public-equity-ai-analysts,Page places it in the public-equity AI analyst segment; hedge-fund equity research agents.
+research-qa,multiplier,public-equity-ai-analysts,AI agent platform for fundamental equity funds; competes with public-equity AI analysts.
+research-qa,onwish,public-equity-ai-analysts,"Search and summarisation of executive commentary, earnings and conference transcripts."
+research-qa,pinegap,public-equity-ai-analysts,"Page places it in public-equity AI analyst tools; ramp-ups, earnings reviews, thesis monitoring."
+research-qa,primer,public-equity-ai-analysts,Page places it in public-equity AI analysts; browser-based research agent.
+research-qa,stockinsights-ai,public-equity-ai-analysts,Summaries and search over earnings calls and SEC filings.
+research-qa,tenzing-memo,public-equity-ai-analysts,"Page places it in the public-equity AI-analyst group; briefings, tear sheets and cited Q&A."
+research-qa,valuwiki,public-equity-ai-analysts,AI-generated cited equity research wikis; retail-oriented equity analyst.
