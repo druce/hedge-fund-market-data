@@ -1,0 +1,8 @@
+URL: https://tenzingmemo.com and https://tenzingmemo.com/pricing
+Retrieved: 2026-12-11
+Good for: product scope, coverage counters, pricing, free trial, API link, testimonials
+
+Homepage (fetched 2026-12-11): research tool for professional investors: company briefings, tear sheets, news coverage, idea pitches, Q&A. About 6,000 public companies on homepage ("5,000+" in the Analyze section; 4,281 "fully up-to-date"). About 383,324 documents processed (3.71 TB): SEC filings, earnings calls, investor decks, event transcripts. Averages 14,749 news articles scanned weekly. Overnight checks keep data current. Custom alerts, citations to source material. Free Trial button. Link to a developer API page; no details given. "Available for professional use only"; output "AI-generated for informational purposes only", not investment advice. No MCP or Excel integration mentioned.
+Testimonials named: Lloyd Khaner (Khaner Capital Management), Christopher J. Karlin, CFA (Aquitania Capital Management), Justin Kelly (Evexia Wealth), Jeff Bronchick (Cove Street Capital), Tarak Kadia (Hawkshaw Research), Chloe Thompson (Victoria's Secret & Co, strategy).
+
+Pricing page (fetched 2026-12-11): one plan. Annual $250/mo billed annually (20% saving); monthly $300/mo. Includes coverage of 5,000+ NYSE/Nasdaq companies, briefings, downloadable reports, watchlist, custom alerts, premium content bundles, 24/7 "AI Analyst" Q&A. Free trial for approved users, no credit card, one trial per verified professional. API section at /developers/api: no pricing or terms shown. Seat terms, usage limits and redistribution terms not stated on the page; Terms of Use linked but not read.
