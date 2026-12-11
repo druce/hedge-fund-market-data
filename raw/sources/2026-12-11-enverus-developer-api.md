@@ -1,0 +1,7 @@
+URL: https://pypi.org/project/enverus-developer-api/3.2.0/ (also https://direct-access-py.readthedocs.io/en/latest/usage.html)
+Retrieved: 2026-12-11
+Good for: Enverus API delivery (Developer API v3 / Direct Access), dataset names, access requirement. Official portal (app.enverus.com/direct) and enverus.com returned 403 or were not indexed; these are third-party client docs seen via search summaries.
+
+Search-result summary, 2026-12-11: The v3 Developer API (formerly Direct Access) provides read-only JSON access at api.enverus.com/v3/direct-access/; docs on the Enverus Direct portal. v2 is superseded; v2 uses Drilling Info datasets, v3 uses Prism datasets (e.g. wells, production, full-directional-surveys). One integration write-up says the API covers production, completions, perforations, rig movement, asset transactions, treatment jobs, directional surveys. A third-party integration guide says Direct Access API access is for Enverus customers with DI Plus subscriptions. Third-party Python clients (enverus-developer-api, directaccess) wrap auth and pagination.
+
+Also from search results: Enverus offers a MarketView API (free trial page) aimed at trading desks; a 2024 Enverus release describes a Fendahl connector delivering forward curves, settlement prices and FX from the MarketView suite via the Enverus data API. No Snowflake/Databricks listing, and no hedge-fund-specific product or named hedge-fund customer, was found.

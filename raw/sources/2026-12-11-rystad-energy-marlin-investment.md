@@ -1,0 +1,6 @@
+URL: https://www.rystadenergy.com/news/rystad-energy-minority-growth-investment-marlin-equity-partners-leadership-change
+Retrieved: 2026-12-11
+Good for: ownership (Marlin minority stake), founding year, HQ, leadership change, Spektra launch date
+
+Press release dated 5 October 2026, Oslo. Rystad Energy signed a definitive agreement for a minority capital investment from Marlin Equity Partners (software, technology and services investor). Founder Jarand Rystad and existing shareholders retain a majority stake / control. Financial terms not disclosed in the release. Deputy CEO Lars Eirik Nicolaisen becomes CEO on 12 October 2026; Jarand Rystad becomes Executive Chairman. Funds are to go to data and analytics, advisory, technology and AI, including Spektra (platform launched 20 August 2026 combining web workspaces, MCP connectors and an API gateway). Founded 2004 by Jarand Rystad; headquartered in Oslo.
+Secondary reports (dealroom, Pulse 2.0, pv-magazine press-release reposts, 2026-10): serve "more than 700 customers"; a Norwegian report says the founder keeps voting A-shares while Marlin gets B-shares. The release text itself was not seen to state completion; reposts say "signed a definitive agreement".

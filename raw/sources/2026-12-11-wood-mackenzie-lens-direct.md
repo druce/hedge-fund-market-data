@@ -1,0 +1,6 @@
+URL: https://www.woodmac.com/lens/direct/
+Retrieved: 2026-12-11
+Good for: delivery, coverage, AI features, pricing availability
+
+Lens Direct: an API service giving a connection to Wood Mackenzie data with automatic updates; the page says the API uses "OData standards" with a web interface for building queries. Also a bulk download option (load into the client's own data warehouses, systems and tools) and a geospatial feed in industry-standard formats for Esri and open-source GIS. Coverage draws on Lens platforms: Power & Renewables, Hydrogen, Upstream, Subsurface, Gas & LNG, Metals & Mining, Carbon, Emissions, Energy Transition; third-party data integration mentioned. History depth and update frequency not specified. Pricing not listed; buyers are directed to request a demo. The Lens overview is described as "AI-powered trusted analysis"; a product update announces an "Insight Assistant" powered by Synoptic that answers questions from Wood Mackenzie's written reports. No MCP mention found. Lens Power page (search result) says it can feed Excel, Power BI, Spotfire and Tableau.
+Searches for Wood Mackenzie with hedge funds, Snowflake, Bloomberg or data marketplaces (2026-12-11) found no named buy-side customers or marketplace listing; listed clients in third-party profiles were corporations and governments.

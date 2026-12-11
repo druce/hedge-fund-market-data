@@ -1,0 +1,8 @@
+URLs: https://www.macrobond.com/platform/data ; https://www.macrobond.com/company/about-us ; https://www.macrobond.com/ ; https://help.macrobond.com/apis-feeds-connectors/
+Retrieved: 2026-12-11
+Good for: coverage, point-in-time share, delivery channels, HQ/founding, AI use wording.
+
+- platform/data: ~2,000 sources (1,300 public and institutional; 750+ private institutions); 290M+ time series across 13,000 datasets; "more than half" of series offer point-in-time data; >99% update automatically; 25M+ daily, 8M+ high-frequency, 110M+ monthly series. Data Feeds delivered via API or cloud databases such as Snowflake and Databricks. AI Data Feed supports private generative AI, ML, NLP workflows. "All Data Feed products are governed by an Acceptable AI Use Policy."
+- about-us: "started in Malmo in 2008"; HQ London (7-11 Moorgate); offices: Austin, Goteborg, Holmdel, Hong Kong, Lisbon, London, Malmo, Minneapolis, New York, Stockholm, Szczecin. Hedge Funds listed as one of six industry solutions. Ownership not stated.
+- homepage: 300M+ time series, 150M+ point-in-time series; testimonials/named customers: AP7 (Sjunde AP-fonden), Australian Super, Mizuho, ING, UBS Asset Management; Excel/PowerPoint and Bloomberg integration mentioned.
+- help.macrobond.com/apis-feeds-connectors: SQL Database Connector; Databricks and Snowflake feeds; Web API Series Provider; Data Web API feed (HTTPS REST); FTP/SFTP feed; Bloomberg Connector (=BDH); FactSet Direct & Terminal Integration; Python and R packages (Windows, alongside Macrobond Analysis); Matlab API; EViews add-in; Excel/PowerPoint/Word add-in; AI Data Feed. No pricing, licence, update frequency or vintage statements on that page.

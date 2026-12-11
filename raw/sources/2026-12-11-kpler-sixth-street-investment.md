@@ -1,0 +1,7 @@
+URL: https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth
+Retrieved: 2026-12-11
+Good for: ownership/status, founding year, headcount, investor history (primary source: Kpler release; June announcement per Sixth Street release)
+
+Kpler release dated 2026-11-20 (London dateline): Sixth Street completed a previously announced investment, having acquired "over $1.5bn worth of shares in the company." Insight Partners (investor since 2022) remains a shareholder alongside founders Francois Cazor and Jean Maynier and the management team. Five Arrows has fully exited. Kpler describes itself as "a leading provider of global physical trade intelligence data and analytics", with a team "approaching 1,000 people across 41 countries". Founded 2014 (pioneered LNG cargo tracking). Kpler says it stays independent; leadership, strategy and daily operations unchanged.
+
+Sixth Street release (https://sixthstreet.com/investment_announce/kpler-announces-strategic-growth-equity-investment-from-sixth-street/, announced 2026-06-03, Brussels dateline; the same release is on Business Wire, which returned 403 to the fetcher): "minority strategic growth equity investment of over $1 billion from Sixth Street". Management keeps majority control; Insight Partners rolls part of its stake; Five Arrows sells its entire position. Two platforms: Kpler and MarineTraffic; coverage of 40+ markets incl. energy, dry bulk, power, maritime transport. No customers named in the release. HQ not stated (London and Brussels datelines only).

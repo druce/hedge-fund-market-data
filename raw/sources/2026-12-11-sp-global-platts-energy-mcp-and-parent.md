@@ -1,0 +1,6 @@
+URL: https://press.spglobal.com/2025-12-01-S-P-Global-Collaborates-with-AWS-to-Bring-Trusted-Data-Directly-to-Customer-AI-Workflows ; https://press.spglobal.com/2026-07-01-S-P-Global-Inc-Completes-Separation-of-Mobility-Global-Inc
+Retrieved: 2026-12-11
+Good for: S&P Global ticker/ownership; S&P Global Energy AI Ready Data MCP server (Platts content not confirmed); 2026 Mobility separation context.
+
+1. AWS release 2025-12-01: S&P Global "AI Ready Data MCP Server" delivers "S&P Global Energy's commodity and energy market news, insights, and research". The release does not state whether Platts price data is available through it; "S&P Global Platts" appears only in site navigation as a division name. A search result snippet (community.spglobal.com article on S&P Global's MCP, not readable by fetch) described the server as covering oil, gas, power, metals, clean energy, agriculture; unverified.
+2. Release 2026-07-01: "S&P Global Inc. (NYSE: SPGI)" completed separation of Mobility Global Inc. (distribution of 100% of shares; record date 2026-06-15). The 2026-07-06 recast-results release headline mentions "New reported business lines for Energy and Market Intelligence"; page gives no detail on where Platts sits. Site navigation lists a division "S&P Global Platts".
