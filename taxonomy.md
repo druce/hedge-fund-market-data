@@ -28,8 +28,8 @@ Vendors = listed vendor pages whose primary category this is (0 until pages exis
 | news-altdata | [Alternative Data](wiki/categories/alternative-data.md) (`alternative-data`) | 6 | 6 |
 | ai-research-tools | [Research / Q&A / Chat-Over-Docs](wiki/categories/research-qa.md) (`research-qa`) | 29 | 29 |
 | ai-research-tools | [Investment-Management Agent Platforms](wiki/categories/agent-platforms.md) (`agent-platforms`) | 13 | 13 |
-| ai-research-tools | [Due Diligence & Data-Room Agents](wiki/categories/due-diligence-data-room.md) (`due-diligence-data-room`) | 0 | 8 |
-| **Total** | | **234** | **242** |
+| ai-research-tools | [Due Diligence & Data-Room Agents](wiki/categories/due-diligence-data-room.md) (`due-diligence-data-room`) | 8 | 8 |
+| **Total** | | **242** | **242** |
 
 ## Prices & Trading Data (`prices-trading`)
 
