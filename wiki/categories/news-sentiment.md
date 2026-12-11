@@ -3,7 +3,7 @@ name: News & Sentiment Feeds
 slug: news-sentiment
 cluster: news-altdata
 csv_label: News & Sentiment Feeds
-vendor_count: 17
+vendor_count: 18
 last_verified: 2026-12-11
 ---
 
@@ -24,6 +24,7 @@ Machine-readable newswires, event detection, and NLP-derived sentiment signals.
 | [Dataminr](../vendors/dataminr.md) | Real-time event-detection and alerting service that scans public data (social posts, news, images, video,… | independent | true | — | 3 |
 | [MT Newswires](../vendors/mt-newswires.md) | Real-time financial newswire of short, original business and market stories, licensed to brokers, terminals,… | independent | true | [Bloomberg](../vendors/bloomberg.md), [FactSet](../vendors/factset.md) | 3 |
 | [The Fly](../vendors/the-fly.md) | Real-time equity news service from Theflyonthewall.com Inc. (d/b/a The Fly), covering analyst actions,… | acquired | true | — | 3 |
+| [Factiva](../vendors/factiva.md) | unverified | unverified | unverified | — | 2 |
 
 ### NLP / sentiment analytics
 

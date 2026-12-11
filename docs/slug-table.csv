@@ -241,3 +241,14 @@ Finpilot,Finpilot,finpilot,due-diligence-data-room,,finpilot
 Ansarada,Ansarada,ansarada,due-diligence-data-room,,ansarada
 Datasite,Datasite,datasite,due-diligence-data-room,,datasite
 Rivanna,Rivanna,rivanna,due-diligence-data-room,,rivanna
+PitchBook,PitchBook,pitchbook,due-diligence-data-room,,
+MSCI Private Capital Solutions,MSCI Private Capital Solutions,msci-private-capital-solutions,due-diligence-data-room,,
+Morningstar DBRS,Morningstar DBRS,morningstar-dbrs,cds-loans-ratings,,
+Trepp,Trepp,trepp,cds-loans-ratings,,
+Moody's EDF-X,Moody's EDF-X,moodys-edf-x,cds-loans-ratings,,
+Factiva,Factiva,factiva,news-sentiment,,
+Kayrros,Kayrros,kayrros,commodities-physical-flows,,
+Morningstar Indexes,Morningstar Indexes,morningstar-indexes,index-constituents,,
+Deutsche Börse Market Data + Services,Deutsche Börse Market Data + Services,deutsche-borse-market-data-services,realtime-tick-derivatives,,
+Morningstar Sustainalytics,Morningstar Sustainalytics,morningstar-sustainalytics,alternative-data,,
+MSCI ESG Ratings,MSCI ESG Ratings,msci-esg-ratings,alternative-data,,

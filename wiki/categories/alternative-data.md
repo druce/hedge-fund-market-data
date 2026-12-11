@@ -3,7 +3,7 @@ name: Alternative Data
 slug: alternative-data
 cluster: news-altdata
 csv_label: Alternative Data
-vendor_count: 6
+vendor_count: 8
 last_verified: 2026-12-11
 ---
 
@@ -21,6 +21,8 @@ Transaction, web, geolocation and other non-traditional datasets, plus alt-data 
 | [Neudata](../vendors/neudata.md) | Alternative-data scouting, research and marketplace platform that helps institutional buyers find and… | independent | true | — | 3 |
 | [SafeGraph](../vendors/safegraph.md) | Location-intelligence dataset vendor selling points-of-interest (POI) attributes, building footprints,… | independent | true | [Snowflake Marketplace](../vendors/snowflake-marketplace.md), [Databricks Marketplace](../vendors/databricks-marketplace.md) | 3 |
 | [Thinknum](../vendors/thinknum.md) | Web-scraped alternative-data platform that turns public web content (job listings, store locations, product… | independent | true | — | 3 |
+| [Morningstar Sustainalytics](../vendors/morningstar-sustainalytics.md) | unverified | unverified | unverified | — | 2 |
+| [MSCI ESG Ratings](../vendors/msci-esg-ratings.md) | unverified | unverified | unverified | — | 2 |
 
 ## Aggregator vs direct
 

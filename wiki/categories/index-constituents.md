@@ -3,7 +3,7 @@ name: Index Constituent Licensing
 slug: index-constituents
 cluster: reference-index-risk
 csv_label: Index Constituent Licensing
-vendor_count: 6
+vendor_count: 7
 last_verified: 2026-12-11
 ---
 
@@ -21,6 +21,7 @@ Index levels, constituents and weights licensed from index providers for benchma
 | [Bloomberg Indices](../vendors/bloomberg-indices.md) | Benchmark index family (fixed income, equity, currency, commodity, multi-asset, digital-asset, ESG and… | subsidiary | true | — | 4 |
 | [Solactive](../vendors/solactive.md) | Index provider that designs, calculates and licenses benchmark, thematic, ESG and customized indices, mainly… | independent | true | — | 4 |
 | [STOXX](../vendors/stoxx.md) | Index provider that publishes and licenses benchmark and custom equity-led indices (over 10,000 per its own… | subsidiary | true | — | 4 |
+| [Morningstar Indexes](../vendors/morningstar-indexes.md) | unverified | unverified | unverified | — | 2 |
 
 ## Aggregator vs direct
 

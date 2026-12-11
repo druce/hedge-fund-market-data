@@ -3,7 +3,7 @@ name: CDS, Loans & Ratings Data
 slug: cds-loans-ratings
 cluster: credit-fixed-income
 csv_label: CDS, Loans & Ratings Data
-vendor_count: 8
+vendor_count: 11
 last_verified: 2026-12-11
 ---
 
@@ -23,6 +23,9 @@ CDS pricing, leveraged-loan pricing and news, credit ratings feeds, distressed/c
 | [S&P Global CDS pricing](../vendors/sp-global-cds-pricing.md) | Independent CDS pricing and liquidity service covering single names, credit indices, tranches, options and… | subsidiary | true | — | 4 |
 | [S&P Global loan pricing](../vendors/sp-global-loan-pricing.md) | Loan-pricing service giving bid-offer composite and evaluated prices, liquidity measures and analytics for… | subsidiary | true | — | 4 |
 | [S&P Global Ratings data](../vendors/sp-global-ratings-data.md) | Credit-ratings dataset covering issuer- and security-level ratings from S&P Global Ratings, sold as… | subsidiary | true | [Snowflake Marketplace](../vendors/snowflake-marketplace.md) | 4 |
+| [Moody's EDF-X](../vendors/moodys-edf-x.md) | unverified | unverified | unverified | — | 2 |
+| [Morningstar DBRS](../vendors/morningstar-dbrs.md) | unverified | unverified | unverified | — | 2 |
+| [Trepp](../vendors/trepp.md) | unverified | unverified | unverified | — | 2 |
 
 ## Aggregator vs direct
 

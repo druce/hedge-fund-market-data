@@ -3,7 +3,7 @@ name: Commodity Price Reporting & Physical Flows
 slug: commodities-physical-flows
 cluster: macro-commodities-weather
 csv_label: Commodity Price Reporting & Physical Flows
-vendor_count: 11
+vendor_count: 12
 last_verified: 2026-12-11
 ---
 
@@ -26,6 +26,7 @@ Price-reporting agencies (benchmark assessments), energy/metals research, and ca
 | [Rystad Energy](../vendors/rystad-energy.md) | Energy market-intelligence and asset-level data provider covering oil and gas, power and renewables, supply… | independent | true | — | 3 |
 | [Vortexa](../vendors/vortexa.md) | Physical oil, gas and freight flow analytics platform tracking waterborne cargoes, vessels and inventories | independent | true | — | 3 |
 | [Wood Mackenzie](../vendors/wood-mackenzie.md) | Commercial intelligence provider for energy, renewables and natural resources, selling research, data and… | pe-owned | unverified | — | 3 |
+| [Kayrros](../vendors/kayrros.md) | unverified | unverified | unverified | — | 2 |
 
 ## Aggregator vs direct
 
