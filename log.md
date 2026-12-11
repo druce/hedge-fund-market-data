@@ -24,3 +24,4 @@ Append-only chronicle, one line per operation (format: CLAUDE.md §Log).
 - 2026-12-11 14:45 [scaffold] parents & aggregators: 11 parent pages (bloomberg, sp-global, lseg, ice, msci, moodys, news-corp, deutsche-borse, relx, tmx-group, morningstar), 2 aggregator pages (snowflake-marketplace, databricks-marketplace), wiki/overview.md stub; scripts/scaffold.py added (curator parent map: 37 product rows → parent_page, each flagged for sourcing; Verity/CRSP/Vantager/Aiera deals deliberately not mapped)
 - 2026-12-11 14:45 [scaffold] terminals-platforms: category page + 12 row pages
 - 2026-12-11 14:45 [scaffold] developer-apis: category page + 15 row pages
+- 2026-12-11 14:45 [scaffold] realtime-tick-derivatives: category page + 16 row pages
