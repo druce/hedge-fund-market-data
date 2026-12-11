@@ -38,3 +38,4 @@ Append-only chronicle, one line per operation (format: CLAUDE.md §Log).
 - 2026-12-11 14:45 [scaffold] weather: category page + 5 row pages
 - 2026-12-11 14:45 [scaffold] transcripts-research-search: category page + 7 row pages
 - 2026-12-11 14:45 [scaffold] sell-side-research: category page + 10 row pages
+- 2026-12-11 14:45 [scaffold] expert-networks: category page + 18 row pages
