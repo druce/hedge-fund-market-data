@@ -20,3 +20,4 @@ Append-only chronicle, one line per operation (format: CLAUDE.md §Log).
 - 2026-12-11 14:05 [open] seed Wiki URL for Transcripts Platform Aeronaut was already well-formed (wiki/vendors/transcripts-platform-aeronaut.md); the "malformed" note in CLAUDE.md was stale
 - 2026-12-11 14:05 [lint] pre-scaffold lint: 242 REG (rows with no page yet) + 44 LINK (index/taxonomy.md → category pages not yet written); expected, cleared by Phase 4
 - 2026-12-11 14:20 [setup] Phase 3: six skills in .claude/skills/ (wiki-create, wiki-research, wiki-update, wiki-discover, wiki-lint, wiki-query), each with frontmatter name/description, hard rules and a numbered loop
+- 2026-12-11 14:40 [taxonomy] status vocab adds `unverified` (scaffold default: a stub must not assert ownership); taxonomy.md regenerated

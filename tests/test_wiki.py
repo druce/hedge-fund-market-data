@@ -100,7 +100,7 @@ def test_slugify(name, slug):
 
 
 def test_vocab_yes_no_round_trip_as_strings():
-    fm = {"point_in_time": "yes", "direct": "true", "rating_note": "a: b # c", "x": None}
+    fm = {"point_in_time": "yes", "direct": "true", "rating_note": "a: b # c", "x": None, "n": "no"}
     back, _ = W.split_fm(W.dump_fm(fm))
     assert back == fm
 

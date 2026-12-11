@@ -96,6 +96,8 @@ def dump_value(v):
         return "null"
     if isinstance(v, list):
         return "[" + ", ".join(dump_value(x) for x in v) + "]"
+    if isinstance(v, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", v):
+        return v  # bare ISO date (PyYAML reads it back as a date; lint accepts both)
     out = yaml.dump(v, Dumper=_Dumper, default_flow_style=True, width=10_000,
                     allow_unicode=True).strip()
     if out.endswith("\n..."):

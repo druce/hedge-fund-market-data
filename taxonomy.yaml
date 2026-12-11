@@ -224,6 +224,7 @@ vocab:
     - pivoted
     - stealth
     - defunct
+    - unverified         # scaffold default until researched
   asset_classes:                                                                  # [enforced]
     [equities, options, futures, fx, rates, govt-bonds, corporate-bonds, munis, structured-credit,
      loans, cds, commodities, crypto, funds-etfs, private-markets, multi-asset, unverified]
