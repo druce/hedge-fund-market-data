@@ -10,7 +10,7 @@ Vendors = listed vendor pages whose primary category this is (0 until pages exis
 | prices-trading | [Market Data Terminals & Enterprise Data Platforms](wiki/categories/terminals-platforms.md) (`terminals-platforms`) | 12 | 12 |
 | prices-trading | [Developer Market-Data APIs](wiki/categories/developer-apis.md) (`developer-apis`) | 15 | 15 |
 | prices-trading | [Real-Time, Tick & Derivatives Data](wiki/categories/realtime-tick-derivatives.md) (`realtime-tick-derivatives`) | 16 | 16 |
-| credit-fixed-income | [Fixed Income Pricing & Trade Data](wiki/categories/fixed-income-pricing.md) (`fixed-income-pricing`) | 0 | 9 |
+| credit-fixed-income | [Fixed Income Pricing & Trade Data](wiki/categories/fixed-income-pricing.md) (`fixed-income-pricing`) | 9 | 9 |
 | credit-fixed-income | [CDS, Loans & Ratings Data](wiki/categories/cds-loans-ratings.md) (`cds-loans-ratings`) | 0 | 8 |
 | fundamentals-filings | [Fundamentals & Estimates](wiki/categories/fundamentals-estimates.md) (`fundamentals-estimates`) | 0 | 12 |
 | fundamentals-filings | [SEC Filings, Ownership & Regulatory Data](wiki/categories/sec-filings-ownership.md) (`sec-filings-ownership`) | 0 | 13 |
@@ -29,7 +29,7 @@ Vendors = listed vendor pages whose primary category this is (0 until pages exis
 | ai-research-tools | [Research / Q&A / Chat-Over-Docs](wiki/categories/research-qa.md) (`research-qa`) | 0 | 29 |
 | ai-research-tools | [Investment-Management Agent Platforms](wiki/categories/agent-platforms.md) (`agent-platforms`) | 0 | 13 |
 | ai-research-tools | [Due Diligence & Data-Room Agents](wiki/categories/due-diligence-data-room.md) (`due-diligence-data-room`) | 0 | 8 |
-| **Total** | | **43** | **242** |
+| **Total** | | **52** | **242** |
 
 ## Prices & Trading Data (`prices-trading`)
 

@@ -25,3 +25,4 @@ Append-only chronicle, one line per operation (format: CLAUDE.md §Log).
 - 2026-12-11 14:45 [scaffold] terminals-platforms: category page + 12 row pages
 - 2026-12-11 14:45 [scaffold] developer-apis: category page + 15 row pages
 - 2026-12-11 14:45 [scaffold] realtime-tick-derivatives: category page + 16 row pages
+- 2026-12-11 14:45 [scaffold] fixed-income-pricing: category page + 9 row pages
