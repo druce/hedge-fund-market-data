@@ -1,0 +1,7 @@
+URL: https://wrds-www.wharton.upenn.edu/pages/about/data-vendors/audit-analytics-and-oia-other-independent-audits
+Retrieved: 2026-12-11
+Good for: datasets, coverage, update frequency, WRDS as a distribution channel
+
+WRDS vendor page "Audit Analytics (Ideagen)": "premium intelligence services providing audit information from public company disclosures" covering compliance, governance, corporate actions and federal litigation. Regions: mainly North America; ESG and Funds also Europe; separate Europe and Canada (SEDAR) products. Datasets: Accounting and Oversight (critical audit matters, PCAOB reports, Accounting Quality Risk Matrix); Audit and Compliance (audit fees, opinions, restatements); Common Tables; Corporate and Legal; ESG and Funds; Other Independent Audits (banks, NAIC-filing insurers, Form ADV filers); Canada SEDAR; Europe; Trial Sample. Last updated 2026-09-29. Update frequency: quarterly on WRDS for seven datasets; not defined for Common Tables and Trial Sample. Date ranges shown on the page include placeholder-looking values (e.g. 9999); not used as coverage limits.
+
+Search summary (auditanalytics.com product pages returned 404/403 to the fetcher): audit-fee disclosures since 2000, restatements for SEC registrants since 2000-01-01; vendor one-sheet lists online user subscription, email notifications, enterprise data-feed subscription and custom research reports as access routes. Not opened directly.

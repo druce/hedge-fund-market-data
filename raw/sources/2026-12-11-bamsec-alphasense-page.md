@@ -1,0 +1,5 @@
+URL: https://www.alpha-sense.com/bamsec-and-alphasense/
+Retrieved: 2026-12-11
+Good for: current ownership/positioning under AlphaSense; standalone status; no API or customer names.
+
+Page says BamSEC "gives investment researchers fast, self-serve access to SEC filings and earnings transcripts" (10-Ks, 10-Qs, proxy statements, transcripts), "continues to serve as a standalone solution" and is "a trusted audit source for Canalyst model data". Ownership as narrated: Tegus acquired BamSEC in 2021; AlphaSense acquired Tegus, bringing BamSEC into AlphaSense in July 2024. "Get Started for Free" links to an AlphaSense trial request; no BamSEC prices. A testimonial mentions an "unpaid subscription" with "limited access" (free tier not described). No client companies named (testimonials by role only). No BamSEC API mentioned; AlphaSense delivery options (Excel and PowerPoint add-ins, connectors, mobile apps) listed without saying which BamSEC supports. Target users: investment banks, buy-side firms, corporate teams.

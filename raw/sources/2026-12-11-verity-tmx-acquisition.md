@@ -1,0 +1,8 @@
+URL: https://tsx.com/en/news?id=1126 (TMX Group press release, 2025-10-01); also https://www.torys.com/work/2025/10/5bc29e79-f049-4d70-8492-937a4b722528 and https://www.hedgeweek.com/tmx-group-expands-investor-data-capabilities-with-verity-acquisition/
+Retrieved: 2026-12-11
+Good for: ownership (TMX Group / TMX Datalinx), deal date, products, data themes, seller
+
+TMX Group Limited announced on 2025-10-01 (Toronto) that it "has acquired" Verity, a U.S.-based buy-side investment research management system, data and analytics provider, via TMX Datalinx. Seller: Resurgens Technology Partners, LLC (Verity LLC was its portfolio company, per Torys, counsel to TMX). Verity's exclusive financial advisor: Solomon Partners. Financial terms not disclosed. The release gives no separate closing date; it uses the completed form "has acquired". The Torys page reports the announcement only.
+
+Products named: VerityRMS (research management system) and VerityData (datasets and insights focused mainly on public equity filings). Data named: insider activity, buybacks, executive compensation, institutional holdings, access to financial industry experts. TMX Datalinx said it will keep advancing both products, including AI capabilities, and bring them to its 5,000+ clients worldwide (TMX Datalinx figure, not Verity's). Verity clients described as institutional investors, including top investment firms; no names given. Quotes: Michelle Tran, President TMX Datalinx; Andrew Robson, Verity CEO ("Joining TMX Group unlocks the next chapter for Verity").
+Hedgeweek (2025-10-07) says the combined offering targets equities, fixed income and private assets and gives no HQ city.
