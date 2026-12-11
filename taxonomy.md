@@ -13,7 +13,7 @@ Vendors = listed vendor pages whose primary category this is (0 until pages exis
 | credit-fixed-income | [Fixed Income Pricing & Trade Data](wiki/categories/fixed-income-pricing.md) (`fixed-income-pricing`) | 9 | 9 |
 | credit-fixed-income | [CDS, Loans & Ratings Data](wiki/categories/cds-loans-ratings.md) (`cds-loans-ratings`) | 8 | 8 |
 | fundamentals-filings | [Fundamentals & Estimates](wiki/categories/fundamentals-estimates.md) (`fundamentals-estimates`) | 12 | 12 |
-| fundamentals-filings | [SEC Filings, Ownership & Regulatory Data](wiki/categories/sec-filings-ownership.md) (`sec-filings-ownership`) | 0 | 13 |
+| fundamentals-filings | [SEC Filings, Ownership & Regulatory Data](wiki/categories/sec-filings-ownership.md) (`sec-filings-ownership`) | 13 | 13 |
 | reference-index-risk | [Reference Data, Corporate Actions & Entities](wiki/categories/reference-data.md) (`reference-data`) | 0 | 5 |
 | reference-index-risk | [Index Constituent Licensing](wiki/categories/index-constituents.md) (`index-constituents`) | 0 | 6 |
 | reference-index-risk | [Risk & Factor Models](wiki/categories/risk-factor-models.md) (`risk-factor-models`) | 0 | 6 |
@@ -29,7 +29,7 @@ Vendors = listed vendor pages whose primary category this is (0 until pages exis
 | ai-research-tools | [Research / Q&A / Chat-Over-Docs](wiki/categories/research-qa.md) (`research-qa`) | 0 | 29 |
 | ai-research-tools | [Investment-Management Agent Platforms](wiki/categories/agent-platforms.md) (`agent-platforms`) | 0 | 13 |
 | ai-research-tools | [Due Diligence & Data-Room Agents](wiki/categories/due-diligence-data-room.md) (`due-diligence-data-room`) | 0 | 8 |
-| **Total** | | **72** | **242** |
+| **Total** | | **85** | **242** |
 
 ## Prices & Trading Data (`prices-trading`)
 
