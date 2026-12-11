@@ -294,27 +294,30 @@ Brief: `docs/bootstrap-prompt.md` (2026-12-11), as amended by the curator decisi
 - None outstanding. After Phase 7: review the `research-qa` subcategory balance (first-guess
   placement from sibling-wiki one-liners was 7 / 15 / 3 with 4 unplaced).
 
-### Open items to verify (from the 2026-12-11 seed build; do not trust, source them)
+### Open items to verify (status after Phase 7 research, 2026-12-11)
 
-- Blackstone–Enverus: agreed (2025-08, $6B+ per seed), close unconfirmed → `acquired-pending`.
-- Deutsche Börse buying General Atlantic's ISS STOXX stake (2026-02 per seed): close unconfirmed.
-- EPFR owner: Montagu vs ISI Markets.
-- Aiera acquired by BlueMatrix 2026-11-12 (per seed): source it; the imported aisurvey material
-  predates it.
-- Several S&P Global product URLs unverified (evaluated bond pricing, loan pricing/LCD, CDS).
-- 37 seed Flag/Note cells say "unverified"; each becomes a page Flag until sourced.
-- Big-name ownership notes (Bloomberg, FactSet, LSEG, S&P, ICE, CME, Dow Jones/News Corp) came
-  from model knowledge, not sources: cite them.
-- Other seed claims to source: Exegy–NovaSparks (2026-01), OneTick–KX merger (2025-09), CRSP to
-  Morningstar (2026-02), PriceStats to State Street (2025-11), Verity to TMX (2025-10), Fitch–Trepp
-  (2026), Kpler–Sixth Street (2026-11), Energy Aspects–Kayrros (2026-03), Captide→Model ML
-  (2026-02), Vantager→MSCI (2026-03-02), Plux/Rivanna→Rogo. (S3 on Bloomberg Data License: sourced 2025-09-16 via S3's release, pilot.)
-- Categories at 15–18 rows, and `research-qa` (29), have subcategories; `research-qa` stays over the
-  < 20 guideline as one category by curator choice, so revisit after research.
-- `raw/seeds/marketdata-README.md`: every entry maps to a sheet row except **IEX Cloud** (not on
-  the sheet; status to verify, then record in out-of-scope.md) and generic "crypto-related stuff"
-  (out of scope: recorded). Stocksera URL differs between README and sheet; verify.
+Each item is detailed on the named page's `## Flags`; this list tracks only what is still open.
 
+- **Still open (deals not confirmed closed):** Blackstone–Enverus (agreed 2025-08-06,
+  `acquired-pending`); Deutsche Börse buying General Atlantic's 20% of ISS STOXX (agreed
+  2026-02-11, see `stoxx`); LSEG–Octus (agreed 2026-10-22); Fitch–Trepp (agreed 2026-04-30, on
+  `fitch-solutions-ratings-data`; Trepp has no page); Captide→Model ML (2026-02-12, close date
+  unstated); Rivanna→Rogo (Rivanna homepage only); Accern→Wand AI (LinkedIn/blog snippet only);
+  OptionMetrics→Equality AM (completion read via a mirror only); BlueMatrix–FactSet RMS
+  Partners (announced, close unstated).
+- **Resolved with primary sources:** EPFR owner (ISI Markets, a Montagu company), Aiera→BlueMatrix
+  (closed 2026-11-12), Exegy–NovaSparks (2026-01), OneTick–KX (2025-09-15), CRSP→Morningstar
+  (closed 2026-02-02), PriceStats→State Street (2025-11-10), Verity→TMX (2025-10-01),
+  Kpler–Sixth Street minority (completed 2026-11-20), Energy Aspects *acquired* Kayrros (closed
+  2026-05-21), Vantager→MSCI (2026-03-02), Plux→Rogo (2026-03-23), S3 on Bloomberg Data License
+  (2025-09-16), S&P product URLs (CDS, loan, evaluated bond pricing pages found), SolveBlock = SOLVE.
+- 37 seed Flag/Note cells said "unverified": each became a page Flag; pages now carry sourced
+  ownership notes, but the CSV `Flag / Note` cells are curated and not yet refreshed (Phase 9).
+- `research-qa` (29) stays over the < 20 guideline as one category by curator choice; review
+  subcategory balance (Phase 7 proposals in log.md).
+- `raw/seeds/marketdata-README.md`: **IEX Cloud** (not on the sheet) still needs a status check
+  before its out-of-scope.md line is final. Stocksera's site now redirects to a for-sale page
+  (page rated 1).
 ---
 
 ## Lessons inherited from the sibling aisurvey wiki (descriptive)

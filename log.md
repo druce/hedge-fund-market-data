@@ -77,3 +77,4 @@ Append-only chronicle, one line per operation (format: CLAUDE.md §Log).
 - 2026-12-11 17:20 [lint] carta: agent used off-vocab values (private-funds, cap-tables, fund-administration, portfolio-valuation) → mapped to private-markets / private-markets-data; specifics stay in prose
 - 2026-12-11 17:20 [open] energy-aspects agent suggests a page for Kayrros (now an Energy Aspects unit, no register row) — curator to decide (wiki-discover)
 - 2026-12-11 17:20 [research] two sources named off-pattern (2026-12-11-ice-fy2025-results-segment.md cited by ice-data-services; 2026-12-11-six-group-ownership-results.md cited by six-financial-information) — kept as is (raw/ is immutable), committed with their pages' cluster follow-up
+- 2026-12-11 17:35 [update] CLAUDE.md open-items list rewritten from Phase 7 results: 9 deals still open (pending/unconfirmed close), 13 seed claims resolved with primary sources
