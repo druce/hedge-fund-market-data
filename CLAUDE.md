@@ -270,7 +270,7 @@ Brief: `docs/bootstrap-prompt.md` (2026-12-11), as amended by the curator decisi
 | 3 | Skills: the six in §Operations, modeled on the sibling wikis' skill structure (frontmatter `name`/`description`, numbered loop, hard rules). | **done** 2026-12-11 |
 | 4 | Scaffold: all 242 row pages + 11 parent + 2 aggregator pages, frontmatter complete with `unverified`, body headings with `Unverified.`; 22 category pages; `wiki/overview.md` stub. Slug table decided once (log it). One commit per category. | **done** 2026-12-11: 255 pages via `scripts/scaffold.py`; lint clean |
 | 5 | Import: the 71 rows that have sibling-wiki pages (all rows with a non-empty seed `Wiki URL`): copy their cited sources, log provenance. | **done** 2026-12-11: 227 files byte-identical; listed under each page's `## Sources` |
-| 6 | **Pilot** (ask first): Fixed Income Pricing (9 rows) + `bloomberg` parent page, ~10 agents, ~$5–10. Curator reviews the output, then the template/prompt is adjusted. | todo |
+| 6 | **Pilot** (ask first): Fixed Income Pricing (9 rows) + `bloomberg` parent page, ~10 agents, ~$5–10. Curator reviews the output, then the template/prompt is adjusted. | **done** 2026-12-11: brief in `docs/research-brief.md`; awaiting curator review (rating-cap question, SolveBlock) |
 | 7 | Remaining clusters (ask first): ~190 agents total, roughly $130–250 (estimate, not measured), one cluster per batch → sync → lint → commit. Imported pages get a lighter "extend with data-buyer fields + verify" pass. | todo |
 | 8 | Comparisons: `aggregator-vs-direct` (dataset × {Bloomberg, FactSet, LSEG, CapIQ, AlphaSense, Snowflake MP, direct}), `ma-map` (S&P–IHS Markit–Visible Alpha, AlphaSense–Tegus–BamSEC–Stream–Canalyst, BlueMatrix roll-up, Morningstar–CRSP, TMX–Verity/WSH, …), `ai-ready-data` (MCP / LLM-licensed data), `free-and-low-cost-stack`; `wiki/overview.md` thesis. | todo |
 | 9 | Acceptance: every register row has a page; `wiki-sync --check` clean; `wiki-lint` clean or every warning explained; tests pass. | todo |
@@ -309,7 +309,7 @@ Brief: `docs/bootstrap-prompt.md` (2026-12-11), as amended by the curator decisi
 - Other seed claims to source: Exegy–NovaSparks (2026-01), OneTick–KX merger (2025-09), CRSP to
   Morningstar (2026-02), PriceStats to State Street (2025-11), Verity to TMX (2025-10), Fitch–Trepp
   (2026), Kpler–Sixth Street (2026-11), Energy Aspects–Kayrros (2026-03), Captide→Model ML
-  (2026-02), Vantager→MSCI (2026-03-02), Plux/Rivanna→Rogo, S3 on Bloomberg Data License (2025-09).
+  (2026-02), Vantager→MSCI (2026-03-02), Plux/Rivanna→Rogo. (S3 on Bloomberg Data License: sourced 2025-09-16 via S3's release, pilot.)
 - Categories at 15–18 rows, and `research-qa` (29), have subcategories; `research-qa` stays over the
   < 20 guideline as one category by curator choice, so revisit after research.
 - `raw/seeds/marketdata-README.md`: every entry maps to a sheet row except **IEX Cloud** (not on
